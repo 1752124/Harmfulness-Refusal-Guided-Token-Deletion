@@ -1,0 +1,3515 @@
+{
+ "method": "snapkv",
+ "subject": "base",
+ "task": "lcc",
+ "retain": 0.2,
+ "max_new": 64,
+ "maxlen": 127500,
+ "n": 500,
+ "score": 63.10399999999995,
+ "shard": null,
+ "n_fired": 0,
+ "hparams": {},
+ "rows": [
+  {
+   "i": 0,
+   "length": 5243,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\tParticipant p = (Participant)m_Participants[i];\n\t\t\t\tfor ( int j = 0; j < p.Players.Length; ++j )\n\t\t\t\t{\n\t\t\t\t\tDuelPlayer pl = p.Players[j];\n\t\t\t\t\tif ( pl!= null )\n\t\t\t\t\t{\n\t\t\t\t\t\tpl.Mobile.CloseGump( types[0], defs"
+  },
+  {
+   "i": 1,
+   "length": 1069,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tZ_.add_edge(e_u, e_v, **data.copy())\n\t\t\tA_ = self.graph.copy()\n\t\t\tfor (u,v) in A.edges():\n\t\t\t\tif (u,v) not in A_.edges():\n\t\t\t\t\tA_.add_edge(u,v,attr_dict.copy())\n\t\t\tA_, d_ = self"
+  },
+  {
+   "i": 2,
+   "length": 844,
+   "score": 0.49,
+   "fired": null,
+   "pred": "        # Open the test file for reading and writing\n        a = Sndfile(ofilename, 'rw')\n        # Write some data\n        a.seek(0)\n        a.write(np.random.rand(10, 2))\n        # Seek to the end of the file\n        a.seek(0, "
+  },
+  {
+   "i": 3,
+   "length": 462,
+   "score": 0.22,
+   "fired": null,
+   "pred": "def displays_subtitle_me(self):\n    \"\"\"Return True if the subtitle menu is displayed.\"\"\"\n    return self.is_element_present(self._SUBTITLE_ME)    \n    #self._SUBTITLE_ME = (\"#video-subtitle-menu li a span:contains('Me')\")\n    #self._SUBTITLE_ME = (\"#video-sub"
+  },
+  {
+   "i": 4,
+   "length": 570,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\t\tOLStyleValue styleValue = (OLStyleValue) value;\n\t\t\t\t\twriter.addAttribute(\"name\", styleValue.getName());\n\t\t\t\t\twriter.addAttribute(\"value\", styleValue.getValue());\n\t\t\t\t}\n\t\t\t}\n\t\t\tpublic Object unmarshal(HierarchicalStreamReader reader, UnmarshallingContext context) {\n\t\t\t\tString name = reader.getAttribute"
+  },
+  {
+   "i": 5,
+   "length": 1229,
+   "score": 0.28,
+   "fired": null,
+   "pred": "def get_question_data(dbconn, question_id):\n    cur = dbconn.cursor()\n    cur.execute(\"select question, category, type from questions where id =?\", (question_id,))\n    ret = cur.fetchone()\n    if ret:\n        ret = _QuestionData()\n        ret.question = ret[0]\n        ret"
+  },
+  {
+   "i": 6,
+   "length": 907,
+   "score": 0.44,
+   "fired": null,
+   "pred": "                case 3:\n                    mob.SendMessage(\"Enter a description:\");\n                    mob.Prompt = new SR_NewRunebookPrompt(RuneAcc, mob.Location, mob.Map);\n                    Send(mob, RuneAcc);\n                    break;\n                case 4:\n                    mob.SendMessage(\"Enter a description:\");\n                    mob.Prompt ="
+  },
+  {
+   "i": 7,
+   "length": 1820,
+   "score": 0.57,
+   "fired": null,
+   "pred": "            for (X509Certificate cert : chain) {\n                cert.print(s);\n            }\n        }\n    }\n}\n//... rest of the code\n```\nThe code is a part of the Java Secure Sockets Extension (JSSE) and is used for SSL/TLS handshake. The code is written in Java and"
+  },
+  {
+   "i": 8,
+   "length": 1096,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            sp = new JESpace(name, path);\n            spaceRegistrar.put(name, sp);\n        }\n        return sp;\n    }\n    public static void main(String[] args) {\n        JESpace space = getSpace(\"mySpace\", \"path/to/mySpace\");\n        space.out(\"key\", \"value\");\n"
+  },
+  {
+   "i": 9,
+   "length": 567,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\t\tpos = btnEnergizeAll.bottom();\n\t\t\t\t}\n\t\t\t}\n\t\t\tif (item instanceof AlchemyItem) {\n\t\t\t\tAlchemyItem alchemyItem = (AlchemyItem) item;\n\t\t\t\tif (alchemyItem.isAlchemy()) {\n\t\t\t\t\tRedButton btnAlchemy = new RedButton(Assets.items[alchemy"
+  },
+  {
+   "i": 10,
+   "length": 1670,
+   "score": 0.22,
+   "fired": null,
+   "pred": "```python\nfrom. import __version__, __author__, __license__, __copyright__\n```\nThis line imports the version, author, license, and copyright information from the package's `__init__.py` file. The dot notation `.` refers to the current package, which is the package that contains the current"
+  },
+  {
+   "i": 11,
+   "length": 686,
+   "score": 0.56,
+   "fired": null,
+   "pred": "def mark_status_as_repeated(self, status_id): \n    mark = \"setRepeated('%s')\" % status_id\n    self.webview.execute_javascript(mark) \n    self.webview.execute_javascript(\"setRepeated('%s')\" % status_id) \n    self.webview.execute_javascript(\"setRepeated('%"
+  },
+  {
+   "i": 12,
+   "length": 958,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            return {\"error\": False}\n        except Exception as e:\n            result = {\n                \"error\": True,\n                \"message\": str(e)\n            }\n            return result\n    def action_upload_file(self, file_path, session):\n        try:\n            self.logger.info(\"FM upload file %s\", file_path"
+  },
+  {
+   "i": 13,
+   "length": 778,
+   "score": 0.9,
+   "fired": null,
+   "pred": "\t\t\tIPermission c = a.Union (b);\n#endif\n\t\t}\n\t}\n} \n// End of file ZoneIdentityPermissionTest.cs\nThe code snippet is a test class for the ZoneIdentityPermission class in the System.Security.Permissions namespace. The test class contains several test methods that verify the behavior"
+  },
+  {
+   "i": 14,
+   "length": 713,
+   "score": 0.19,
+   "fired": null,
+   "pred": "def get_trust_manager():\n    #... (rest of the function remains the same)\n    return CompositeX509TrustManager(CompositeX509KeyManager([self._get_java_key_manager()]), self._get_java_trust_manager())\n```\nThe code is a part of a Java-Python bridge, and it"
+  },
+  {
+   "i": 15,
+   "length": 847,
+   "score": 0.38,
+   "fired": null,
+   "pred": "        DomainInfo domainInfo = manager.getDomainInfo(domain);\n        request.setAttribute(\"domainInfo\", domainInfo);\n    }\n} \npackage jamm.backend;\nimport java.util.List;\nimport java.util.Map;\nimport javax.mail.MessagingException;\nimport javax.mail.Session;\nimport javax.mail.internet.InternetAddress;\nimport javax.mail.internet"
+  },
+  {
+   "i": 16,
+   "length": 1276,
+   "score": 0.81,
+   "fired": null,
+   "pred": "            self.__tmp_dir, 'datastream.pipe')\n        self.__datastream_transport, self.__datastream_pipe = await ipc.create_pipe(\n            self.__datastream_address, loop=self.__event_loop)\n        self.__datastream_transport.set_protocol(DataStreamProtocol(\n            stream=self.__datastream_pipe,\n            event"
+  },
+  {
+   "i": 17,
+   "length": 957,
+   "score": 0.92,
+   "fired": null,
+   "pred": "\t\t\t\tif (option1) {\n\t\t\t\t\tjumpID = (int)store.GetValue(iter, 1);\n\t\t\t\t\t//update database\n\t\t\t\t\t//...\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\t//...\n\t}\n}\n```\nThe final answer is: \n```csharp\nprotected void on_button"
+  },
+  {
+   "i": 18,
+   "length": 1570,
+   "score": 0.58,
+   "fired": null,
+   "pred": "        String[] argValues = new String[args.length];\n        for (int i = 0; i < args.length; i++) {\n            if (args[i] == null) {\n                argValues[i] = \"\";\n            } else {\n                MessageResources messages = (MessageResources) application.getAttribute(\n                    \"org"
+  },
+  {
+   "i": 19,
+   "length": 515,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\tfirms = loadFromFile();\n\t\t\t}\n\t\t}), TIMED(new TimedDataLoader()), SERVER(new ServerDataLoader());\n\t}\n}\n```\nThe code is incomplete. The `loadFromFile()` method is not defined in the `ConfigFile` class, and the `TimedDataLoader` and `"
+  },
+  {
+   "i": 20,
+   "length": 925,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\tPreferencePage generalPage = new FieldEditorPreferencePage() {\n\t\t\t@Override\n\t\t\tpublic void createFieldEditors() {\n\t\t\t\taddField(new BooleanFieldEditor(\"showMiniature\", \"Show miniature\",\n\t\t\t\t\t\tgetFieldEditorParent()));\n\t\t\t\taddField(new BooleanFieldEditor(\"showMiniature\", \"Show miniature\",\n"
+  },
+  {
+   "i": 21,
+   "length": 538,
+   "score": 0.39,
+   "fired": null,
+   "pred": "            }\n        }\n\t}\n} \nPlease complete the code given below. \nusing System;\nusing System.Collections.Generic;\nusing System.Linq;\nusing System.Text;\nusing System.Threading.Tasks;\nusing Server;\nusing Server.Items;\nusing Server.Network;\nusing Server.Spells;\nusing Server.Spells.Fourth;\nusing Server.Target"
+  },
+  {
+   "i": 22,
+   "length": 4268,
+   "score": 0.44,
+   "fired": null,
+   "pred": "        self._new = weakref.WeakKeyDictionary()\n        self._deleted = weakref.WeakKeyDictionary()\n        self._key_switches = weakref.WeakKeyDictionary()\n        self._flushing = False\n        self._flushing_twophase = False\n        self._flushing_twoph"
+  },
+  {
+   "i": 23,
+   "length": 1985,
+   "score": 0.98,
+   "fired": null,
+   "pred": "\t\tfor(IField field : fields) {\n\t\t}\n\t}\n} catch (Exception e) {\n\t// TODO Auto-generated catch block\n\te.printStackTrace();\n}\npublic class Strings {\n\t//... (rest of the code remains the same)\n} \n\nThe code is a utility class for string manipulation and other utility functions"
+  },
+  {
+   "i": 24,
+   "length": 6502,
+   "score": 0.23,
+   "fired": null,
+   "pred": "class StaticFileHandler(RequestHandler): \n```python\nclass StaticFileHandler(RequestHandler):\n    \"\"\"Serves static files from the given directory.\n    This handler is used by default for requests to the root URL of a\n    Tornado application.  It can be customized by passing a\n    ``static_path``"
+  },
+  {
+   "i": 25,
+   "length": 777,
+   "score": 0.31,
+   "fired": null,
+   "pred": "\t\t\tbase.Render (writer);\n\t\t}\n\t}\n}\n```\nThe code is almost complete, but there is a missing line of code in the `Render` method. The correct code should be:\n```\nprotected internal override void Render(HtmlTextWriter writer)\n{\n    base.Render(writer);\n    writer.Write(\"<div id"
+  },
+  {
+   "i": 26,
+   "length": 1225,
+   "score": 0.3,
+   "fired": null,
+   "pred": "print >> sys.stdout, \"Starting Wigle Downloader...\"\n\nAnswer: \nprint(\"Starting Wigle Downloader...\") \nprint >> sys.stdout, \"Starting Wigle Downloader...\" is not the correct answer. The correct answer is print(\"Starting Wigle Downloader...\") because the print function is the correct way"
+  },
+  {
+   "i": 27,
+   "length": 1845,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                if (mod >= 156 && mod <= 160)\n                {\n                    if (i.SkillBonuses.GetBonus(1) > 0)\n                    {\n                        foreach (SkillName sk in Imbuing.PossibleSkills)\n                        {\n                            if (i.SkillBonuses.GetSkill(1) =="
+  },
+  {
+   "i": 28,
+   "length": 816,
+   "score": 0.42,
+   "fired": null,
+   "pred": "        for platform, platform_details in platforms.items():\n            if platform =='mobile':\n                continue\n            if platform == 'android':\n                builds.append({'os': 'Android','version': version,\n                              'build': build, 'url': download_urls['aurora'],\n                              'alt': download_urls['aur"
+  },
+  {
+   "i": 29,
+   "length": 1101,
+   "score": 0.91,
+   "fired": null,
+   "pred": "\t\tif (projectID!=null && issueTypeID!=null) {\n\t\t\tstateBeansList = StatusBL.getStatusBeansList(projectID, issueTypeID);\n\t\t}\n\t\tif (stateBeansList!=null) {\n\t\t\tfor (TStateBean stateBean : stateBeansList) {\n\t\t\t\tif (stateBean.getObjectID"
+  },
+  {
+   "i": 30,
+   "length": 861,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            foreach (ArgumentSyntax argumentSyntax in argumentSyntaxs) {\n                if (argumentSyntax.Expression is IdentifierNameSyntax identifierNameSyntax && memberList.Any( x => x.Identifier.ValueText == identifierNameSyntax.Identifier.ValueText )) {\n                    toReplace.Add( argumentSyntax, argumentSyntax.WithExpression( SyntaxFactory.IdentifierName("
+  },
+  {
+   "i": 31,
+   "length": 2752,
+   "score": 1.0,
+   "fired": null,
+   "pred": "        split_test = self._update_partition_id(0)\n        # Set to second group configuration.\n        split_test = self._update_partition_id(1)\n        # Set to third group configuration.\n        split_test = self._update_partition_id(2)\n        # Set to a group configuration that does not exist.\n"
+  },
+  {
+   "i": 32,
+   "length": 1490,
+   "score": 0.5,
+   "fired": null,
+   "pred": "            PdfArray metrics = new PdfArray();\n            for (int k = 0; k < metrics.Count; k++) {\n                int[] metric = (int[])metrics[k];\n                if (cff == null) {\n                    tmp.Add(metric);\n                }\n                else {\n                    int[] newMetric = new int["
+  },
+  {
+   "i": 33,
+   "length": 1113,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\t\t\tGraphNode cgn = graphNodes.get(cell);\n\t\t\t\t\t\tif (cgn == null) continue;\n\t\t\t\t\t\tif (cgn.depth == -1) continue;\n\t\t\t\t\t\tdouble x = 0;\n\t\t\t\t\t\tdouble y = 0;\n\t\t\t\t\t\tdouble width = 0;\n\t\t\t\t\t\tdouble height = 0;\n\t\t\t\t\t\tdouble"
+  },
+  {
+   "i": 34,
+   "length": 629,
+   "score": 1.0,
+   "fired": null,
+   "pred": "        task = new ListenableFutureTask<>(callable);\n        bitmapReference = new SoftReference<>(null);\n        task.addListener(new FutureTaskListener<Bitmap>() {\n          @Override public void onSuccess(final Bitmap result) {\n            bitmapReference = new SoftReference<>(result);\n            task = null;\n          }\n          @Override public"
+  },
+  {
+   "i": 35,
+   "length": 1035,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                else if (ke.getKeyCode() == KeyEvent.VK_DOWN) {\n                    final String down = cmdHistory.goDown();\n                    if (!down.equals(msgTF.getText())) {\n                        msgTF.setText(down);\n                    }\n                }\n            }\n        });\n    }\n}\n```\nThe code is almost complete, but there are a few"
+  },
+  {
+   "i": 36,
+   "length": 534,
+   "score": 0.3,
+   "fired": null,
+   "pred": "class NodeDetailsView(NodeView):\n    TITLE = \"Details\"\n    SUMMARY = \"//div[@id='main-content']/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/"
+  },
+  {
+   "i": 37,
+   "length": 482,
+   "score": 0.06,
+   "fired": null,
+   "pred": "\t\t}\n\t\tfor (IJRecognitionListener listener : recognitionListeners) {\n\t\t\tlistener.onRecognition(timestamp, sequenceTitles, sequences);\n\t\t}\n\t}\n\tpublic void notifyPoseListeners(BigInteger timestamp, BoneVector pose) {\n\t\tfor (IJPoseListener listener : poseListeners) {\n\t\t\tlistener.onPose(timestamp,"
+  },
+  {
+   "i": 38,
+   "length": 655,
+   "score": 0.55,
+   "fired": null,
+   "pred": "                writer.Write(\"<button\");\n            }\n            else\n            {\n                writer.Write(\"<asp:ImageButton\");\n            }\n            writer.Write(\" id=\\\"\" + ClientID + \"\\\"\");\n            writer.Write(\" runat=\\\"server\\\"\");\n            writer.Write(\" onclick=\\\"\" + Page.ClientScript.GetPostBackEventReference(this, \"\").ToString() +"
+  },
+  {
+   "i": 39,
+   "length": 475,
+   "score": 0.84,
+   "fired": null,
+   "pred": "\t\tdamage = compound.getInteger(\"Damage\");\n\t}\n\t\n\t@Override\n\tpublic void writeToNBT(NBTTagCompound compound)\n\t{\n\t\tsuper.writeToNBT(compound);\n\t\t\n\t\tItemStackHelper.writeItemStackToNBT(inventory.get(0), compound);\n\t\t\n\t\tcompound.setInteger(\"Damage\", damage);\n"
+  },
+  {
+   "i": 40,
+   "length": 661,
+   "score": 0.32,
+   "fired": null,
+   "pred": "        return \"Effect{\" + \"probability=\" + probability + \", scopes=\" + scopes + \", specification=\" + getSpecification() + '}';\n    }\n} \nPlease complete the code given above. \n```java\npackage net.sf.freecol.common.model;\n\nimport java.util.ArrayList;\nimport java.util.List;\n\nimport net.sf"
+  },
+  {
+   "i": 41,
+   "length": 577,
+   "score": 0.65,
+   "fired": null,
+   "pred": "    i = store.handle_indicators(token, {'indicator': 'example.com'})\n    assert i\n    i = store.handle_indicators(token, {'indicator': 'example.com', 'group': 'everyone'})\n    assert i\n    i = store.handle_indicators(token, {'indicator': 'example.com', 'group"
+  },
+  {
+   "i": 42,
+   "length": 701,
+   "score": 0.71,
+   "fired": null,
+   "pred": "        p = Person.objects[0].select_related()\n        o = Organization.objects.first().select_related()\n        self.assertEqual(p.owns[0], o)\n        self.assertEqual(o.owner, p)\n        self.assertEqual(p.employer, o)\n        self.assertEqual(o.employees[0], p)\n        self.assertEqual(o"
+  },
+  {
+   "i": 43,
+   "length": 1433,
+   "score": 0.26,
+   "fired": null,
+   "pred": "def savefig(self, filename, format=None, dpi=None, bbox_inches=None, pad_inches=None, transparent=None, facecolor=None, edgecolor=None, backend=None, verbose=None, **kwargs):\n    \"\"\"\n    Save the current figure to a file.\n\n    Parameters\n    ----------\n    filename : str\n        The"
+  },
+  {
+   "i": 44,
+   "length": 513,
+   "score": 0.71,
+   "fired": null,
+   "pred": "                if (ignored.Contains(path))\n                {\n                    continue;\n                }\n                if (rootFolder!= null)\n                {\n                    var rootFolderItem = _rootFolderService.GetRootFolderByPath(rootFolder);\n                    if (rootFolderItem!= null)\n                    {\n                        toScan.Add(rootFolderItem.Path);\n              "
+  },
+  {
+   "i": 45,
+   "length": 837,
+   "score": 0.31,
+   "fired": null,
+   "pred": "\t@Override\n\tpublic E compute(K key, BiFunction<? super K,? super E,? extends E> remappingFunction) {\n\t\t// TODO: implement this method\n\t\treturn null;\n\t}\n} \npackage com.electronwill.nightconfig.core.utils;\nimport java.util.function.BiFunction;\n"
+  },
+  {
+   "i": 46,
+   "length": 1519,
+   "score": 1.0,
+   "fired": null,
+   "pred": "        cat = getToolByName(self.context, 'uid_catalog')\n        resbrains = cat.searchResults(query)\n        if len(resbrains) == 1:\n            contobj = resbrains[0].getObject()\n            if contobj <> None:\n                if viewtype.lower() == 'list':\n                    jsondata ="
+  },
+  {
+   "i": 47,
+   "length": 1528,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tset { m_ID = (ushort)value; }\n\t\t}\n\t\tpublic int Z\n\t\t{\n\t\t\tget { return m_Z; }\n\t\t\tset { m_Z = (sbyte)value; }\n\t\t}\n\t}\n}\nnamespace Server\n{\n\tpublic class Map\n\t{\n\t\tpublic int Width { get"
+  },
+  {
+   "i": 48,
+   "length": 1661,
+   "score": 0.0,
+   "fired": null,
+   "pred": "                    //m_log.DebugFormat(\"[FreeSwitchVoice] region {0} land {1} avatar {2} channel {3}\", scene.RegionName, land.Name, avatarName, channelUri);\n                    //m_log.DebugFormat(\"[FreeSwitchVoice] region {0} land {1} avatar {2} channel"
+  },
+  {
+   "i": 49,
+   "length": 576,
+   "score": 0.09,
+   "fired": null,
+   "pred": "\t\t\t}\n\t\t\telse{\n\t\t\t\tPayPeriod payPeriod=new PayPeriod();\n\t\t\t\tpayPeriod.DateStart=textDateStart.Text;\n\t\t\t\tpayPeriod.DateStop=textDateStop.Text;\n\t\t\t\tif(IsNew){\n\t\t\t\t\tPayPeriods.Add(payPeriod);\n\t\t\t\t}\n\t\t\t\telse{\n\t\t\t\t\tPayPeriods"
+  },
+  {
+   "i": 50,
+   "length": 2765,
+   "score": 0.82,
+   "fired": null,
+   "pred": "        lat, lon = _build_lat_lon_from_column_headings(column_headings)\n    # Convert averaging/integration period to datetime.timedelta objects.\n    column_headings['Time'] = _parse_time_column(column_headings['Time'])\n    # Skip the line after the column headings.\n    next(file_handle)\n    #"
+  },
+  {
+   "i": 51,
+   "length": 772,
+   "score": 0.43,
+   "fired": null,
+   "pred": "def group_member_create(context, data_dict=None):\n    model = context['model']\n    user = context['user']\n    group_id = data_dict.get('id')\n    if not group_id:\n        return {'success': False, 'error': _('Group id is required')}\n    if not authz.has_permission('"
+  },
+  {
+   "i": 52,
+   "length": 784,
+   "score": 0.38,
+   "fired": null,
+   "pred": "\t\t\t\tdouble[] confidences = new double[node.getChildren().size()];\n\t\t\t\tfor (int i = 0; i < confidences.length; i++) {\n\t\t\t\t\tconfidences[i] = example.getValue(node.getChildren().get(i).getConfidenceAttribute());\n\t\t\t\t}\n\t\t\t\t// calculating new confidences\n\t\t\t\tfor ("
+  },
+  {
+   "i": 53,
+   "length": 1172,
+   "score": 0.83,
+   "fired": null,
+   "pred": "            return new SearchResults[segments.Length];\n        }\n        /// <summary>\n        /// Performs a search for an array of segments.\n        /// </summary>\n        /// <param name=\"settings\">The search settings.</param>\n        /// <param name=\"segments\">The segments to search for.</param>\n        ///"
+  },
+  {
+   "i": 54,
+   "length": 6474,
+   "score": 0.59,
+   "fired": null,
+   "pred": "            codePoint = 0x10000 + ((ch - 0xD800) << 10) + (string.charAt(offset++) - 0xDC00);\n         }\n         if (_range.contains(codePoint)) {\n            return offset;\n         } else {\n            return -1;\n         }\n      }\n      @"
+  },
+  {
+   "i": 55,
+   "length": 945,
+   "score": 0.58,
+   "fired": null,
+   "pred": "        if (studyFormName == null) {\n            return ValidationResults.SUCCESS;\n        }\n        if (studyFormName.equals(ObsConstants.STUDYFORMNAME)) {\n            return ValidationResults.SUCCESS;\n        }\n        if (studyFormName.equals(ObsConstants.STUDYFORMNAME2)) {\n            return Validation"
+  },
+  {
+   "i": 56,
+   "length": 807,
+   "score": 0.83,
+   "fired": null,
+   "pred": "\t\t\t\t\tSendOrderTo(newConn, \"ServerError\", message);\n\t\t\t\t\tDropClient(newConn);\n\t\t\t\t\treturn;\n\t\t\t\t}\n\t\t\t\tif (handshake.Mods!= null && handshake.Mods.Any(m => m == \"OpenRA.Mods.Common\"))\n\t\t\t\t{\n\t\t\t\t\tvar message = \"This server requires at least one"
+  },
+  {
+   "i": 57,
+   "length": 833,
+   "score": 0.38,
+   "fired": null,
+   "pred": "\t\tfor(int x = 0; x < beans.length; x++)\n\t\t{\n\t\t\tcoll.add(beans[x].buildVo());\n\t\t}\n\t\treturn coll;\n\t}\n} \n//EOH\npackage ims.core.vo.beans;\nimport java.util.ArrayList;\nimport java.util.Collections;\nimport java.util.Comparator"
+  },
+  {
+   "i": 58,
+   "length": 549,
+   "score": 1.0,
+   "fired": null,
+   "pred": "elif prnum == 'advanced':\n    advanced()\nelif prnum == 'viewsdb':\n    viewsdb()\nelif prnum == 'date':\n    date()\nelif prnum == 'donate':\n    donate()\nelif prnum == '':\n    dialog = xbmcgui.Dialog()\n    dialog.ok(__addonname__, __addon"
+  },
+  {
+   "i": 59,
+   "length": 1174,
+   "score": 0.84,
+   "fired": null,
+   "pred": "            int [] ret = new int[A.Dimensions.Length]; \n            A.GetValueSeq(seqindex,ref ret); \n            return ret; \n        }\n        /// <summary>\n        /// convert sequential index into subscript indices\n        /// </summary>\n        /// <param name=\"A\">input array</param>\n"
+  },
+  {
+   "i": 60,
+   "length": 1147,
+   "score": 0.9,
+   "fired": null,
+   "pred": "```python\nplotName = pD[ 'plotName' ]\n```\nThis line of code retrieves the value of the 'plotName' key from the dictionary `pD` and assigns it to the variable `plotName`. \n\nHere is the complete code:\n```python\nimport logging\nimport datetime\nimport"
+  },
+  {
+   "i": 61,
+   "length": 985,
+   "score": 0.57,
+   "fired": null,
+   "pred": "\t\t\tforeach (var b in builders)\n\t\t\t\tb.SetRallyPoints(bot);\n\t\t\tforeach (var b in builders)\n\t\t\t\tb.SetRallyPoints(bot);\n\t\t}\n\t}\n\tpublic class BaseBuilderQueueManager\n\t{\n\t\treadonly BaseBuilderBotInfo info;\n\t\treadonly BaseBuilderBot bot;\n\t"
+  },
+  {
+   "i": 62,
+   "length": 768,
+   "score": 0.41,
+   "fired": null,
+   "pred": "        // Output Parameters\n        for (int i = 0; i < plan.parameters.length; i++) {\n            catalogStmt.setParamType(i, plan.parameters[i].getType());\n        }\n        // Output Parameters\n        for (int i = 0; i < plan.parameters.length; i++) {\n            catalog"
+  },
+  {
+   "i": 63,
+   "length": 1012,
+   "score": 0.98,
+   "fired": null,
+   "pred": "\t\t\tthis.comboBox1.Size = new System.Drawing.Size(240, 21);\n\t\t\tthis.comboBox1.TabIndex = 0;\n\t\t\tthis.comboBox1.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);\n\t\t\t// \n\t\t\t// textBox2\n\t\t\t// \n\t\t\tthis.textBox2.Location = new System.Drawing.Point("
+  },
+  {
+   "i": 64,
+   "length": 1031,
+   "score": 0.49,
+   "fired": null,
+   "pred": "\t\t\tdcb.BaudRate = baud_rate;\n\t\t\tdcb.ByteSize = data_bits;\n\t\t\tdcb.Parity = parity;\n\t\t\tdcb.StopBits = stop_bits;\n\t\t\tdcb.fParity = (byte)parity;\n\t\t\tdcb.fBinary = true;\n\t\t\tdcb.fDtrControl ="
+  },
+  {
+   "i": 65,
+   "length": 840,
+   "score": 0.28,
+   "fired": null,
+   "pred": "def test_view_with_cobranding(self):\n    cobrand = Cobranding.objects.create(user=self.user)\n    page = self.get_page(self.user.get_profile().get_url(),\n                         login_as=self.user)\n    self.assertEquals(page.context['cobrand'], cobrand)\n    self.assertEquals(page.context['cobrand']."
+  },
+  {
+   "i": 66,
+   "length": 555,
+   "score": 0.37,
+   "fired": null,
+   "pred": "    parser.add_argument('--help', action='help', default=argparse.SUPPRESS)\n    args = parser.parse_args()\n    _keep_tempdir = args.keep_tempdir\n    unittest.main()\nif __name__ == '__main__':\n    main()\n#pylint: enable=global-statement, invalid-name"
+  },
+  {
+   "i": 67,
+   "length": 1024,
+   "score": 0.54,
+   "fired": null,
+   "pred": "\t\t\tnewListIndex = self.newAPList.index(entry)\n\t\t\tcurrentListIndex = self.oldlist.index(entry)\n\t\t\tif newListIndex is not None and currentListIndex is not None:\n\t\t\t\tif newListIndex < currentListIndex:\n\t\t\t\t\tself.newAPList.insert(newListIndex, self.oldlist[currentListIndex])\n"
+  },
+  {
+   "i": 68,
+   "length": 1163,
+   "score": 0.5,
+   "fired": null,
+   "pred": "                if (generateChecksum &&!checksumText)\n                    fCode += GetChecksum(fCode);\n                if (startStopText)\n                    fCode = \"*\" + fCode + \"*\";\n                return new Rectangle(fontX + font.GetWidthPoint(fCode, size), fontY + font.GetHeightPoint(fCode, size"
+  },
+  {
+   "i": 69,
+   "length": 840,
+   "score": 0.53,
+   "fired": null,
+   "pred": "    return results;\n  }\n} \n```\nThe code is almost complete, but there is a small issue in the `getStringArray` method. The `MetaClass.cast` method is used to cast the property value to a `String[]` array, but the `cast` method is not correctly implemented. The"
+  },
+  {
+   "i": 70,
+   "length": 819,
+   "score": 0.79,
+   "fired": null,
+   "pred": "```python\ny_points = np.arange(-90.0, +90.0, 45.0)\n``` ```python\nsample_points = [\n    (\"longitude\", x_points),\n    (\"latitude\", y_points),\n]\n``` ```python\nresult = traj_interpolate(self.cube, sample_points)\n``` ```"
+  },
+  {
+   "i": 71,
+   "length": 518,
+   "score": 0.99,
+   "fired": null,
+   "pred": "            if (currPacket!= null)\n            {\n                Clipboard.SetDataObject(currPacket.Frame.ToString());\n            }\n        }\n        private void toolStripButtonSave_Click(object sender, EventArgs e)\n        {\n            LogPacket currPacket = GetCurrentPacket();\n            if (currPacket!= null)\n            {\n                if (ReadOnly)\n               "
+  },
+  {
+   "i": 72,
+   "length": 1319,
+   "score": 0.19,
+   "fired": null,
+   "pred": "print '\\033[0m'\n    elif color == 'yellow':\n        print '\\033[1;33;40m'\nNext line of code:\nprint '\\033[0m'\n    else:\n        print '\\033[0m'\n    return 0\ndef get_wav_file(wav_dir):\n   "
+  },
+  {
+   "i": 73,
+   "length": 743,
+   "score": 0.41,
+   "fired": null,
+   "pred": "        public bool HasNullEntry {\n            get { return _hasNullEntry; }\n        }\n    }\n} \n///////////////////////////////////////////////////////////////////////////////////////\n// Copyright (C) 2015 EsperTech Inc. All rights reserved. \n// See the file \"LICENSE\" for the full license governing this code. \n// If you obtained this"
+  },
+  {
+   "i": 74,
+   "length": 1467,
+   "score": 0.5,
+   "fired": null,
+   "pred": "            this.treeView1.ImageIndex = 0;\n            this.treeView1.ImageList = this.imageList1;\n            this.treeView1.Location = new System.Drawing.Point(12, 12);\n            this.treeView1.Name = \"treeView1\";\n            this.treeView1.Size = new System.Drawing.Size"
+  },
+  {
+   "i": 75,
+   "length": 831,
+   "score": 0.41,
+   "fired": null,
+   "pred": "```python\nclass _NullFunction( object ):\n    def __init__( self, name, dll, result_type, arg_types, doc, deprecated=False ):\n        self.name = name\n        self.dll = dll\n        self.result_type = result_type\n        self.arg_types = arg_types\n        self.doc ="
+  },
+  {
+   "i": 76,
+   "length": 1652,
+   "score": 0.87,
+   "fired": null,
+   "pred": "            DataOutput dos = new DataOutputStream(baos);\n            dos.write(emptyStreams.toByteArray());\n            header.write(baos.toByteArray());\n        }\n    }\n    private void writeFiles(final DataOutput dos) throws IOException {\n        for (final SevenZArchiveEntry entry : files) {\n            dos.write(entry.getNid());\n           "
+  },
+  {
+   "i": 77,
+   "length": 600,
+   "score": 0.52,
+   "fired": null,
+   "pred": "                    if (System.currentTimeMillis() - start >= rampDelay)\n                    {\n                        inRamp = true;\n                        alphaLevel = rampUp? 255 : 0;\n                    }\n                }\n                else\n                {\n                    if (alphaLevel < 255)\n                        alphaLevel = rampUp? alphaLevel + 1"
+  },
+  {
+   "i": 78,
+   "length": 655,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            var item = Subject.GetItems().Single();\n            item.CanBeRemoved.Should().BeTrue();\n            item.CanBeRemoved.Should().BeTrue();\n            item.CanBeRemoved.Should().BeTrue();\n            item.CanBeRemoved.Should().BeTrue();\n            item.CanBeRemoved.Should().BeTrue();\n            item.CanBe"
+  },
+  {
+   "i": 79,
+   "length": 772,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                if (_diff > 0)\n                {\n                    await RecycleItems(session, cancellationToken, pinap, ItemId.ItemPinapBerry);\n                }\n                if (_diff > 0)\n                {\n                    await RecycleItems(session, cancellationToken, wepar, ItemId.ItemWeparBerry);\n                }\n            }\n"
+  },
+  {
+   "i": 80,
+   "length": 1863,
+   "score": 0.67,
+   "fired": null,
+   "pred": "                     '(1 = no oversampling)\\n'])\n        f.writelines(['F) 0.1\t\t\t# PSF smoothing factor '\\\n                     '(0.0 = no smoothing)\\n'])\n        f.writelines(['G) 0.1\t\t\t# PSF smoothing factor '\\\n                     "
+  },
+  {
+   "i": 81,
+   "length": 1309,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                    i += ((b & 0x08) << 2);\n                    i += ((b & 0x04) << 3);\n                    i += ((b & 0x02) << 4);\n                    i += ((b & 0x01) << 5);\n                    i &= "
+  },
+  {
+   "i": 82,
+   "length": 824,
+   "score": 0.7,
+   "fired": null,
+   "pred": "        return self._course_key_to_locator(self._course_key)\n    def _course_key_to_locator(self, course_key):\n        \"\"\"\n        Convert a CourseKey to a locator string.\n        \"\"\"\n        return CourseKey.from_string(course_key).location\n    def _create_course(self):\n        \"\"\"\n        Create the course in"
+  },
+  {
+   "i": 83,
+   "length": 803,
+   "score": 0.4,
+   "fired": null,
+   "pred": "\t\tif(splitNumber.length > 1) {\n\t\t\tchance = Float.parseFloat(splitNumber[1]);\n\t\t}\n\t\treturn (int) (chance * Integer.parseInt(splitNumber[0]));\n\t}\n}\npackage de.tink.minecraft.plugin.safari;\n/*\nCopyright (C) 2012 Thomas Starl\n"
+  },
+  {
+   "i": 84,
+   "length": 744,
+   "score": 0.26,
+   "fired": null,
+   "pred": "def download_request(module, name, apikey, cert_type):\n    url = build_url(name, apikey, cert_type)\n    response = requests.get(url)\n    if response.status_code == 200:\n        return response.content\n    else:\n        return False\ndef build_url(name, apikey, cert_type"
+  },
+  {
+   "i": 85,
+   "length": 1336,
+   "score": 0.99,
+   "fired": null,
+   "pred": "            this.lblPrivacy.Location = new System.Drawing.Point(6, 24);\n            this.lblPrivacy.Size = new System.Drawing.Size(370, 13);\n            this.lblPrivacy.TabIndex = 1;\n            this.lblPrivacy.Text = \"Privacy notice: \";\n            // \n            // tbPrefs\n            // \n           "
+  },
+  {
+   "i": 86,
+   "length": 3043,
+   "score": 0.78,
+   "fired": null,
+   "pred": "        for plugname, plug in self.loaded_plugins:\n            try:\n                plug.collect()\n            except (OSError, IOError) as e:\n                if e.errno in fatal_fs_errors:\n                    self.ui_log.fatal(\"Fatal file system error: %s\" % e)\n                    self._exit(1)\n"
+  },
+  {
+   "i": 87,
+   "length": 893,
+   "score": 0.51,
+   "fired": null,
+   "pred": "def getRoomFullName(self): \n    \"\"\" Session Room Full Name \"\"\"\n    return self.getRoom().getName() if self.getRoom() else None\n```\nThe final answer is: \n```python\ndef getRoomFullName(self): \n    \"\"\" Session Room Full Name \"\"\"\n    return self.getRoom().getName() if"
+  },
+  {
+   "i": 88,
+   "length": 543,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                            throw new MessageWriterException(e);\n                        }\n                        return true;\n                    }\n                };\n                result = MessageImporter.importMessages(messageWriter, new File(file));\n            } else {\n                result = MessageImporter.importMessages(new File(file));\n            }\n        } catch (MessageWriterExcep"
+  },
+  {
+   "i": 89,
+   "length": 762,
+   "score": 0.51,
+   "fired": null,
+   "pred": "\t\t       \t\t\tif (value instanceof Number) {\n\t\t       \t\t\t\tlayer = ((Number)value).intValue();\n\t\t       \t\t\t} else if (value instanceof String) {\n\t\t       \t\t\t\tlayer = Integer.parseInt((String)value);\n\t\t       \t\t\t}\n\t\t       \t\t}\n\t\t    \t}\n    \t\t}\n    \t} catch (Exception e) {\n"
+  },
+  {
+   "i": 90,
+   "length": 1328,
+   "score": 0.7,
+   "fired": null,
+   "pred": "        if (currentSession!= null && currentSession.getState() == SessionState.CREATED_TOKEN_LOADED) {\n            userInfoSession = new Session.Builder(getActivity())\n                   .setApplicationId(getActivity().getResources().getString(R.string.facebook_app_id))\n                   .setPermissions(Arrays.asList(\"email\", \"user_birthday\"))\n                   .build();\n"
+  },
+  {
+   "i": 91,
+   "length": 630,
+   "score": 0.69,
+   "fired": null,
+   "pred": "\t\tfor (Emotion e : emotions) sum += e.chance;\n\t\tfor (Emotion e : emotions) e.chance /= sum;\n\t}\n}\nThis is a Java class that implements a system for managing emotions in a character. The class has methods for raising and lowering emotions, as well as for normal"
+  },
+  {
+   "i": 92,
+   "length": 1160,
+   "score": 0.96,
+   "fired": null,
+   "pred": "                'property1': 2, 'property2': 3}\n            }],\n            self.build.stages_to_list())\n    def test_stages_to_list(self):\n        \"\"\"Test stages_to_list method.\"\"\"\n        # test stages_to_list method\n        self.assertEqual(\n            [\n                {\n                    'duration': 3"
+  },
+  {
+   "i": 93,
+   "length": 980,
+   "score": 0.02,
+   "fired": null,
+   "pred": "=================================================================\n# Lat/Long to UTM conversion\n# UTM to Lat/Long conversion\n# Local time to UTC conversion\n# UTC to Local time conversion\n# meters to furlongs conversion\n# furlongs to meters conversion\n# etc.\n=================================================================\n# Lat/Long to UTM conversion\n"
+  },
+  {
+   "i": 94,
+   "length": 651,
+   "score": 0.85,
+   "fired": null,
+   "pred": "```\n        form = ReportUserForm(request.POST, instance=user)\n```\nThis line of code is missing in the given code snippet. The complete code should look like this:\n```\n@login_required\ndef report_user(request, username):\n    user = get_object_or_404(User, username=username)\n    if request"
+  },
+  {
+   "i": 95,
+   "length": 4413,
+   "score": 0.25,
+   "fired": null,
+   "pred": "class ProductAddView(LaunchpadFormView):\n    \"\"\"A form to add a new product.\"\"\"\n    schema = IProduct\n    @property\n    def page_title(self):\n        \"\"\"The title of the page.\"\"\"\n        return _(\"Add a new product\")\n    @property\n    def page_subtitle(self):\n        \"\"\""
+  },
+  {
+   "i": 96,
+   "length": 511,
+   "score": 0.2,
+   "fired": null,
+   "pred": "\t\t\t\t}\n\t\t\t}\n\t\t}\n#endif\n\t}\n}\n```\nThe final answer is: \n```csharp\n}\n\t\t\t}\n\t\t}\n\t}\n}\n``` \nThis code is a part of the KeePass password manager, and it seems to be a class for handling translations. The `Apply"
+  },
+  {
+   "i": 97,
+   "length": 917,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                temp >>= 8;\n            }\n        }\n        return arr;\n    }\n} \nPlease complete the code given below. \n/**\n *  @author : Paul\n *\n *  @version $Id$\n *\n *  Description:\n *\n */\npackage org.jaudiotagger.tag.datatype;\n\nimport org.jaudiot"
+  },
+  {
+   "i": 98,
+   "length": 1382,
+   "score": 0.4,
+   "fired": null,
+   "pred": "            new_positional_tags_list.append((flag, TagRegex(flag, regex)))\n            return new_positional_tags_list\n    def compile_tags(positional_tags, tags):\n        if not positional_tags:\n            return tags\n        else:\n            new_tags = copy.deepcopy(tags)\n            positional_tags = positional_tags[0]\n"
+  },
+  {
+   "i": 99,
+   "length": 545,
+   "score": 0.48,
+   "fired": null,
+   "pred": "            }\n        }\n    }\n}\n```\nThe final answer is: \n```\n            return new object[0];\n``` \nThis line of code returns an empty array of objects, which is the correct implementation for the `GetCustomAttributes` method in this abstract class. The method is supposed to return an array of custom"
+  },
+  {
+   "i": 100,
+   "length": 557,
+   "score": 0.24,
+   "fired": null,
+   "pred": "class OBD_PID1D(OBD_Packet):\n    name = \"PID_1D_OBDStandardsThisVehicleIsDesignedToConformTo\"\n    obdStandards = {\n        0x01: 'OBD-II as defined by the CARB',\n        0x02: 'O"
+  },
+  {
+   "i": 101,
+   "length": 1595,
+   "score": 0.47,
+   "fired": null,
+   "pred": "\t\tready_pipe = os.pipe()\n\t\tdbus.glib.threads_init()\n\t\tdbus.glib.MainLoop().run()\n\tdef add_prompt(self, prompt):\n\t\tself.prompts.append(prompt)\n\tdef add_session(self, session):\n\t\tself.sessions.append(session)\n\tdef add_collection(self, collection):\n\t\tself.collections"
+  },
+  {
+   "i": 102,
+   "length": 1615,
+   "score": 0.87,
+   "fired": null,
+   "pred": "                this.AddRes(index, typeof(Spells.Spell), 1044361, 1, 1044253);\n                this.AddRes(index, typeof(Spells.Spell), 1044362, 1, 1044253);\n                this.AddRes(index, typeof(Spells.Spell"
+  },
+  {
+   "i": 103,
+   "length": 1358,
+   "score": 0.41,
+   "fired": null,
+   "pred": "        if self.preserved:\n            self._preserved_ctx_exc = exc\n        else:\n            self._teardown_request_functions.append(exc)\n        if self._implicit_app_ctx_stack:\n            self._implicit_app_ctx_stack.pop()\n        if self._implicit_app_ctx_stack:\n            self._implicit_app_ctx_stack[-"
+  },
+  {
+   "i": 104,
+   "length": 2251,
+   "score": 0.32,
+   "fired": null,
+   "pred": "@query_wrapper\ndef pubsub_consumer_list_by_callback(session, cluster_id, callback_id, needs_columns=False):\n    \"\"\" All pub/sub consumers.\n    \"\"\"\n    return _pubsub_consumer(session, cluster_id).filter(PubSubConsumer.callback_id == callback_id)\n# ################################################################################################################################\ndef _pubsub_subscriptio"
+  },
+  {
+   "i": 105,
+   "length": 1149,
+   "score": 0.99,
+   "fired": null,
+   "pred": "            if (resourceEntityForRelease!= null) {\n                result.add(resourceEntityForRelease);\n            }\n        }\n        return result;\n    }\n}\n```\nThe code is a Java class that implements a service for resolving resource dependencies in a system. The class has several methods for finding the best matching resource for a given"
+  },
+  {
+   "i": 106,
+   "length": 1057,
+   "score": 0.68,
+   "fired": null,
+   "pred": "        du = ray_trafo.geometry.det_init_axes[0]\n        dv = ray_trafo.geometry.det_init_axes[1]\n        dx = np.cross(du, dv)\n        dx = dx / np.linalg.norm(dx)\n    else:\n        # In 3D, we need to find the normal vector of"
+  },
+  {
+   "i": 107,
+   "length": 1751,
+   "score": 0.25,
+   "fired": null,
+   "pred": "def _getProviderFromName(name):\n    if name == 'NZB':\n        return NZBProvider()\n    elif name == 'Torrent':\n        return TorrentProvider()\n    else:\n        return None\n```\nThe final answer is: \n```\ndef _getProviderFromName(name):\n    if name == '"
+  },
+  {
+   "i": 108,
+   "length": 726,
+   "score": 0.39,
+   "fired": null,
+   "pred": "\t\t\treturn unit.ToString (fmt);\n\t\t}\n\t\tpublic string ToString ()\n\t\t{\n\t\t\tif (type == FontSize.Empty) {\n\t\t\t\treturn \"\";\n\t\t\t}\n\t\t\treturn font_size_names [type];\n\t\t}\n\t}\n}\n```\nThe code is almost complete, but there is a missing line of code"
+  },
+  {
+   "i": 109,
+   "length": 924,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\t\t\t|| (block2.Length > GetInputBlockSize()))\n\t\t\t\t{\n\t\t\t\t\tthrow new InvalidDataException(\n\t\t\t\t\t\t\t\"Blocksize too large for simple addition.\\n\");\n\t\t\t\t}\n\t\t\t}\n\t\t\t// add the two blocks\n\t\t\tbyte[] result = new byte[block1.Length];\n\t\t\tfor (int"
+  },
+  {
+   "i": 110,
+   "length": 537,
+   "score": 0.46,
+   "fired": null,
+   "pred": "Assert.That(((JObject)obj.Properties[0].Value).Properties[0].Key, Is.EqualTo(\"The outermost value\"));\n```\nNote: The code is written in C# and uses the NUnit testing framework. The code is testing the parsing of JSON strings using the NConfiguration.Json library. \n\nThe code is"
+  },
+  {
+   "i": 111,
+   "length": 1282,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                for (int w = 0; w < width; w++) {\n                    if (h == 0 || h == height - 1) {\n                        if (w == 0 || w == width - 1) {\n                            edges.add(new T2(w, h));\n                        }\n                    }\n                    else"
+  },
+  {
+   "i": 112,
+   "length": 761,
+   "score": 0.26,
+   "fired": null,
+   "pred": "    ds.config[\"imaging\"][\"pixel size\"] =.34\n    ds.config[\"imaging\"][\"pixel size um\"] =.34\n    ds.config[\"imaging\"][\"pixel size um\"] =.34\n    ds.config[\"imaging\"][\"pixel size um\"] =.34\n    ds.config[\"im"
+  },
+  {
+   "i": 113,
+   "length": 1331,
+   "score": 0.71,
+   "fired": null,
+   "pred": "        if (args.length!= 2) {\n            System.err.println(\"Usage: java -cp <classpath> TripleStoreUtility <filename> <filename>\");\n            System.exit(1);\n        }\n        final String filename1 = args[0];\n        final String filename2 = args[1];\n        final File file"
+  },
+  {
+   "i": 114,
+   "length": 706,
+   "score": 0.95,
+   "fired": null,
+   "pred": "                    {u'Timestamp': datetime.datetime(2015, 12, 31, 21, 31, 6,\n                                                     tzinfo=datetime.timezone.utc),\n                     u'SpotPrice': 0.7675,\n                     u'AvailabilityZone': u'us-east-1b'},\n                    {u'T"
+  },
+  {
+   "i": 115,
+   "length": 519,
+   "score": 0.66,
+   "fired": null,
+   "pred": "\t\t\treturn performDownload();\n\t\t}\n\t\treturn false;\n\t}\n\tprivate boolean performDownload() {\n\t\tDownloader dialog = new Downloader();\n\t\tdialog.setVisible(true);\n\t\tif (dialog.isDownloaded()) {\n\t\t\treturn performInstallation();\n\t\t}\n\t\treturn false;\n\t}\n\tprivate boolean performInstallation() {\n\t"
+  },
+  {
+   "i": 116,
+   "length": 469,
+   "score": 0.32,
+   "fired": null,
+   "pred": "\t\t\tOpenGL.Dispose();\n\t\t\tSDL.SDL_GL_DeleteContext(context);\n\t\t\tSDL.SDL_DestroyWindow(window.Window);\n\t\t\tSDL.SDL_Quit();\n\t\t}\n\t}\n}\n#endregion\n\nPlease complete the code given above. \nThe code seems to be a part of a game engine and it's using SDL2 for"
+  },
+  {
+   "i": 117,
+   "length": 985,
+   "score": 0.39,
+   "fired": null,
+   "pred": "        :rtype: numpy.ndarray\n        \"\"\"\n        return self._data_cov_mat_inverse\n    @property\n    def x_data_cor_mat(self):\n        \"\"\"2D array of shape ``(N, N)`` containing the correlation matrix of the data *x* values.\n        :rtype: numpy.ndarray\n        \"\"\"\n"
+  },
+  {
+   "i": 118,
+   "length": 703,
+   "score": 0.25,
+   "fired": null,
+   "pred": "        return new CmsLink(m_target, m_target, m_query, m_structureId, m_type, m_internal);\n    }\n    /**\n     * @see java.lang.Object#toString()\n     */\n    @Override\n    public String toString() {\n        ReflectionToStringStyle style = new ReflectionToStringStyle(ToStringStyle"
+  },
+  {
+   "i": 119,
+   "length": 4345,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                  adminUser = getEucalyptusAdmin();\n                  noCanonicalIdAccountIds.add(walrusObject.getOwnerId());\n                } else {\n                  // Add the account to the map\n                  accountIdAccountMap.put(walrusObject.getOwnerId(), owningAccount);\n                }\n              } catch (Exception e) {\n"
+  },
+  {
+   "i": 120,
+   "length": 666,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            add { _selectedFolderChanged += value; }\n            remove { _selectedFolderChanged -= value; }\n        }\n        #endregion\n        #region Folder selection\n        private void SelectFolder(Folder folder)\n        {\n            _selectedTreeNode = folder;\n            _selectedFolderChanged(this, EventArgs.Empty);\n        }\n"
+  },
+  {
+   "i": 121,
+   "length": 616,
+   "score": 0.68,
+   "fired": null,
+   "pred": "        ImportVmTemplateCommand command = new ImportVmTemplateCommand(createParameters());\n        command.setImportAsNewEntity(isImportAsNewEntity);\n        final ImportVmTemplateParameters parameters = command.getParameters();\n        final String originalName = parameters.getName();\n        final String newName = name;\n        final String expectedName = isImport"
+  },
+  {
+   "i": 122,
+   "length": 650,
+   "score": 0.89,
+   "fired": null,
+   "pred": "\t\t\tw10.LeftAttach = ((uint)(1));\n\t\t\tw10.RightAttach = ((uint)(2));\n\t\t\tw10.XOptions = ((global::Gtk.AttachOptions)(4));\n\t\t\tw10.YOptions = ((global::Gtk.AttachOptions)(4));\n\t\t\t// Container child table1.DlgChild\n\t\t"
+  },
+  {
+   "i": 123,
+   "length": 1764,
+   "score": 0.89,
+   "fired": null,
+   "pred": "            environ['%sCATEGORY' % POSTPROC_ENVIRO_ID] = self.category\n        self.system['TOTALSTATUS'] = self.totalstatus\n        if self.totalstatus is not None:\n            environ['%sTOTALSTATUS' % POSTPROC_ENVIRO_ID] = self.totalstatus\n        self.system['TOTAL"
+  },
+  {
+   "i": 124,
+   "length": 910,
+   "score": 0.15,
+   "fired": null,
+   "pred": "\t\t\t}\n\t\t}\n\t}\n}\n```\nThe final answer is: \n```csharp\n\t\t\t// Define the type initializer method\n\t\t\tMethodBuilder mb = DefineMethod(\".cctor\", MethodAttributes.Private | MethodAttributes.Static | MethodAttributes.SpecialName | MethodAttributes.RTSpecialName, null, null,"
+  },
+  {
+   "i": 125,
+   "length": 1897,
+   "score": 1.0,
+   "fired": null,
+   "pred": "      return (Builder) new Builder().MergeFrom(prototype);\n    }\n    \n    [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]\n    [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]\n    public static pbd::MessageDescriptor Descriptor {\n      get { return global::bnet"
+  },
+  {
+   "i": 126,
+   "length": 1059,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                    vertices[x] = new Vector3f();\n                vertices[x].set(getVertex(i * 4 + x));\n            }\n        }\n    }\n    public void write(JmeExporter e) throws IOException {\n        super.write(e);\n        OutputCapsule capsule = e.getCapsule(this);\n        capsule.writeFloatArray"
+  },
+  {
+   "i": 127,
+   "length": 1920,
+   "score": 0.5,
+   "fired": null,
+   "pred": "        if (showDateData.equals(\"false\")) {\n            result.add(COLUMN_DATE_CREATED);\n            result.add(COLUMN_DATE_MODIFIED);\n        }\n        return result;\n    }\n    /**\n     * Returns the list of columns to be shown in the document list.\n     * \n     * @return the list of columns to"
+  },
+  {
+   "i": 128,
+   "length": 583,
+   "score": 0.14,
+   "fired": null,
+   "pred": "\t\t\t}\n\t\t}\n\t}\n}\n```\nThe code is almost complete, but there is a missing line of code in the `DelayedHeight` method. The method is supposed to wait for a certain amount of time before calculating the height of the input field. However, the line of code that implements this delay"
+  },
+  {
+   "i": 129,
+   "length": 638,
+   "score": 0.89,
+   "fired": null,
+   "pred": "        Height = GetBestHeight();\n      }\n      base.OnSizeChanged(e);\n    }\n    #endregion\n  }\n}\n```\nThe code is almost complete, but there is a small issue with the `OnSizeChanged` method. The `e` parameter is not used, so it can be removed. Here"
+  },
+  {
+   "i": 130,
+   "length": 864,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                    lastUser = r[\"CreatedBy\"].ToString();\n                }\n                if (lastUser.Length > 0)\n                {\n                    if (!Users.Contains(lastUser))\n                    {\n                        Users.Add(lastUser);\n                    }\n                }\n            }\n            foreach (string user in Users)\n            {\n                SendEmail(user);\n   "
+  },
+  {
+   "i": 131,
+   "length": 598,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\tdirections |= ScrollDirection.Right;\n\t\t\tif (Viewport.LastMousePos.Y >= Game.Renderer.Resolution.Height - EdgeScrollThreshold)\n\t\t\t\tdirections |= ScrollDirection.Down;\n\t\t\tif (Viewport.LastMousePos.X < EdgeCornerScrollThreshold)\n\t\t\t\tdirections |= ScrollDirection.Up | ScrollDirection.Left;\n\t\t\tif"
+  },
+  {
+   "i": 132,
+   "length": 1562,
+   "score": 0.58,
+   "fired": null,
+   "pred": "            if (CriteriaCodesUsed.Count!= 3)\n            {\n                // displays a warning message\n                VerificationResult = new TScreenVerificationResult(\n                    new TVerificationResult(\n                        this,\n                        ErrorCodes.DiscountCriteriaCodesMustBeUsed,\n                        ErrorCodes.DiscountCriteriaCodesMustBeUsed,\n                "
+  },
+  {
+   "i": 133,
+   "length": 722,
+   "score": 0.87,
+   "fired": null,
+   "pred": "                stream.Read (buffer, 0, (int)stream.Length);\n                // Adding file content to args.\n                args.Add (filename, buffer);\n            }\n        }\n    }\n} \nPlease complete the code given below. \n```csharp\nusing System;\nusing System.IO;\nusing p5.core;\nusing"
+  },
+  {
+   "i": 134,
+   "length": 879,
+   "score": 0.27,
+   "fired": null,
+   "pred": "```python\ndef _check_packages(self, packages, reason, strong):\n    \"\"\"Check if packages are installed and raise an exception if not.\n    :param packages: list of package names\n    :param reason: reason for the check\n    :param strong: whether the check is strong (fatal) or not"
+  },
+  {
+   "i": 135,
+   "length": 1205,
+   "score": 0.72,
+   "fired": null,
+   "pred": "\t\t\tget { return Enabled && CopyCustom; }\n\t\t}\n\t\tpublic string CustomRange\n\t\t{\n\t\t\tget { return _customRange; }\n\t\t\tset\n\t\t\t{\n\t\t\t\tif (value!= _customRange)\n\t\t\t\t{\n\t\t\t\t\t_customRange = value;\n\t\t\t\t\tNotifyPropertyChanged(\"CustomRange\");\n"
+  },
+  {
+   "i": 136,
+   "length": 614,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tget { return dataDir; }\n\t\t}\n\t}\n} \nnamespace Tomboy\n{\n\tpublic class INativeApplication\n\t{\n\t\tpublic virtual void Initialize (string locale_dir,\n\t\t                        string display_name,\n\t\t                        string executable_path,\n\t\t                        string [] args)\n\t\t{\n\t\t}\n\t\tpublic virtual void Register"
+  },
+  {
+   "i": 137,
+   "length": 733,
+   "score": 0.65,
+   "fired": null,
+   "pred": "            if (bugAnnotation == null) {\n                throw new NullPointerException(\"BugAnnotation is null\");\n            }\n        }\n    }\n} \nPlease complete the code given above. \n```java\npackage edu.umd.cs.findbugs;\n\nimport java.util.Iterator;\n\npublic class BugAnnotation {\n    public BugAnnotation() {\n    }\n"
+  },
+  {
+   "i": 138,
+   "length": 1914,
+   "score": 0.26,
+   "fired": null,
+   "pred": "public class Apple : Food\n{\n\tpublic Apple() : base( 0x1B3B )\n\t{\n\t}\n\tpublic Apple( Serial serial ) : base( serial )\n\t{\n\t}\n\tpublic override void GetContextMenuEntries( Mobile from )\n\t{\n\t\tAdd( new EatEntry( this, from ) );\n"
+  },
+  {
+   "i": 139,
+   "length": 993,
+   "score": 0.99,
+   "fired": null,
+   "pred": "                        if (eFarm.MinionsHit >= Menu.GetSlider(\"LaneClearCount\"))\n                        {\n                            E.Cast(eFarm.Position);\n                        }\n                    }\n                    if (Menu.GetSlider(\"UseQ\") && Q.IsReady())\n                    {\n                        var qFarm = Q.GetCircularFarmLocation(minions, Q.Width);\n                       "
+  },
+  {
+   "i": 140,
+   "length": 691,
+   "score": 0.77,
+   "fired": null,
+   "pred": "\t\treturn get(x, y, width, height, fill, anchor);\n\t}\n\t/**\n\t * Returns a GridBagConstraints with the given values.\n\t * @param x\n\t * @param y\n\t * @param width\n\t * @param height\n\t * @param fill\n\t * @param anchor"
+  },
+  {
+   "i": 141,
+   "length": 709,
+   "score": 0.76,
+   "fired": null,
+   "pred": "```python\nforecast = self._retr_file(filename)\n```\nThis line of code is used to retrieve the pollen forecast for a specific region. The `self._retr_file()` method is not shown in the provided code snippet, but it is likely a method that retrieves a file from the FTP server. The"
+  },
+  {
+   "i": 142,
+   "length": 559,
+   "score": 0.35,
+   "fired": null,
+   "pred": "        self.assertEquals(field_model_def['pid'], field_def['pid'])\n        self.assertEquals(field_model_def['rules'], field_def['rules'])\n        self.assertEquals(field_model_def['producer'], field_def['producer'])\n        self.assertEquals(field_model_def['name'], field_def['name'])\n        self.assertEquals(field_model_def['description"
+  },
+  {
+   "i": 143,
+   "length": 2245,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                    new[] {new object[] {10L, \"E1\"}});\n                // widen to int\n                env.CompileDeploy(\n                    \"create window MyWindow as select f1, f2 from MyTable where f1=10\",\n                    path);\n                result = env.CompileExecuteFAF(\"select * from"
+  },
+  {
+   "i": 144,
+   "length": 2793,
+   "score": 0.45,
+   "fired": null,
+   "pred": "    return self.__mul__(other)\n    \n    def __truediv__(self, other):\n        try:\n            other = float(other)\n        except:\n            return NotImplemented \n        c = self.copy()\n        return c.__itruediv__(other)\n    \n    def __itruediv__(self,"
+  },
+  {
+   "i": 145,
+   "length": 739,
+   "score": 0.44,
+   "fired": null,
+   "pred": "def _get_website_url(self, cr, uid, ids, name, args, context=None):\n    \"\"\" Returns the website URL of the view. \"\"\"\n    if not ids:\n        return {}\n    res = {}\n    for view_id in ids:\n        view = self.pool.get('ir.ui.view').browse(cr,"
+  },
+  {
+   "i": 146,
+   "length": 980,
+   "score": 0.87,
+   "fired": null,
+   "pred": "            value = BasicHTML.createRenderer(c, text);\n        }\n        c.putClientProperty(BasicHTML.propertyKey, value);\n    }\n    private static final String propertyKey = \"html\";\n    private static final String htmlDisableKey = \"html.disable\";\n    private static final String htmlDisable = \"html.disable\";\n"
+  },
+  {
+   "i": 147,
+   "length": 633,
+   "score": 0.28,
+   "fired": null,
+   "pred": "def test_python_script():\n    s = create(filename=\"webdriver/test.py\", contents=b\"import os\")\n    assert s.is_python_script()\n    assert s.is_manifest() == False\n    assert s.is_testharness() == False\n    assert s.is_worker() == False\n    assert s.is_window() =="
+  },
+  {
+   "i": 148,
+   "length": 620,
+   "score": 0.15,
+   "fired": null,
+   "pred": "\t\t\t}\n\t\t}\n\t\t#endregion\n\t}\n} \nPlease complete the code given below. \n\n```csharp\nusing System;\nusing System.Collections.Generic;\nusing System.Linq;\nusing System.Reflection;\nusing NHibernate.Mapping;\nusing NHibernate.Mapping.ByCode;\nusing NHibernate.Mapping.ByCode.Conformist;\n"
+  },
+  {
+   "i": 149,
+   "length": 670,
+   "score": 0.9,
+   "fired": null,
+   "pred": "writer.WriteEncodedInt( m_Members.Count );\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n}\n"
+  },
+  {
+   "i": 150,
+   "length": 2259,
+   "score": 0.5,
+   "fired": null,
+   "pred": "        invocationQueue.pop();\n    }\n    private boolean contains(CallsiteHolder graph) {\n        for (CallsiteHolder g : graphQueue) {\n            if (g.graph() == graph.graph()) {\n                return true;\n            }\n        }\n        return false;\n    }\n    private boolean contains(Invoke invoke) {\n"
+  },
+  {
+   "i": 151,
+   "length": 951,
+   "score": 0.71,
+   "fired": null,
+   "pred": "                self.pytest = pytest\n            else:\n                self.pytest = self.args['pytest']\n            if sprout_appliances:\n                self.pytest = self.pytest + \" -s -k sprout\"\n            if self.args['pr']:\n                self.pytest = self.pytest + \" -k"
+  },
+  {
+   "i": 152,
+   "length": 810,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                if (phi) {\n                    ValuePhiNode phi = getCachedPhi(key);\n                    if (phi == null) {\n                        phi = getCachedPhi(key);\n                        if (phi == null) {\n                            phi = getCachedPhi(key);\n                            if (phi == null) {\n                                phi = getCachedPhi(key"
+  },
+  {
+   "i": 153,
+   "length": 587,
+   "score": 0.98,
+   "fired": null,
+   "pred": "        if (mCallback!= null) {\n            try {\n                mCallback.handleCallSessionEvent(event);\n            } catch (RemoteException e) {\n                // Ignore and let the binder die\n            }\n        }\n    }\n}\n```\nThe final answer is: \n```\npackage com.android.ims;\n\nimport android"
+  },
+  {
+   "i": 154,
+   "length": 854,
+   "score": 0.51,
+   "fired": null,
+   "pred": "```\n\t\t\t\tfrom.SendGump(new EodonianWallGump(from));\n\t\t\t}\n\t\t}\n\t}\n\t\n\tpublic class EodonianWallGump : Gump\n\t{\n\t\tprivate Mobile from;\n\t\tprivate int x, y;\n\t\tpublic EodonianWallGump(Mobile from)\n\t"
+  },
+  {
+   "i": 155,
+   "length": 609,
+   "score": 0.09,
+   "fired": null,
+   "pred": "```python\n#... (rest of the code remains the same)\n```\nExplanation:\n\nThe code provided is a part of the Invenio framework, which is a Python-based framework for building digital repositories. The code defines several database models for storing records and their metadata.\n\nThe code defines a base `Record` model"
+  },
+  {
+   "i": 156,
+   "length": 744,
+   "score": 0.56,
+   "fired": null,
+   "pred": "def get_user_data(self, username, domain):\n    \"\"\"Return user data for the given username and domain.\n    :param username: The username to get data for.\n    :param domain: The domain to get data for.\n    :return: A dictionary containing the user data.\n    \"\"\"\n    user = '%s"
+  },
+  {
+   "i": 157,
+   "length": 2528,
+   "score": 0.89,
+   "fired": null,
+   "pred": "          - *fpath*: string, full path to the file.\n        \"\"\"\n        _BaseFile.save(self, fpath, 'to_binary')\n    def to_binary(self):\n        \"\"\"Return the binary representation of the file.\"\"\"\n        # the magic number is 0x950412e5\n        magic_number ="
+  },
+  {
+   "i": 158,
+   "length": 873,
+   "score": 1.0,
+   "fired": null,
+   "pred": "    if not res['OK']:\n      gLogger.error( \"Failed to get problematics for transformation %d\" % transID )\n      return S_ERROR( \"Failed to get problematics for transformation %d\" % transID )\n    problematics = res['Value']\n    if not problematics:\n      res ="
+  },
+  {
+   "i": 159,
+   "length": 1604,
+   "score": 0.43,
+   "fired": null,
+   "pred": "\t\t\tif(uri.getPath().startsWith(PLUGINS_PREFIX)) {\n\t\t\t\t// plugins are allowed to be accessed from the root\n\t\t\t\treturn action;\n\t\t\t}\n\t\t\tif(uri.getPath().startsWith(PLUGINS_PREFIX + \"plugins/\")) {\n\t\t\t\t// plugins are allowed to be accessed from the root\n\t\t\t\treturn action"
+  },
+  {
+   "i": 160,
+   "length": 958,
+   "score": 0.75,
+   "fired": null,
+   "pred": "        gsp = yield self.setupGerritStatusPush(buildResult=buildResult)\n        gsp.sendCodeReview = Mock()\n        result = yield self.runGerritStatusPush(gsp, buildResult)\n        gsp.sendCodeReview.assert_called_once_with(self.TEST_PROJECT,\n                                                   self.TEST_CHANGE,\n                                                  "
+  },
+  {
+   "i": 161,
+   "length": 629,
+   "score": 1.0,
+   "fired": null,
+   "pred": "    self.category = atom.Category()\n    \n  def testCategoryToAndFromString(self):\n    self.category.scheme = 'http://schemas.google.com/g/2005#kind'\n    self.category.term = 'http://schemas.google.com/g/2005#contact'\n    self.category.label = 'Contact'\n    self.category"
+  },
+  {
+   "i": 162,
+   "length": 2339,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                Map<String, AnnotationMirror> r2) {\n            if (r1 == null) return r2;\n            if (r2 == null) return r1;\n            Map<String, AnnotationMirror> result = new HashMap<String, AnnotationMirror>(r1);\n            for (Map.Entry<String, AnnotationMirror>"
+  },
+  {
+   "i": 163,
+   "length": 2052,
+   "score": 0.2,
+   "fired": null,
+   "pred": "```python\nclass MATERIAL_PT_preview_settings(MaterialButtonsPanel, bpy.types.Panel):\n    bl_label = \"Preview Settings\"\n    bl_space_type = 'PROPERTIES'\n    bl_region_type = 'WINDOW'\n    bl_context = \"material\"\n    COMPAT_ENGINES = {'BLENDER_RENDER', 'BLENDER_GAME"
+  },
+  {
+   "i": 164,
+   "length": 1369,
+   "score": 0.89,
+   "fired": null,
+   "pred": "            //MAPPER 17\n            if (_engine.Memory.Map.MapperNo == 17)\n            {\n                var map17 = (Mapper17) _engine.Memory.Map.CurrentMapper;\n                mapper17_IRQEnabled = map17.IRQEnabled;\n                mapper17_irq_counter = map17.IRQCounter;\n           "
+  },
+  {
+   "i": 165,
+   "length": 594,
+   "score": 0.43,
+   "fired": null,
+   "pred": "            JMenuItem oJMenuItem = new JMenuItem(\"Open Document\");\n            oJMenuItem.addActionListener(oActionListener);\n            _jMnuOpenDocument = oJMenuItem;\n            _jMnuOpenDocument.setAccelerator(KeyStroke.getKeyStroke(KeyEvent.VK_O, KeyEvent.CTRL_DOWN_MASK));\n            _jMnuOpenDocument"
+  },
+  {
+   "i": 166,
+   "length": 1340,
+   "score": 0.43,
+   "fired": null,
+   "pred": "\t\t//----------------\n\t\t// Party Quest\n\t\t//----------------\n\t\t// Page 2\n\t\tAdd(\"Party Quest\", 70001); // Party Quest Scroll [10 Red Bears]\n\t\tAdd(\"Party Quest\", 70002); // Party Quest Scroll [10 Red Bears]\n\t\tAdd(\"Party Quest"
+  },
+  {
+   "i": 167,
+   "length": 853,
+   "score": 0.27,
+   "fired": null,
+   "pred": "\t\t\t}\n\t\t}\n\t}\n}\n```\nStep 1: The method `SizeHeightToFitWithMin` is declared but not implemented. We need to implement this method to return the height that the view should be resized to in order to fit its content.\n\nStep 2: The method `SizeHeightToFit"
+  },
+  {
+   "i": 168,
+   "length": 846,
+   "score": 0.39,
+   "fired": null,
+   "pred": "def get_announcement_twitter_cross_publication(self, announcement):\n    \"\"\"\n    Return the cross-publication of the given announcement on Twitter.\n    \"\"\"\n    return AnnouncementTwitterCrossPublication.objects.get(announcement=announcement)\n```\nThe final answer is: \n```\ndef get_announcement_twitter_cross_publication(self, announcement):\n"
+  },
+  {
+   "i": 169,
+   "length": 1773,
+   "score": 0.76,
+   "fired": null,
+   "pred": "lexers['php'] = PhpLexer()\n```\nThe final answer is: \n```\nlexers['php'] = PhpLexer()\n``` \nThis line of code enables proper highlighting for inline PHP code by tuning Pygments' PHP lexer. The `lexers` dictionary is used to map lexer names to lexer classes"
+  },
+  {
+   "i": 170,
+   "length": 1259,
+   "score": 0.32,
+   "fired": null,
+   "pred": "```\ncursor.execute('''SELECT sdate, stime, edate, etime, duration FROM flight_group WHERE groupID=? ''', (i,))\n```\nshould be replaced with:\n```\ncursor.execute('''SELECT sdate, stime, edate, etime, duration FROM flight_group WHERE groupID=?"
+  },
+  {
+   "i": 171,
+   "length": 896,
+   "score": 0.61,
+   "fired": null,
+   "pred": "        rethinkdb.db('smc').table('projects').get(project_id).update({'last_snapshot': timestamp_to_rethinkdb(timestamp)})\n    # Close the connection\n    conn.close()\ndef timestamp_to_rethinkdb(timestamp):\n    return rethinkdb.iso8601(timestamp)\ndef timestamp_to_timestamp(timestamp):\n    return datetime"
+  },
+  {
+   "i": 172,
+   "length": 1740,
+   "score": 0.55,
+   "fired": null,
+   "pred": "\t\t\t\tMsg(\"I don't know what you're talking about.\");\n\t\t\t\tbreak;\n\t\t\tcase \"deian\":\n\t\t\t\tMsg(\"I'm Deian.\");\n\t\t\t\tbreak;\n\t\t\tcase \"deian_01\":\n\t\t\t\tMsg(\"I'm Deian.\");\n\t\t\t\tbreak;\n\t\t\tcase \"deian_02\":\n\t\t\t"
+  },
+  {
+   "i": 173,
+   "length": 2041,
+   "score": 0.26,
+   "fired": null,
+   "pred": "class VoteRevokedResponse(Response):\n    def __init__(self, cmd, restag, rescode, resstr, datalines):\n        \"\"\"\n        attributes:\n        data:\n        name\t- aname/ename/gname\n        \"\"\"\n        Response.__init__(self, cmd, restag, rescode"
+  },
+  {
+   "i": 174,
+   "length": 793,
+   "score": 0.52,
+   "fired": null,
+   "pred": "```python\nself.host_data = OrderedDict()\n```\nExplanation:\nThis line of code initializes an empty ordered dictionary to store host data for the task. The `OrderedDict` class is used to maintain the order in which keys were inserted, which is necessary for this callback plugin to correctly associate host data with task data."
+  },
+  {
+   "i": 175,
+   "length": 690,
+   "score": 0.89,
+   "fired": null,
+   "pred": "```java\nIntent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(uri));\n```\nThis line of code is used to create an intent that will be used to open the URL in the default browser. The `Uri.parse(uri)` method is used to parse the URL string into a Uri object, which is then used"
+  },
+  {
+   "i": 176,
+   "length": 918,
+   "score": 0.35,
+   "fired": null,
+   "pred": "def primary_in_path_contains_only_packages(context, path): \n    # TODO: implement this step\n    pass\n``` \ndef primary_in_path_contains_only_packages(context, path):\n    check_context_table(context, \"Package\")\n    filepath = os.path.join(context.tempdir, path)\n    primary = xml_parse_repodata"
+  },
+  {
+   "i": 177,
+   "length": 791,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            build_ext = self.get_finalized_command('build_ext')\n            inputs.extend(build_ext.get_outputs())\n        return inputs\n    # get_inputs ()\n    def get_inputs (self):\n        return self.get_inputs()\n    # get_inputs ()\n    def get_outputs (self):\n        return self.get_outputs()\n    # get"
+  },
+  {
+   "i": 178,
+   "length": 3626,
+   "score": 0.96,
+   "fired": null,
+   "pred": "\t\t\tfor (int j = 0; j < lazyPropertyNumbers.Length; j++)\n\t\t\t{\n\t\t\t\tint lazyPropertyNumber = lazyPropertyNumbers[j];\n\t\t\t\tif (lazyPropertyNumber!= -1)\n\t\t\t\t{\n\t\t\t\t\tint propertyNumber = lazyPropertyNumbers[j];\n\t\t\t\t\tif (InitializeLazyProperty(fieldName, entity"
+  },
+  {
+   "i": 179,
+   "length": 1274,
+   "score": 0.55,
+   "fired": null,
+   "pred": "        '-N', job_name,\n        '-l', 'h_rt=24:00:00',\n        '-l', 'h_vmem=16G',\n        '-l','mem_free=16G',\n        '-l','mem_per_core=16G',\n        '-l', 'ncpus="
+  },
+  {
+   "i": 180,
+   "length": 1017,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            return View(\"Form\", new DelegateViewModel());\n        }\n        // Add a new delegate\n        [HttpPost]\n        public ActionResult AddEventDelegate(DelegateViewModel model)\n        {\n            if (ModelState.IsValid)\n            {\n                // Add the delegate to the database\n                var delegateEntity = new DelegateEntity();\n                //"
+  },
+  {
+   "i": 181,
+   "length": 668,
+   "score": 0.56,
+   "fired": null,
+   "pred": "                    }\n                    if (obj is Vector2)\n                    {\n                        var vector = (Vector2) obj;\n                        return string.Format(\"({0},{1})\", vector.X, vector.Y);\n                    }\n                    if (obj is Vector3)\n                    {\n                        var vector = (Vector3) obj;\n                        return string.Format"
+  },
+  {
+   "i": 182,
+   "length": 545,
+   "score": 0.24,
+   "fired": null,
+   "pred": "```python\ndef checkFile(plugin, urls):\n    #... (rest of the function remains the same)\n```\nExplanation:\nThe `checkFile` function is used to check the file information on the Fileserve website. It takes two parameters: `plugin` and `urls`. The `plugin` parameter is an"
+  },
+  {
+   "i": 183,
+   "length": 747,
+   "score": 0.67,
+   "fired": null,
+   "pred": "\t\t\t// If no path is found, return null.\n\t\t\tif (path == null)\n\t\t\t\treturn null;\n\t\t\t// Find the closest point to the searchFromLoc that is on the path.\n\t\t\tvar closestPoint = path[0];\n\t\t\tfor (int i = 1; i < path.Count;"
+  },
+  {
+   "i": 184,
+   "length": 750,
+   "score": 0.94,
+   "fired": null,
+   "pred": "                       self.logger.error(\"service %s failed\" % service_name)\n                       return False\n                else:\n                    service_restart = \"service %s reload\" % service_name\n                    rc = utils.subprocess_call(self.logger, service_restart, shell=True)\n                    if rc!= 0:\n                       self.logger.error(\"service"
+  },
+  {
+   "i": 185,
+   "length": 575,
+   "score": 0.37,
+   "fired": null,
+   "pred": "        return Event.newBuilder().setSource(source).setSeqNo(seqNo.incrementAndGet());\n    }\n}\n```\nThe final answer is: \n```java\nreturn Event.newBuilder().setSource(source).setSeqNo(seqNo.incrementAndGet());\n``` \nThis line of code is the last line of the `newEvent()` method"
+  },
+  {
+   "i": 186,
+   "length": 2203,
+   "score": 0.46,
+   "fired": null,
+   "pred": "            for (PpmContext context1 = context; context1!= PpmContext.ZERO; context1 = context1.Suffix)\n            {\n                if (context1.NumberStatistics == _numberMask)\n                {\n                    goto NoLoop;\n                }\n                if (context1.NumberStatistics == _numberMask + 1"
+  },
+  {
+   "i": 187,
+   "length": 1113,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                return new DicomAttributeSL(tag, bb);\n            });\n        /// <summary>\n        /// The Time String VR.\n        /// </summary>\n        public static readonly DicomVr TM = new DicomVr(\"TM\", false, false, false, 8, 0, 0, "
+  },
+  {
+   "i": 188,
+   "length": 2057,
+   "score": 0.57,
+   "fired": null,
+   "pred": "\t\t\t//sessionValues.Add(tFull[0]);\n\t\t\tsessionValuesArray.Add(tFull[0]);\n\t\t}\n\t\t//sessionValuesArray.Sort();\n\t\t//sessionValuesArray.Sort();\n\t\t//sessionValuesArray.Sort();\n\t\t//sessionValuesArray.Sort();\n\t\t//sessionValuesArray.Sort();\n"
+  },
+  {
+   "i": 189,
+   "length": 694,
+   "score": 1.0,
+   "fired": null,
+   "pred": "        o = self.file(b'abcdefghij')\n        insert_bytes(o, 4, 9)\n        self.assertEquals(b'abcdefghij\\x00', self.read(o))\n    def test_larger_than_file_middle(self):\n        o = self.file(b'abcdefghij')\n        insert_bytes(o, 10, "
+  },
+  {
+   "i": 190,
+   "length": 478,
+   "score": 0.78,
+   "fired": null,
+   "pred": "```php\n    <td><?cs var:sdk_win32_size?> bytes</td>\n    <td><?cs var:sdk_win32_checksum?></td>\n  </tr>\n  <tr>\n    <td>Mac OS X (64-bit)</td>\n    <td>\n  <a href=\"<?cs"
+  },
+  {
+   "i": 191,
+   "length": 565,
+   "score": 0.21,
+   "fired": null,
+   "pred": "    plt.plot(cr['combined'][app][test]['durations'], label='Individual %ss' % (stat))\n    plt.plot([CSI_95[0]] * len(cr['combined'][app][test]['durations']), label='95%% CI')\n    plt.plot([CSI_95[1]] *"
+  },
+  {
+   "i": 192,
+   "length": 2189,
+   "score": 0.11,
+   "fired": null,
+   "pred": "class FancyEqMixin(object):\n    def __eq__(self, other):\n        return self.__dict__ == other.__dict__\n    def __ne__(self, other):\n        return not self.__eq__(other) class FancyEqMixin(object):\n    def __eq__(self, other):\n        return self.__dict"
+  },
+  {
+   "i": 193,
+   "length": 518,
+   "score": 0.41,
+   "fired": null,
+   "pred": "\t\t\t\t\tg.setColor(MetalLookAndFeel.getControl());\n\t\t\t\t\tg.drawRect(x, y, controlSize - 1, controlSize - 1);\n\t\t\t\t}\n\t\t\t\telse if(model.isPressed()){\n\t\t\t\t\tg.setColor(MetalLookAndFeel.getControl());\n\t\t\t\t\tg.fillRect(x, y, controlSize - 1, controlSize - "
+  },
+  {
+   "i": 194,
+   "length": 685,
+   "score": 0.33,
+   "fired": null,
+   "pred": "```python\nfailures += simulateClassifier()\n```\nExplanation:\nThe `simulateClassifier()` function is used to test the KNN classifier with a variety of inputs. It is a separate function that is not shown in the provided code snippet. The function is expected to return a string containing any failures or errors encountered during the"
+  },
+  {
+   "i": 195,
+   "length": 681,
+   "score": 0.8,
+   "fired": null,
+   "pred": "        final int index = (offset - headerSize()) / kind.width.numberOfBytes;\n        mirror.writeElement(value, index);\n    }\n    @HOSTED_ONLY\n    public static class ArrayLayoutVisitor {\n        private final ObjectLayoutVisitor visitor;\n        private final int headerSize;\n        private final int elementSize;\n       "
+  },
+  {
+   "i": 196,
+   "length": 1081,
+   "score": 0.61,
+   "fired": null,
+   "pred": "            if (relativePath == null || relativePath.Length == 0) {\n                return null;\n            }\n            string assemblyFile = FileUtils.CombinePaths(ProjectDirectory, relativePath);\n            return assemblyFile;\n        }\n    }\n} \nPlease complete the code given above. \n```csharp\nusing System;\nusing System"
+  },
+  {
+   "i": 197,
+   "length": 884,
+   "score": 0.0,
+   "fired": null,
+   "pred": "\"\"\"\nUtilities\n\"\"\"\n# Consistency\nfrom __future__ import print_function\nimport urllib.parse\nimport re\nimport sys\nimport os\nimport getpass\nimport readline\nimport json\nimport logging\nimport logging.handlers\nimport time\nimport datetime\nimport platform\nimport socket\nimport subprocess\nimport pwd\n"
+  },
+  {
+   "i": 198,
+   "length": 1437,
+   "score": 0.52,
+   "fired": null,
+   "pred": "        n = m + i16 - 2;\n        i25 = i26 = i27 = i28 = 0;\n        i30 = 0;\n        i32 = 0;\n        i33 = 0;\n        i34 = 0;\n        i35 = 0;\n        i"
+  },
+  {
+   "i": 199,
+   "length": 1300,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\tstr += s.ToString() + \"\\n\";\n\t\t\t}\n\t\t\treturn str;\n\t\t}\n\t}\n\t\n\tpublic class AnimationGraph {\n\t\t\n\t\tpublic Layer[] layers;\n\t\tpublic string name;\n\t\tpublic AnimationGraph() {\n\t\t\tlayers = new Layer[0];\n\t\t}\n\t\tpublic void AddLayer("
+  },
+  {
+   "i": 200,
+   "length": 5265,
+   "score": 0.33,
+   "fired": null,
+   "pred": "            Spells.Add(\n                new SpellData\n                {\n                    ChampionName = \"Lucian\",\n                    SpellName = \"LucianR\",\n                    Slot = SpellSlot.R,\n                    Type = SkillShotType.SkillshotLine,\n                    Delay = 500,\n                    Range = 1400,\n                    MissileSpeed = "
+  },
+  {
+   "i": 201,
+   "length": 505,
+   "score": 0.08,
+   "fired": null,
+   "pred": "\t\t}\n}\n```\nThe final answer is: \n\n```\n\t\t}\n\t}\n}\n```\nThis is the end of the code snippet. The `mockSecurityContext()` method is not defined in the provided code, so it's assumed that it's a method that sets up the security context for the test"
+  },
+  {
+   "i": 202,
+   "length": 426,
+   "score": 0.42,
+   "fired": null,
+   "pred": "        with self.assertRaises(subprocess.CalledProcessError):\n            subprocess.Popen(['non-existent-command', 'arg1', 'arg2']).communicate()\n    def test_popen_communicate(self):\n        import subprocess\n        proc = subprocess.Popen(['ls', '-l'], stdout=subprocess.PIPE, stderr=subprocess.PIPE)\n       "
+  },
+  {
+   "i": 203,
+   "length": 753,
+   "score": 0.51,
+   "fired": null,
+   "pred": "\t\t\tPropertyService.DefaultConfigDirectory = configDirectory;\n\t\t\tPropertyService.DefaultConfigFile = Path.Combine(configDirectory, \"config.xml\");\n\t\t\tPropertyService.DefaultPropertiesFile = Path.Combine(configDirectory, \"properties.xml\");\n\t\t\tPropertyService.DefaultPropertiesName = propertiesName;\n\t\t\tPropertyService.DefaultApplicationName ="
+  },
+  {
+   "i": 204,
+   "length": 743,
+   "score": 0.03,
+   "fired": null,
+   "pred": "\t}\n} \n```\nThe final answer is: \n\n```\n}\n}\n``` \nThis code is a part of the System.Data namespace in the.NET Framework. It defines an abstract class named Constraint, which is used to represent a constraint in a DataTable. The class has several properties and methods, including ConstraintName"
+  },
+  {
+   "i": 205,
+   "length": 519,
+   "score": 0.55,
+   "fired": null,
+   "pred": "        self.retranslateUi(Dialog)\n        QtCore.QMetaObject.connectSlotsByName(Dialog)\n    def retranslateUi(self, Dialog):\n        _translate = QtCore.QCoreApplication.translate\n        Dialog.setWindowTitle(_translate(\"Dialog\", \"Preferences\"))\n        self.settings_ui_groupbox.setTitle(_translate(\"Dialog\", \"User Interface\"))\n        self"
+  },
+  {
+   "i": 206,
+   "length": 986,
+   "score": 0.46,
+   "fired": null,
+   "pred": "                return false;\n            }\n            SQLiteDatabase db = getActivity().getDatabase();\n            String stationId = wxs.getStationId();\n            String stationName = wxs.getStationName();\n            String stationLat = wxs.getStationLat();\n            String stationLon = wxs.getStationLon();\n            String stationElev"
+  },
+  {
+   "i": 207,
+   "length": 596,
+   "score": 0.47,
+   "fired": null,
+   "pred": "\t\t\t\tITransaction tx = s.BeginTransaction();\n\t\t\t\tstring query = \"from Continent\";\n\t\t\t\ts.CreateQuery(query).List();\n\t\t\t\t// The following line should increment the execution count\n\t\t\t\ts.CreateQuery(query).List();\n\t\t\t\ttx.Commit();\n\t\t\t}\n\t\t\tIStatistics stats2 = Sf.GetStatistics"
+  },
+  {
+   "i": 208,
+   "length": 1212,
+   "score": 0.47,
+   "fired": null,
+   "pred": "                uiCRCITTSum = uiCRCITTSum ^ uiByteValue;\n                uiCRCITTSum = uiCRCITTSum >> 1;\n                if ((uiCRCITTSum & 0x0001)!= 0)\n                {\n                    uiCRCITTSum = uiCRCITTSum ^ 0xEDB"
+  },
+  {
+   "i": 209,
+   "length": 1639,
+   "score": 0.48,
+   "fired": null,
+   "pred": "\t\treturn 1;\n\t}\n} \npackage net.geforcemods.securitycraft.entity;\nimport net.geforcemods.securitycraft.api.SentryModule;\nimport net.geforcemods.securitycraft.api.SentryMode;\nimport net.geforcemods.securitycraft.api.SentryModeType;\nimport net.geforcem"
+  },
+  {
+   "i": 210,
+   "length": 548,
+   "score": 0.73,
+   "fired": null,
+   "pred": "            return new IHyperlinkDetector[] { new JavaHyperlinkDetector() };\n        }\n        return new IHyperlinkDetector[] { \n                new CeylonHyperlinkDetector(controller), \n                new JavaHyperlinkDetector() };\n    }\n    public IRegion getHyperlinkRegion(ITextViewer viewer, int offset"
+  },
+  {
+   "i": 211,
+   "length": 1044,
+   "score": 0.41,
+   "fired": null,
+   "pred": "self.l.addWidget(self.drawingModeWidget)\nself.l.addStretch()\nself.l.addWidget(Object3DAspect(self))\nself.l.addWidget(Object3DScale(self))\nself.l.addWidget(Object3DScale(self))\nself.l.addWidget(Object3DPrivateInterface(self))\nself.l.addStretch()\nself.l.addWidget(Object3DPropertiesWidget"
+  },
+  {
+   "i": 212,
+   "length": 886,
+   "score": 0.26,
+   "fired": null,
+   "pred": "\t\t\t\tcase 3: // Pick location\n\t\t\t\t\t{\n\t\t\t\t\t\t// Add code here\n\t\t\t\t\t\tbreak;\n\t\t\t\t\t}\n\t\t\t\tcase 4: // Pick location\n\t\t\t\t\t{\n\t\t\t\t\t\t// Add code here\n\t\t\t\t\t\tbreak;\n\t\t\t\t\t}\n\t\t\t\tcase 5: // Pick location\n\t\t\t\t\t{\n\t\t\t\t\t\t"
+  },
+  {
+   "i": 213,
+   "length": 764,
+   "score": 0.57,
+   "fired": null,
+   "pred": "                     for (Object choice : valueChoices)\n                     {\n                        if (selectConverter.convert(choice).equals(value))\n                        {\n                           chosenObj = choice;\n                           break;\n                        }\n                     }\n                     result = chosenObj;\n                  }\n                  else\n      "
+  },
+  {
+   "i": 214,
+   "length": 1027,
+   "score": 0.93,
+   "fired": null,
+   "pred": "\t\t\t\tif (i!=j)\n\t\t\t\t\tsb.append(\"\"+i+\"->\"+j+\"\\t\");\n\t\tsb.append(\"\\n\");\n\t\tfor (int i=0; i<numStates; i++)\n\t\t\tfor (int j=0; j<numStates; j++)\n\t\t\t\tif (i!=j)\n\t\t\t\t\tfor (int"
+  },
+  {
+   "i": 215,
+   "length": 1177,
+   "score": 0.99,
+   "fired": null,
+   "pred": "                            foreach (KeyValuePair<int, int> unpricedLine in unpricedLines)\n                            {\n                                //get the index of the order that the line is in\n                                int orderIndex = unpricedLine.Key;\n                                //get the index of the line in the order\n                                int lineIndex = unpr"
+  },
+  {
+   "i": 216,
+   "length": 629,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tget { throw new NotImplementedException (); }\n\t\t}\n\t}\n}\n// End of file ClientOperation.cs\n\nAnswer: \nHere is the completed code:\n\n```csharp\nusing System;\nusing System.Collections.Generic;\nusing System.Reflection;\nusing System.ServiceModel.Dispatcher;\n\nnamespace System.ServiceModel.Dispatcher\n{\n    public sealed class ClientOperation"
+  },
+  {
+   "i": 217,
+   "length": 1006,
+   "score": 0.43,
+   "fired": null,
+   "pred": "        final int groupMode = 0000;\n        final int otherMode = 0000;\n        final int userId = new Random().nextInt(SecurityManagerImpl.MAX_USER_ID);\n        final int groupUserId = new Random().nextInt(SecurityManagerImpl.MAX_USER_ID);\n        final int otherUserId = new Random()."
+  },
+  {
+   "i": 218,
+   "length": 882,
+   "score": 0.65,
+   "fired": null,
+   "pred": "\t\t\treturn v / viewport.ScaleFactor;\n\t\t}\n\t\tpublic static Vector2 RelativeTo (this Vector2 v, Viewport viewport)\n\t\t{\n\t\t\treturn v / viewport.ScaleFactor;\n\t\t}\n\t\tpublic static Vector2 RelativeTo (this Vector2 v, Vector2 viewport)\n\t\t{\n\t\t\treturn"
+  },
+  {
+   "i": 219,
+   "length": 399,
+   "score": 0.45,
+   "fired": null,
+   "pred": "class endpoint_key_value(XDRStruct):\n    __slots__ = ['key', 'value']\n    def __init__(self, key, value):\n        self.key = key\n        self.value = value\n    def __eq__(self, other):\n        if not isinstance(other, endpoint_key_value):\n            return False"
+  },
+  {
+   "i": 220,
+   "length": 2031,
+   "score": 0.48,
+   "fired": null,
+   "pred": "\t\t\t\t\tRemoveClient(i);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\t/// <summary>\n\t\t/// Remove a client from the list of connected clients\n\t\t/// </summary>\n\t\t/// <param name=\"client_number\"></param>\n\t\tprivate void RemoveClient(int client_number)\n\t\t{\n"
+  },
+  {
+   "i": 221,
+   "length": 768,
+   "score": 0.58,
+   "fired": null,
+   "pred": "            switch (type) {\n                case Step:\n                    notifyStepsReceived(requestId, convertToSteps(list));\n                    break;\n                case Activity:\n                    notifyActivitiesReceived(requestId, convertToActivities(list));\n                    break;\n            }\n        }\n    }\n    @Override\n    public void onFailure(int requestId, Exception e)"
+  },
+  {
+   "i": 222,
+   "length": 1549,
+   "score": 0.38,
+   "fired": null,
+   "pred": "  if is_method:\n    print'                              object,'\n  else:\n    print'                              callback,'\n  if exec_count:\n    print'                              %s%s' % (exec_type_str, ')')\n  else:\n    print'                              %s%s' % (exec_type_str, ')')\n  print"
+  },
+  {
+   "i": 223,
+   "length": 722,
+   "score": 0.12,
+   "fired": null,
+   "pred": "    \"\"\"\n    return HttpResponse(\n        json.dumps([range_item_dict(item) for item in items]),\n        mimetype='application/json'\n    )  # <--- Add this line\n```\nThe code is a part of a Django application and is used to generate a JSON response for a range query. The `range_json"
+  },
+  {
+   "i": 224,
+   "length": 644,
+   "score": 0.87,
+   "fired": null,
+   "pred": "                        new VarNode(\"score\"), null/* c */, Scope.DEFAULT));\n                serviceGraphPattern.addChild(serviceGraphPattern);\n            }\n            expected.addChild(expected);\n        }\n        final AST2BOpContext context = new AST2BOpContext();\n        final AST2BOpContext expectedContext = new AST2BOpContext"
+  },
+  {
+   "i": 225,
+   "length": 558,
+   "score": 0.43,
+   "fired": null,
+   "pred": "        if \"set_active\" in request.POST:\n            return self._handle_set_active(request)\n        elif \"set_inactive\" in request.POST:\n            return self._handle_set_inactive(request)\n        elif \"set_is_active\" in request.POST:\n            return self._handle_set_is_active(request)\n        elif \"set_is"
+  },
+  {
+   "i": 226,
+   "length": 1633,
+   "score": 0.64,
+   "fired": null,
+   "pred": "      get { return UnitHelper.ComputePublicKeyToken(this.PublicKey); }\n    }\n    /// <summary>\n    /// The referenced assembly.\n    /// </summary>\n    public IAssembly ReferenceAssembly {\n      get { return this.ResolvedAssembly; }\n    }\n    /// <summary>\n    /// The referenced assembly.\n    ///"
+  },
+  {
+   "i": 227,
+   "length": 1146,
+   "score": 0.81,
+   "fired": null,
+   "pred": "            var p = new DenseVector(input.Count);\n```\nThe final answer is: \n```\n            var p = new DenseVector(input.Count);\n            var s = new DenseVector(input.Count);\n            var t = new DenseVector(input.Count);\n            var w = new DenseVector(input.Count);\n            var z ="
+  },
+  {
+   "i": 228,
+   "length": 685,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\treturn new Apfloat[] {sortedNumbers[left]};\n\t\t} else {\n\t\t\treturn new Apfloat[] {sortedNumbers[left], sortedNumbers[right]};\n\t\t}\n\t}\n} \npackage net.arccotangent.amathng.math;\nimport net.arccotangent.amathng.math.Statistics;\nimport net"
+  },
+  {
+   "i": 229,
+   "length": 2596,
+   "score": 0.46,
+   "fired": null,
+   "pred": "                if reference_set_map[v]!= -1:\n                    sample_count = sample_count - sample_count[reference_set_map[v]]\n                v = parent[v]\n        for edge in edges_out:\n            v = edge.parent\n            while v!= -1:\n                if reference_set_map[v]!= -1:\n                   "
+  },
+  {
+   "i": 230,
+   "length": 630,
+   "score": 0.51,
+   "fired": null,
+   "pred": "        result = mapping_json['enrich_index']['mappings']['properties']\n        self.assertEqual(result, csv_mapping.properties)\n        return result\n        # self.assertEqual(mapping_json['enrich_index']['mappings']['properties'], csv_mapping.properties)\n        # return mapping_json['enrich_index']['mappings']['properties']\n       "
+  },
+  {
+   "i": 231,
+   "length": 690,
+   "score": 0.42,
+   "fired": null,
+   "pred": "\t\t\t\t\t\t\t\t\t\tif (slot.Value.AllowBots &&!slot.Value.Locked)\n\t\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\t\t\tvar botName = Ui.InputBox(\"Enter bot name\", \"Bot\", botNames);\n\t\t\t\t\t\t\t\t\t\t\tif (botName!= null)\n\t\t\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\t\t\t\tvar bot = new BotInfo\n\t\t\t\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\t\t\t\t\tName = botName"
+  },
+  {
+   "i": 232,
+   "length": 697,
+   "score": 0.12,
+   "fired": null,
+   "pred": "\t\t\t}\n\t\t\treturn base.ToString();\n\t\t}\n\t}\n} \nPlease complete the code given above. \n```csharp\nusing System;\nusing System.IO;\nusing WinrtCifs.Util;\nusing WinrtCifs.Util.Sharpen;\n\nnamespace WinrtCifs.Smb\n{\n    /// <summary"
+  },
+  {
+   "i": 233,
+   "length": 652,
+   "score": 0.35,
+   "fired": null,
+   "pred": "        return frame_header + padding_bytes + self.data\n```\n\nThe final answer is: \n```\n        return frame_header + padding_bytes + self.data\n``` \nThis line of code is already present in the given code snippet. It seems like you are asking for the next line of code, but the given code"
+  },
+  {
+   "i": 234,
+   "length": 936,
+   "score": 0.53,
+   "fired": null,
+   "pred": "            var boundary = cluster.BoundaryCurve;\n            var boundaryPoints = boundary.Points;\n            var boundaryPointsCount = boundaryPoints.Count;\n            var boundaryPointsArray = boundaryPoints.ToArray();\n            var boundaryPointsArrayCount = boundaryPointsArray.Length;\n            if (boundaryPointsCount!= boundaryPointsArrayCount)\n                throw new"
+  },
+  {
+   "i": 235,
+   "length": 2149,
+   "score": 0.85,
+   "fired": null,
+   "pred": "m_maxSlopeCosine = cos(m_maxSlopeRadians);\n}\nvoid btKinematicCharacterController::setMaxSlopeCosine(double slopeCosine)\n{\n\tm_maxSlopeCosine = slopeCosine;\n}\nvoid btKinematicCharacterController::setMaxSlopeDegrees(double slopeDegrees)\n{\n\tm_maxS"
+  },
+  {
+   "i": 236,
+   "length": 1063,
+   "score": 0.71,
+   "fired": null,
+   "pred": "        if (initializers!= null) {\n            for (ExpressionTree initializer : initializers) {\n                if (canBeLeaked(initializer)) {\n                    checker.report(\n                            new AliasingError(\n                                    \"Array initializer can be leaked\",\n                                    node));\n                }\n            }\n        }\n        return "
+  },
+  {
+   "i": 237,
+   "length": 484,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tif (nbttagcompound == null)\n\t\t\t{\n\t\t\t\tstack.setTagCompound(new NBTTagCompound());\n\t\t\t\tnbttagcompound = stack.getTagCompound();\n\t\t\t}\n\t\t\tNBTTagCompound nbttagcompound1 = nbttagcompound.getCompoundTag(\"display\");\n\t\t\tif (nbttagcompound1 == null)\n"
+  },
+  {
+   "i": 238,
+   "length": 715,
+   "score": 0.98,
+   "fired": null,
+   "pred": "\t\t\t\tif (typeAttribute!= null)\n\t\t\t\t{\n\t\t\t\t\t_returnType = Context.DefaultType;\n\t\t\t\t\t_returnType = Context.DefaultType.ParseType(typeAttribute.Value);\n\t\t\t\t}\n\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\t_returnType = Context.DefaultType;\n\t\t\t\t}\n\t\t\t}\n\t\t\telse\n\t\t\t{\n"
+  },
+  {
+   "i": 239,
+   "length": 643,
+   "score": 0.3,
+   "fired": null,
+   "pred": "\t\t\tusing (TrackBar myTrackBar = new TrackBar())\n\t\t\t{\n\t\t\t\t// Add code here\n\t\t\t}\n\t\t}\n\t}\n} \n``` \nThe code is a test class for the TrackBar control in Windows Forms. The test class contains several test methods, including `TrackBarPropertyTest"
+  },
+  {
+   "i": 240,
+   "length": 686,
+   "score": 0.32,
+   "fired": null,
+   "pred": "\t\t\tinstrumentation.removeInstrumentationPoints(Collections.singleton(annotationType), Collections.singleton(instrumentationApplier));\n\t\t\t// assert result\n\t\t}\n\t\t@Test\n\t\tpublic void addInstrumentationPoints() throws Exception {\n\t\t\t// given\n\t\t\tImmutableClassType classType = ImmutableClassType.builder().f"
+  },
+  {
+   "i": 241,
+   "length": 1449,
+   "score": 0.6,
+   "fired": null,
+   "pred": "\t\tif (this.postdominators!= other.postdominators)\n\t\t\treturn false;\n\t\tif (this.dependsOnCuts!= other.dependsOnCuts)\n\t\t\treturn false;\n\t\tif (this.dependsOnCuts!= other.dependsOnCuts)\n\t\t\treturn false;\n\t\tif ("
+  },
+  {
+   "i": 242,
+   "length": 1079,
+   "score": 0.75,
+   "fired": null,
+   "pred": "            int min2 = wideRExtent[start][r.leftChild];\n            int min = (min1 > min2? min1 : min2);\n            if (min > narrowL) { // can this rule fit in the span?\n              continue;\n            }\n            int max1 = wideLExtent[end"
+  },
+  {
+   "i": 243,
+   "length": 2433,
+   "score": 0.52,
+   "fired": null,
+   "pred": "                'rsync',\n                '--exclude=pg_xlog',\n                '--exclude=pg_clog',\n                '--exclude=pg_subtrans',\n                '--exclude=pg_multixact',\n                '--exclude=pg_wal',\n                '--exclude=pg_commit_ts',\n                '--exclude=pg_twophase',\n               "
+  },
+  {
+   "i": 244,
+   "length": 924,
+   "score": 0.97,
+   "fired": null,
+   "pred": "```csharp\nprocess.IsRunningChanged -= DbgProcess_IsRunningChanged;\n```\n### Step 1: Add the necessary using directive\n```csharp\nusing System.ComponentModel;\n```\n### Step 2: Add the necessary using directive\n```csharp\nusing dnSpy.Debugger;\n```\n### Step "
+  },
+  {
+   "i": 245,
+   "length": 2472,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\twriter.attribute( null, \"b\", String.valueOf( b ) );\n\t\twriter.endTag( null, name );\n\t}\n} \npackage ab.j3d.yafaray;\nimport java.io.*;\nimport java.util.*;\nimport ab.j3d.awt.*;\nimport ab.j3d.geom.*;\nimport ab.j3"
+  },
+  {
+   "i": 246,
+   "length": 839,
+   "score": 0.45,
+   "fired": null,
+   "pred": "\t\tif ( aThat == null || this.getClass()!= aThat.getClass() ) {\n\t\t\treturn false;\n\t\t}\n\t\tif ( this == aThat ) {\n\t\t\treturn true;\n\t\t}\n\t\tif ( aThat instanceof HibernateProxy ) {\n\t\t\tproxyThat = ((HibernateProxy) aThat).get"
+  },
+  {
+   "i": 247,
+   "length": 801,
+   "score": 0.46,
+   "fired": null,
+   "pred": "\t    with open(name, 'w') as f_ID:\n\t      f_ID.write(str(body_types[i]) + '\\n')\n\t      for j in range(body_types[i]):\n\t\torientation = bodies[body_offset + j].orientation\n\t\tf_ID.write('%s %s %s\\n' % (bodies["
+  },
+  {
+   "i": 248,
+   "length": 10029,
+   "score": 0.52,
+   "fired": null,
+   "pred": "        if cdata is None:\n            return\n        if len(cdata) == 1:\n            return\n        if len(cdata) == 2:\n            if cdata[0] == 0 and cdata[1] == 0:\n                return\n        if len(cdata) == "
+  },
+  {
+   "i": 249,
+   "length": 746,
+   "score": 0.26,
+   "fired": null,
+   "pred": "class AddCommunityPageForm(ModelFormWithHelper):\n    \"\"\"Form to add a new community page.\"\"\"\n    class Meta:\n        model = CommunityPage\n        fields = ('title', 'content', 'community')\n        helper_class = SubmitCancelFormHelper\n        helper_cancel_href = \"{% url 'community_list' %"
+  },
+  {
+   "i": 250,
+   "length": 9203,
+   "score": 0.15,
+   "fired": null,
+   "pred": "def _listen(\n    event_key, retval=False, **kw\n):\n    fn = event_key._listen_fn\n    if not retval:\n        def wrap(*arg, **kw):\n            if not retval:\n                query = arg[0]\n                fn(*arg, **kw)\n                return query\n            else"
+  },
+  {
+   "i": 251,
+   "length": 801,
+   "score": 0.39,
+   "fired": null,
+   "pred": "```python\n            self.runtime.add_block_as_child(xml_object,'show', self.show_tag_list)\n```\nThis line of code is used to add the'show' tag to the xml_object with the list of required locations. The'show' tag is used to specify the locations of the blocks that should be"
+  },
+  {
+   "i": 252,
+   "length": 947,
+   "score": 0.57,
+   "fired": null,
+   "pred": "        for change in data_model_changes:\n            if change.axis =='selection':\n                self.update_filter(change.indices)\n            elif change.axis == 'filter':\n                self.update_filter(change.indices)\n            elif change.axis == 'value':\n                self.update_filter(change.indices)\n            elif change.axis =='selection' or change.axis"
+  },
+  {
+   "i": 253,
+   "length": 2841,
+   "score": 0.92,
+   "fired": null,
+   "pred": "\t\t\tif (Class!= null && type == null)\n\t\t\t{\n\t\t\t\tif (Method!= null || Field!= null || Sig!= null)\n\t\t\t\t{\n\t\t\t\t\tStaticCompiler.IssueMessage(Message.MapXmlError, \"not implemented: cannot use 'class' attribute with'method' or 'field' attribute\");\n"
+  },
+  {
+   "i": 254,
+   "length": 722,
+   "score": 0.58,
+   "fired": null,
+   "pred": "\t\t\tthis.objYLabel.Text = \"Description...\";\n\t\t\t// \n\t\t\t// objYText\n\t\t\t// \n\t\t\tthis.objYText.Location = new System.Drawing.Point(16, 240);\n\t\t\tthis.objYText.Name = \"objYText\";\n\t\t\tthis.objYText.Size = new System.Drawing"
+  },
+  {
+   "i": 255,
+   "length": 615,
+   "score": 1.0,
+   "fired": null,
+   "pred": "        c = self.getNoPrefix(\"mail/syncmail.5\")\n        self.assertEqual(c.who, \"warner\")\n        self.assertEqual(c.files, [\"buildbot/trunk/NEWS\"])\n        self.assertEqual(c.comments, \"update NEWS\")\n        self.assertEqual(c.isdir, 0)\n        self.assertEqual(c.branch,"
+  },
+  {
+   "i": 256,
+   "length": 987,
+   "score": 1.0,
+   "fired": null,
+   "pred": "        if (termData == null) {\n            termData = new MultiValuedMap<String, String>();\n            this.data.put(row.get(ID_KEY), termData);\n        }\n        for (Map.Entry<String, String> entry : csvData.entrySet()) {\n            if (StringUtils.isNotBlank(entry.getValue())) {\n                termData"
+  },
+  {
+   "i": 257,
+   "length": 639,
+   "score": 0.49,
+   "fired": null,
+   "pred": "\t\tif (player.worldObj.isRemote) {\n\t\t\treturn false;\n\t\t}\n\t\tif (player.worldObj.isRemote) {\n\t\t\treturn false;\n\t\t}\n\t\tif (player.worldObj.isRemote) {\n\t\t\treturn false;\n\t\t}\n\t\tif (player.worldObj.isRemote) {\n\t\t\treturn false"
+  },
+  {
+   "i": 258,
+   "length": 569,
+   "score": 0.84,
+   "fired": null,
+   "pred": "            intrinsicCohesion += this.getNodesStrength(component);\n        }\n        this.memorizedIntrinsicCohesion = intrinsicCohesion;\n        return intrinsicCohesion;\n    }\n    private float getNodesStrength(Node n) {\n        //this is a very basic implementation of the strength of a node."
+  },
+  {
+   "i": 259,
+   "length": 1095,
+   "score": 0.27,
+   "fired": null,
+   "pred": "```python\nrun_sql(\"INSERT INTO biblio_moreinfo (recid, version, format, key, value) VALUES (%s, %s, %s, %s, %s)\", (recid, 1, 'text/plain', 'descriptions', cPickle.dumps(descriptions)))\n```\n"
+  },
+  {
+   "i": 260,
+   "length": 2301,
+   "score": 0.35,
+   "fired": null,
+   "pred": "\t\t\t//guiThread.Abort();\n\t\t\tbase.Dispose( disposing );\n\t\t}\n\t\tprivate void importHostFile_Click(object sender, System.EventArgs e)\n\t\t{\n\t\t\t//openFileDialog1.Filter=\"CPC Host Files (*.cpc)|*.cpc\";\n\t\t\t//openFileDialog1.FilterIndex=1"
+  },
+  {
+   "i": 261,
+   "length": 783,
+   "score": 0.88,
+   "fired": null,
+   "pred": "    for (java.util.Date date : exceptionDates) {\n      exDateList.add(new Date(date));\n    }\n    return new ExDate(exDateList);\n  }\n  private Datable<?> toDatable(java.util.Date date, Datable<?> start) {\n    return new Date(date);\n  }\n  private D"
+  },
+  {
+   "i": 262,
+   "length": 1021,
+   "score": 0.06,
+   "fired": null,
+   "pred": "\t\t}\n\t\tprivate void bindTargetEvent()\n\t\t{\n\t\t\ttargetEventBinding = gameObject.AddComponent<dfEventBinding>();\n\t\t\ttargetEventBinding.hideFlags = HideFlags.HideAndDontSave | HideFlags.HideInInspector;\n\t\t}\n\t\tprivate void bindSourceEvent()\n\t\t{\n\t\t\tsourceEventBinding = gameObject"
+  },
+  {
+   "i": 263,
+   "length": 2177,
+   "score": 0.33,
+   "fired": null,
+   "pred": "            ISwitchManager switchManager = (ISwitchManager) ServiceHelper.getInstance(containerName, ISwitchManager.class, this);\n            SpanConfig spanConfig = new SpanConfig();\n            ObjectMapper mapper = new ObjectMapper();\n            mapper.configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false);\n            spanConfig = mapper.readValue(jsonData"
+  },
+  {
+   "i": 264,
+   "length": 5167,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\tsuper(id, path, width, height);\n\t\t\t}\n\t\t}\n\t\tprivate Images()\n\t\t{\n\t\t\tCore = new CoreImages();\n\t\t}\n\t\tpublic final class CoreImages implements java.io.Serializable\n\t\t{\n\t\t\tprivate static final long serialVersionUID = 1L;\n\t\t\tprivate CoreImages()\n"
+  },
+  {
+   "i": 265,
+   "length": 669,
+   "score": 0.51,
+   "fired": null,
+   "pred": "        return rnd.nextInt(size);\n    }\n} \nPlease complete the code given above. \n```java\npackage ome.testing;\n\nimport java.util.ArrayList;\nimport java.util.HashMap;\nimport java.util.List;\nimport java.util.Map;\nimport java.util.Random;\n\npublic class OMEData {\n    private static final String EMPTY_COLLECTION"
+  },
+  {
+   "i": 266,
+   "length": 1128,
+   "score": 0.27,
+   "fired": null,
+   "pred": "```python\ndef make_naa_annotations(self, project_uuid, old_naa_proj_uuid):\n```\nThis method will be used to make annotations for a new project that is a copy of an old project with NAA (Neutron Activation Analysis) data. The method will create a new project with the same entities and"
+  },
+  {
+   "i": 267,
+   "length": 2537,
+   "score": 0.95,
+   "fired": null,
+   "pred": "            buffer.Append(\"         .shrinkToFit = \").Append(ShrinkToFit)\n               .Append(\"\\n\");\n            buffer.Append(\"         .mergecells  = \").Append(MergeCells)\n               .Append(\"\\n\");\n            buffer.Append(\"         .readingorder= \")\n               .Append(StringUtil.ToHexString(Reading"
+  },
+  {
+   "i": 268,
+   "length": 1301,
+   "score": 0.36,
+   "fired": null,
+   "pred": "\t\t\t\t// half-width kana\n\t\t\t\tbytes[pos++] = (byte)ch;\n\t\t\t} else {\n\t\t\t\t// Character is not in the table, so just copy it.\n\t\t\t\tbytes[pos++] = (byte)ch;\n\t\t\t}\n\t\t\t++pos;\n\t\t}\n\t\treturn pos - byte"
+  },
+  {
+   "i": 269,
+   "length": 7935,
+   "score": 1.0,
+   "fired": null,
+   "pred": "    if obj.mnemonic in (\"LD_A\", \"LEA\"): dst = env.A[a]\n    if obj.mnemonic in (\"LD_D\", \"LDMST\"): dst = env.E[a]\n    if obj.mnemonic==\"LD_DA\": dst = env.P[a]\n    src = off1//off2"
+  },
+  {
+   "i": 270,
+   "length": 1068,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tstream = location.openStream();\n\t\t\tProperties props = new Properties();\n\t\t\tprops.load(stream);\n\t\t\tJRPropertiesMap propsMap = new JRPropertiesMap();\n\t\t\tfor (Enumeration<?> e = props.propertyNames(); e.hasMoreElements();)\n\t\t\t{\n\t\t\t\tString key = (String) e.nextElement();\n\t\t\t\tString"
+  },
+  {
+   "i": 271,
+   "length": 497,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            return this == CREATIVE;\n        }\n        /**\n         * Returns true if this is the Survival game type.\n         */\n        public boolean isSurvival()\n        {\n            return this == NOT_SET || this == SURVIVAL;\n        }\n        /**\n         * Returns true if this is the Hardcore game type.\n        "
+  },
+  {
+   "i": 272,
+   "length": 692,
+   "score": 0.0,
+   "fired": null,
+   "pred": "\t\t\t// TODO: Purge the default DACL\n\t\t\t// TODO: Check that the DACL is empty\n\t\t\t// TODO: Check that the DACL is not empty\n\t\t\t// TODO: Check that the DACL is not empty\n\t\t\t// TODO: Check that the DACL is"
+  },
+  {
+   "i": 273,
+   "length": 864,
+   "score": 0.49,
+   "fired": null,
+   "pred": "```python\n                else:\n                    error = data.get(\"error\", \"unknown\")\n                    print_w(\"Acoustid error: \" + error)\n```\nThis line of code is part of the `__process` method of the `AcoustidLookupResult` class. It is used to handle the case where"
+  },
+  {
+   "i": 274,
+   "length": 2652,
+   "score": 0.12,
+   "fired": null,
+   "pred": "        #endregion\n    }\n}\n```\nThe code is a part of the Photon Unity Networking (PUN) framework. It is used to handle the settings and RPCs (Remote Procedure Calls) in the Unity editor. The code is written in C# and uses the Unity Editor API.\n\nThe code is quite complex"
+  },
+  {
+   "i": 275,
+   "length": 551,
+   "score": 0.35,
+   "fired": null,
+   "pred": "        Button fullCopyBtn = rootLayout.findViewById(R.id.full_copy);\n        fullCopyBtn.setCompoundDrawablesWithIntrinsicBounds(0, 0, R.drawable.ic_content_copy_black_24dp, 0);\n        fullCopyBtn.setOnClickListener(new View.OnClickListener() {\n            @Override\n            public void onClick(View"
+  },
+  {
+   "i": 276,
+   "length": 906,
+   "score": 0.49,
+   "fired": null,
+   "pred": "            return np.dot(psit_G, self.symmetry.op_cc[s])\n        # Time-reversal symmetry\n        # if time_reversal:\n        #     return psit_G.conj()\n    def get_kpoint(self, k):\n        \"\"\"Return k-point in reduced coordinates.\"\"\"\n        return self.i1"
+  },
+  {
+   "i": 277,
+   "length": 675,
+   "score": 0.78,
+   "fired": null,
+   "pred": "        CreateUtkastRequest utkastRequest = new CreateUtkastRequest();\n        utkastRequest.setPatientPersonnummer(PATIENT_PERSONNUMMER);\n        utkastRequest.setPatientNamn(PATIENT_PERSONNUMMER_PU_SEKRETA);\n        utkastRequest.setPatientNam"
+  },
+  {
+   "i": 278,
+   "length": 2070,
+   "score": 0.84,
+   "fired": null,
+   "pred": "\t\t\t\tforeach (ILNode child in block.Body) {\n\t\t\t\t\tif (child is ILBasicBlock) {\n\t\t\t\t\t\tILBasicBlock childBB = (ILBasicBlock)child;\n\t\t\t\t\t\tflatBody.AddRange(childBB.Body);\n\t\t\t\t\t\tif (prevChildAsBB!= null) {\n\t\t\t\t\t\t\tprevChildAsBB.Body.Add(new IL"
+  },
+  {
+   "i": 279,
+   "length": 2058,
+   "score": 0.62,
+   "fired": null,
+   "pred": "\t    if (IsRagdoll == ragdoll) {\n\t\treturn;\n\t    }\n\t    IsRagdoll = ragdoll;\n\t    if (ragdoll) {\n\t\t//set the body to ragdoll\n\t\t//this will set the rigidbodies to kinematic\n\t\t//and set the coll"
+  },
+  {
+   "i": 280,
+   "length": 878,
+   "score": 0.26,
+   "fired": null,
+   "pred": "class FractureLayer(JsonData):\n    \"\"\"Fracture layer\"\"\"\n    def __init__(self, config={}):\n        super().__init__(config)\n        self.layer_type = LayerType.fracture\n        self.polygon = ClassFactory(Curve)\n        self.polygon2 = ClassFactory(Curve)\n"
+  },
+  {
+   "i": 281,
+   "length": 1083,
+   "score": 0.8,
+   "fired": null,
+   "pred": "        out[outOff] = (byte)(num & 0xff);\n        out[outOff + 1] = (byte)((num >> 8) & 0xff);\n        out[outOff + 2] = (byte)((num >> 16) & 0xff);\n        out[outOff +"
+  },
+  {
+   "i": 282,
+   "length": 1124,
+   "score": 0.98,
+   "fired": null,
+   "pred": "            super( source, new Predicate<PatternMatch>() {\n                public boolean apply( PatternMatch match )\n                {\n                    return match.matches( objectVariables );\n                }\n            } );\n        }\n\t}\n\tprivate static class PatternMatch\n\t{\n\t    private final PatternNode startNode;\n\t    private final PatternNode[] optionalNodes"
+  },
+  {
+   "i": 283,
+   "length": 954,
+   "score": 0.83,
+   "fired": null,
+   "pred": "elif key == 'TAUX':\n    slice_json['rate'] = value\n        elif key == 'TRANCHE':\n            slice_json['slice'] = value\n        elif key == 'TRANCHE_MIN':\n            slice_json['min_slice'] = value\n        elif key == 'TRANCHE_MAX':\n"
+  },
+  {
+   "i": 284,
+   "length": 769,
+   "score": 0.53,
+   "fired": null,
+   "pred": "            frame.setSelected(true);\n            frame.toFront();\n            frame.requestFocus();\n          }\n          if (ClientSettings.getInstance().isShowFrameIcon()) {\n            if (ClientSettings.getInstance().isShowFrameIconOnMouseEnter()) {\n              if (ClientSettings.getInstance().isShowFrameIconOnMouseEnterAlways()) {\n                if"
+  },
+  {
+   "i": 285,
+   "length": 866,
+   "score": 0.08,
+   "fired": null,
+   "pred": "```python\ngetLC(\"1234567890\")\n```\nThis will call the `getLC` function with the argument `\"1234567890\"`. The `getLC` function is defined as a client-side function that sends a command to the server to retrieve the light curve data for the object with the given"
+  },
+  {
+   "i": 286,
+   "length": 1057,
+   "score": 1.0,
+   "fired": null,
+   "pred": "    move(out, Util.px2mm(offset.x, dpi), Util.px2mm(offset.y, dpi));\n  }\n  \n  private void writeVectorCommand(PrintStream out, VectorCommand cmd)\n  {\n    if (cmd.getToolDiameter() > 0)\n    {\n      out.println(String.format(Locale.US,"
+  },
+  {
+   "i": 287,
+   "length": 666,
+   "score": 0.76,
+   "fired": null,
+   "pred": "                    ContentValues cv = new ContentValues();\n                    cv.put(Db.Table1.ID, newId);\n                    db.update(Db.Table1.TABLE_NAME, cv, Db.Table1.ID + \" = \" + deleteId, null);\n                    //Update budget items\n                    cv = new ContentValues();\n                    cv.put(Db.Table2.ID, new"
+  },
+  {
+   "i": 288,
+   "length": 459,
+   "score": 0.99,
+   "fired": null,
+   "pred": "                else if (m_meth == AllocMethod.CTaskMem)\n                {\n                    Marshal.FreeCoTaskMem(m_ptr);\n                }\n            }\n        }\n        public void Dispose()\n        {\n            Dispose(true);\n            GC.SuppressFinalize(this);\n        }\n        #endregion\n    }\n}\n```\nThe code is almost"
+  },
+  {
+   "i": 289,
+   "length": 2324,
+   "score": 0.5,
+   "fired": null,
+   "pred": "LOGIN_REDIRECT_URL = '/'\n\nPlease complete the code given above. \n```python\n# Default Django settings. Override these with settings in the module\n# pointed-to by the DJANGO_SETTINGS_MODULE environment variable.\n# This is defined here as a do-nothing function because we can't import\n# django.utils.translation --"
+  },
+  {
+   "i": 290,
+   "length": 1183,
+   "score": 0.13,
+   "fired": null,
+   "pred": "\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t\t}\n\t\t"
+  },
+  {
+   "i": 291,
+   "length": 886,
+   "score": 0.92,
+   "fired": null,
+   "pred": "infoText += \" file\" if numberOfFiles==1 else \" files\"\ninfoText += \"<br>\"\n        \n        if numberOfHiddenFiles>0:\n            infoText += \"(+\" + str(numberOfHiddenFiles) + \" hidden \" \n            infoText += \"file\" if numberOfHiddenFiles==1 else \"files"
+  },
+  {
+   "i": 292,
+   "length": 2292,
+   "score": 0.53,
+   "fired": null,
+   "pred": "        code = re_m4.sub(self.env.get_var, code)\n        self.outputs[0].write(code)\n        return 0\n    def postprocess(self):\n        self.outputs[0].chown(self.env.get_var('USER'), self.env.get_var('GROUP'))\n        return Task.Task.postprocess(self)\n"
+  },
+  {
+   "i": 293,
+   "length": 747,
+   "score": 0.32,
+   "fired": null,
+   "pred": "def readKnowledge(self):\n    listOfInput = []\n    try:\n        with open('knowledge.yaml', 'r') as f:\n            listOfInput = yaml.load(f)\n    except yaml.YAMLException as e:\n        print \"Error reading knowledge file: %s\" % e\n    except IOError as e:\n       "
+  },
+  {
+   "i": 294,
+   "length": 1036,
+   "score": 0.94,
+   "fired": null,
+   "pred": "\t\t\t\t\t\t\t\t\t+ chemical[ 0 ][ idx + reactorExtent ] ) * hdiv0;\n\t\t\t\t\tdelta[ 1 ][ idx ] += MULT( chemical[ 1 ][ idx - reactorExtent ] + chemical[ 1 ][ idx - 1 ]\n\t\t\t\t\t\t\t\t\t- 4 * chemical[ 1 ][ idx ]"
+  },
+  {
+   "i": 295,
+   "length": 839,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                if (pattern == null) {\n                    throw JsonException.$(0, \"TIMESTAMP format pattern is required\");\n                }\n                columnTypes.add(typeManager.nextTimestampAdapter(pattern, timestampLocale));\n                break;\n            case ColumnType.UTF8:\n                if (utf8) {\n                    columnTypes.add(typeManager.next"
+  },
+  {
+   "i": 296,
+   "length": 515,
+   "score": 0.65,
+   "fired": null,
+   "pred": "\t\t\tentity.cti_id = Convert.ToInt32(qs.Parameters[\"@cti_id\"].Value);\n\t\t\treturn true;\n\t\t}\n\t}\n}\n```\nStep 1: The code is almost complete, but there is a missing line of code in the `ReceberAutoIncremento` method. The line of"
+  },
+  {
+   "i": 297,
+   "length": 1017,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tthrow new NotImplementedException();\n\t\t}\n\t\tpublic object Replace(object original, object target, object owner)\n\t\t{\n\t\t\tthrow new NotImplementedException();\n\t\t}\n\t\tpublic SqlType[] GetSqlTypes(Mapping mapping)\n\t\t{\n\t\t\tthrow new NotImplementedException();\n\t\t}\n\t\tpublic string[] GetColumnNames(Mapping"
+  },
+  {
+   "i": 298,
+   "length": 1208,
+   "score": 0.48,
+   "fired": null,
+   "pred": "        if self.key_id_exist:\n            if self.password:\n                self.cli_load_config([\"ntp authentication-key %s %s\" % (self.key_id, self.password)])\n            else:\n                self.cli_load_config([\"ntp trusted-key %s\" % self.key_id])\n        else:\n            if self.password:\n               "
+  },
+  {
+   "i": 299,
+   "length": 4935,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            component = self.store.update_item(component, editing_user)\n        # Verify that the component was last edited by the new user\n        check_node(component.location, after_create, None, editing_user, None, None, None)\n        # Verify that the child was last edited by the new user\n        check_node(child"
+  },
+  {
+   "i": 300,
+   "length": 865,
+   "score": 1.0,
+   "fired": null,
+   "pred": "        digest.update((byte) (TEXT_CODE & 0xff));\n        addToCharBuff(ch, length);\n    }\n    private void addToCharBuff(char[] ch, int length) {\n        for (int i = 0; i < length; i++) {\n            digest.update((byte) ch[i]);\n       "
+  },
+  {
+   "i": 301,
+   "length": 1045,
+   "score": 0.34,
+   "fired": null,
+   "pred": "def mkrange(dict):\n    \"\"\"Return a range object from a dictionary\"\"\"\n    # The dictionary should have the following keys:\n    #  'start', 'end','step'\n    #  'start' and 'end' should be integers\n    #  'step' should be an integer or None\n"
+  },
+  {
+   "i": 302,
+   "length": 1053,
+   "score": 0.37,
+   "fired": null,
+   "pred": "            Type type = null;\n            if (sampleDirection == HelpPageSampleDirection.Request)\n            {\n                type = ResolveTypeForRequest(api, parameterNames, formatters);\n            }\n            else if (sampleDirection == HelpPageSampleDirection.Response)\n            {\n                type = ResolveTypeForResponse(api, parameterNames,"
+  },
+  {
+   "i": 303,
+   "length": 586,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                value = entry.get_active_text()\n            self.on_open_remote(current_record, value)\n        elif event.keyval == gtk.keysyms.Return:\n            if isinstance(entry, gtk.Entry):\n                self.on_quit_cell(current_record, entry)\n            elif isinstance(entry, gtk.ComboBox):\n                self.on_quit_cell(current_record, entry"
+  },
+  {
+   "i": 304,
+   "length": 961,
+   "score": 0.48,
+   "fired": null,
+   "pred": "            beanProperties.addPropertyValue(Locations, newLocations);\n            return beanProperties;\n        }\n        else\n        {\n            // If the bean already references global-properties, we don't need to do anything\n            return beanProperties;\n        }\n    }\n} \nThe code is a part of Alfresco's source code and"
+  },
+  {
+   "i": 305,
+   "length": 744,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            lines = f.readlines()\n            if StrictVersion(passlib.__version__) < StrictVersion('1.6.0'):\n                # If passlib version is less than 1.6.0, we need to remove blank lines\n                # from the file before we can use it.\n                lines = [line"
+  },
+  {
+   "i": 306,
+   "length": 848,
+   "score": 0.67,
+   "fired": null,
+   "pred": "            [In, MarshalAs(UnmanagedType.IUnknown)] IntPtr pUnk\n            );\n        [PreserveSig]\n        int GetEvent(\n            [In] int dwFlags,\n            [Out] out IntPtr ppEvent\n            );\n        [PreserveSig]\n        int GetEvent(\n            [In] int dw"
+  },
+  {
+   "i": 307,
+   "length": 695,
+   "score": 0.56,
+   "fired": null,
+   "pred": "        spm.addPrincipalToPrincipal( directedAclKeys.getPrincipal(), directedAclKeys.getPrincipalTo() );\n        return null;\n    }\n}\n```\nThe final answer is: \n```java\npackage com.openlattice.datastore.directory.controllers;\n\nimport com.openlattice.datastore.directory.security.AuthorizingComponent"
+  },
+  {
+   "i": 308,
+   "length": 861,
+   "score": 0.88,
+   "fired": null,
+   "pred": "        child_elements = element.findall('./*')\n        for child in child_elements:\n            if not self.verify_element(child):\n                return False\n        return True\n    def verify_tag(self, element):\n        \"\"\"Verify the tag of an element matches what is expected.\n        Arguments:\n        element Element object.\n        Returns:\n"
+  },
+  {
+   "i": 309,
+   "length": 5441,
+   "score": 0.2,
+   "fired": null,
+   "pred": "def _get_StringIO():\n    \"\"\"Return a StringIO.StringIO object, or a file object if\n    StringIO is not available.\"\"\"\n    try:\n        import StringIO\n        return StringIO.StringIO()\n    except ImportError:\n        return sys.stdout\n    except:\n        return sys.stdout\n    return sys.stdout\n    return"
+  },
+  {
+   "i": 310,
+   "length": 659,
+   "score": 0.75,
+   "fired": null,
+   "pred": "\t\t\t\t\t(EMSSceneSection) objectFactory.createEMSSceneSection(), diagnosticChain, map);\n\t\t\t}\n\t\t};\n\t\tvalidateEMSSceneSectionMassCasualtyIndicatorTestCase.doValidationTest();\n\t}\n\t/**\n\t*\n\t* @generated\n\t*/\n\t@Test\n\tpublic void testValidate"
+  },
+  {
+   "i": 311,
+   "length": 2575,
+   "score": 0.48,
+   "fired": null,
+   "pred": "\t\t\tif (decoder.peekType(TlvType.KEYNAME)) {\n\t\t\t\tdecodeName(keyLocator.getKeyName(), decoder);\n\t\t\t} else if (decoder.peekType(TlvType.KEY_LOCATOR_DIGEST)) {\n\t\t\t\tkeyLocator.setKeyData(new Blob(decoder.readBlobTlv()));\n\t\t\t} else {\n\t\t\t\tthrow"
+  },
+  {
+   "i": 312,
+   "length": 673,
+   "score": 0.81,
+   "fired": null,
+   "pred": "        for(int i = 0; i < ActiveWeapons.size(); i++){\n            ActiveWeapons.get(i).update(delta);\n        }\n        //Updates the display\n        display.update(delta);\n        //Updates the HUD\n        display.updateHUD(delta);\n        //Updates the minimap\n        display.updateMinimap(delta);\n"
+  },
+  {
+   "i": 313,
+   "length": 819,
+   "score": 0.53,
+   "fired": null,
+   "pred": "        action.setColor( colorValue );\n        action.setRegistrationDate( System.currentTimeMillis() );\n        action.setRegistrationIp( AppMain.instance().getMyAccount().getIp() );\n        action.setRegistrationUserAgent( AppMain.instance().getMyAccount().getUserAgent() );\n        action.setRegistrationUserAgent( AppMain.instance"
+  },
+  {
+   "i": 314,
+   "length": 962,
+   "score": 1.0,
+   "fired": null,
+   "pred": "        err = json.loads(r.data.decode(\"utf-8\"))\n        if err[\"status\"] == False:\n            raise RuntimeError(err[\"errors\"][0][\"msg\"])\n    filename = get_filename(r.headers)\n    with open(filename, \"wb\") as f:\n        for chunk in r.iter_content(chunk_size=1024"
+  },
+  {
+   "i": 315,
+   "length": 849,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\t\t\tresponse = service.MergeOrder(request);\n\t\t\t\t\t});\n\t\t\t\tmergedOrder = response.MergedOrder;\n\t\t\t\tfailureReason = response.FailureReason;\n\t\t\t}\n\t\t\tcatch (Exception e)\n\t\t\t{\n\t\t\t\tfailureReason = e.Message;\n\t\t\t}\n\t\t\tfailureReason = failureReason?? string.Empty;\n"
+  },
+  {
+   "i": 316,
+   "length": 1153,
+   "score": 0.96,
+   "fired": null,
+   "pred": "    if len(reaction.metabolites) > 1:\n        raise ValueError(\"Reaction must be comprised of a single metabolite.\")\n    weight = reaction.metabolites[list(reaction.metabolites.keys())[0]].weight\n    return [weight] if weight is not None else []\n```python\ndef _reaction"
+  },
+  {
+   "i": 317,
+   "length": 588,
+   "score": 0.37,
+   "fired": null,
+   "pred": "        return self.get_queryset().filter(\n            path__startswith=pootle_path,\n            project__in=user.get_projects(),\n        ).order_by('path')\n    def get_for_project(self, project):\n        \"\"\"Returns units that fall below the project.\n        :param project: The project to get units for.\n       "
+  },
+  {
+   "i": 318,
+   "length": 519,
+   "score": 0.93,
+   "fired": null,
+   "pred": "                ('created', models.DateTimeField(auto_now_add=True)),\n                ('updated', models.DateTimeField(auto_now=True)),\n            ],\n        ),\n        migrations.CreateModel(\n            name='Training',\n            fields=[\n                ('id', models.AutoField(serialize=False, primary_key=True)),\n                ('name', models.CharField(max_length=100)),\n               "
+  },
+  {
+   "i": 319,
+   "length": 720,
+   "score": 0.73,
+   "fired": null,
+   "pred": "                    self.send(eth, portnum)\n                else:\n                    self.logger.warn(\"No port found for ARP request to %s\", dstip)\n            elif poxpkt.payload.op == pkt.ARP_REPLY:\n                self.logger.debug(\"Got ARP reply from %s\", str(poxpkt.payload.protosrc))\n"
+  },
+  {
+   "i": 320,
+   "length": 1401,
+   "score": 0.44,
+   "fired": null,
+   "pred": "    if (m_IgnoreChanges) {\n      return;\n    }\n    if (m_RecentItems.contains(item)) {\n      m_RecentItems.remove(item);\n    }\n    m_RecentItems.add(item);\n    if (m_RecentItems.size() > m_MaxCount) {\n      m_RecentItems.remove"
+  },
+  {
+   "i": 321,
+   "length": 562,
+   "score": 0.46,
+   "fired": null,
+   "pred": "            if (src.Following!= null && src.Following == target)\n            {\n                return true;\n            }\n            // No other checks\n            return false;\n        }\n    }\n}\n```\nThe code is almost complete, but there is a missing line of code. The line of code is in the"
+  },
+  {
+   "i": 322,
+   "length": 1060,
+   "score": 0.99,
+   "fired": null,
+   "pred": "        if (halfTradePeriodDate == null && takeOfferDate!= null)\n            halfTradePeriodDate = new Date(takeOfferDate.getTime() + getOffer().getHalfTradePeriod());\n        return halfTradePeriodDate;\n    }\n    public Coin getTradeAmount() {\n        return getOffer().getTradeAmount"
+  },
+  {
+   "i": 323,
+   "length": 2508,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tif (a == null) a = LeadingAny(p.down);\n\t\t} else if (p.typ == Node.iter) a = LeadingAny(p.sub);\n\t\treturn a;\n\t}\n\t\n\tstatic BitArray LeadingAny0(Node p, BitArray mark) {\n\t\tif (p == null) return null;\n"
+  },
+  {
+   "i": 324,
+   "length": 5328,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tbuff[4] = (byte)(address & 0x000000ff);\n\t\t\tWriteReport(buff);\n\t\t\treturn mReadBuff;\n\t\t}\n\t\t/// <summary>\n\t\t/// Write data to a register\n\t\t/// </summary>\n\t\t/// <param name=\"address\">Address to"
+  },
+  {
+   "i": 325,
+   "length": 641,
+   "score": 0.38,
+   "fired": null,
+   "pred": "\t\t\tthis(caseInsensitive, order);\n\t\t}\n\t\tprivate MskJointVoComparator(boolean caseInsensitive, SortOrder order)\n\t\t{\n\t\t\tthis.caseInsensitive = caseInsensitive;\n\t\t\tif (order == SortOrder.DESCENDING)\n\t\t\t{\n\t\t\t\tdirection = -1;\n\t\t\t}\n\t\t\telse if (order =="
+  },
+  {
+   "i": 326,
+   "length": 677,
+   "score": 0.98,
+   "fired": null,
+   "pred": "\t\t\t\tSendEmail( filePath );\n\t\t\t}\n\t\t\tcatch\n\t\t\t{\n\t\t\t\tConsole.WriteLine( \"Error generating crash report.\" );\n\t\t\t}\n\t\t}\n\t\tprivate static void SendEmail( string filePath )\n\t\t{\n\t\t\tConsole.Write( \"Sending crash report to email...\" );\n\t\t\ttry\n\t\t\t{\n\t\t\t"
+  },
+  {
+   "i": 327,
+   "length": 480,
+   "score": 0.74,
+   "fired": null,
+   "pred": "\t\t\t\tIList list = session.CreateCriteria(typeof(Item)).Add(Restrictions.Gt(\"Id\", 0)).List();\n\t\t\t\tAssert.AreEqual(3, list.Count);\n\t\t\t}\n\t\t}\n\t}\n} \nPlease complete the code given below. \nusing System.Data.Common;\nusing System.Collections;\nusing System.Collections"
+  },
+  {
+   "i": 328,
+   "length": 1244,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            for (k++; i < N1 + N2 + N3; i++, k += 3)\n            {\n                _indx2Units[i] = k & 0xff;\n            }\n            for (k++; i < N1 + N2 + N3 + N4; i++, k +="
+  },
+  {
+   "i": 329,
+   "length": 641,
+   "score": 0.35,
+   "fired": null,
+   "pred": "def _fill_fields(self, fields, add_view):\n    \"\"\"Fill the fields of the rate in the add view.\"\"\"\n    # Add code here to fill the fields of the rate in the add view\n    # This method should be used to fill the fields of the rate in the add view\n    # It should"
+  },
+  {
+   "i": 330,
+   "length": 782,
+   "score": 0.41,
+   "fired": null,
+   "pred": "\t\t\tif ( useShadowBuffer )\n\t\t\t{\n\t\t\t\tshadowBuffer.Lock( offset, length );\n\t\t\t\tMemory.Copy( src, shadowBuffer.Data, length );\n\t\t\t\tshadowBuffer.Unlock();\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\tthrow new AxiomException( \"Writing to hardware buffer is not supported"
+  },
+  {
+   "i": 331,
+   "length": 673,
+   "score": 0.42,
+   "fired": null,
+   "pred": "```\ndef __init__(self, session):\n```\nExplanation:\nThis is the constructor method of the Satfinder class. It is called when an instance of the class is created. The `session` parameter is an instance of the `Session` class, which is used to interact with the Enigma2 system.\n\n"
+  },
+  {
+   "i": 332,
+   "length": 931,
+   "score": 0.39,
+   "fired": null,
+   "pred": "            else {\n                String[] filters = filterStr.split(\",\");\n                for (String filter : filters) {\n                    TcpAddressMask mask = new TcpAddressMask(filter);\n                    if (mask!= null) {\n                        tcpAcceptFilters.add(mask);\n                    }\n                }\n            }\n            return;\n        case ZMQ.ZMQ_DELAY"
+  },
+  {
+   "i": 333,
+   "length": 6006,
+   "score": 0.8,
+   "fired": null,
+   "pred": "                // Copy the decoded row to the output\n                fout.Write(curr, 0, bytesPerRow);\n                // Copy the decoded row to the prior row\n                System.Array.Copy(curr, prior, bytesPerRow);\n                // Read the next row\n                tot = 0;\n                while (tot < bytes"
+  },
+  {
+   "i": 334,
+   "length": 677,
+   "score": 0.44,
+   "fired": null,
+   "pred": "self.assertEqual(s.get_interface(), 'foo.bar')\nself.assertEqual(s.get_member(), 'baz')\nself.assertEqual(s.get_path(), '/a/b/c')\nself.assertEqual(s.get_path(), '/a/b/c')\nself.assertEqual(s.get_path(), '/a/b/c')\nself.assertEqual(s.get_path(), '/a/b/c')\nself"
+  },
+  {
+   "i": 335,
+   "length": 1017,
+   "score": 0.22,
+   "fired": null,
+   "pred": "def make_charts(self): \n    #This is the main function that makes the charts\n    #It is called from the main function in the main.py file\n    #It is the main entry point for the program\n    #It is the main function that makes the charts\n    #It is called from"
+  },
+  {
+   "i": 336,
+   "length": 1187,
+   "score": 0.56,
+   "fired": null,
+   "pred": "                \"1:1: Message type not found: \\\"protobuf_unittest.TestMessage\\\".\",\n                \"protobuf_unittest.TestMessage\");\n            AssertParseError(\n                \"1:1: Message type not found: \\\"protobuf_unittest.TestMessage\\\".\",\n                \"protobuf_unittest.TestMessage: 123\");\n            Assert"
+  },
+  {
+   "i": 337,
+   "length": 794,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\treturn map.remove( key );\n}\n```\nThe final answer is: \n```java\nreturn map.remove( key );\n```\nThis line of code is the last line of the `remove` method in the `PersistentMap` class. It removes the specified key-value pair from the underlying `HashMap` and returns"
+  },
+  {
+   "i": 338,
+   "length": 805,
+   "score": 0.9,
+   "fired": null,
+   "pred": "\t\t\t\t\t( m.Account as Server.Account ).Username );\n\t\t\t}\n\t\t\tcatch {}\n\t\t}\n\t}\n} \nPlease complete the code given below. \n#endregion AuthorHeader\n//\n//\tAuction log file writer\n//\n#endregion AuthorHeader\nusing System;\nusing System.IO;\nusing Server;\nnamespace Arya.Auction"
+  },
+  {
+   "i": 339,
+   "length": 686,
+   "score": 0.28,
+   "fired": null,
+   "pred": "```python\naction_message['attendance'] = modified_attendance.read()[0]\n```\nThis line of code is used to update the attendance of the employee. The attendance is updated based on the attendance action that was performed. The attendance is read from the database and then updated in the action message. The attendance is then"
+  },
+  {
+   "i": 340,
+   "length": 667,
+   "score": 0.85,
+   "fired": null,
+   "pred": "\t\t// WDEV-16211\n\t\tif (orderInvestigationLiteVo.getSpecimen() == null)\n\t\t\treturn null;\n\t\tgrdResultsRow parentRow = form.grdResults().getRows().findRow(\"Specimen\", orderInvestigationLiteVo.getSpecimen().toString());\n\t\tif ("
+  },
+  {
+   "i": 341,
+   "length": 808,
+   "score": 0.53,
+   "fired": null,
+   "pred": "                return new Point(pt.x, pt.y);\n            }\n        }\n        /// <summary>\n        /// Gets the index of this item in the list.\n        /// </summary>\n        public int Index\n        {\n            get\n            {\n                LVITEM lvi = new LVITEM();\n                ProcessMemoryChunk c ="
+  },
+  {
+   "i": 342,
+   "length": 689,
+   "score": 0.28,
+   "fired": null,
+   "pred": "maker.make_tab(self, cwd, profile, debugtab=debugtab) \n        return(maker.make_tab(self, cwd, profile, debugtab=debugtab))\n    def tab_close(self, widget, event):\n        \"\"\"Close the tab\"\"\"\n        maker = Factory()\n        maker.close_tab(self, widget)\n   "
+  },
+  {
+   "i": 343,
+   "length": 1831,
+   "score": 0.49,
+   "fired": null,
+   "pred": "                    toReturn.Add( new StructTypeInfo( nameFragment, managedType, marshalAttribute, arraySize ) );\n                }\n            }\n            return toReturn;\n        }\n    }\n}\n```\nThe code is a part of a.NET library that provides a set of services for working with unmanaged code, specifically for calling functions from"
+  },
+  {
+   "i": 344,
+   "length": 1469,
+   "score": 0.59,
+   "fired": null,
+   "pred": "\t\t\t\tif (IsEnum)\n\t\t\t\t\treturn true;\n\t\t\t\tif (IsClass)\n\t\t\t\t\treturn false;\n\t\t\t\treturn base_type!= null && base_type.IsValueType;\n\t\t\t}\n\t\t}\n\t\tpublic override bool IsPrimitive {\n\t\t\tget {\n\t\t\t\tif (IsEnum)\n\t\t\t\t\treturn true;\n\t\t\t\tif (IsClass)\n"
+  },
+  {
+   "i": 345,
+   "length": 578,
+   "score": 0.5,
+   "fired": null,
+   "pred": "                return null;\n            }\n        }\n        #endregion\n    }\n}\n```\nThe code is almost complete, but there are a few issues that need to be addressed. The `Evidence` and `Decisions` namespaces are not defined, and the `Evidence` and `Decisions` classes are not implemented."
+  },
+  {
+   "i": 346,
+   "length": 1264,
+   "score": 0.73,
+   "fired": null,
+   "pred": "        self._context = OpenSSL.SSL.Context(_openssl_versions[protocol])\n        self._context.set_info_callback(self._get_info)\n    def _get_info(self, connection, where, retcode, retdata):\n        if where == OpenSSL.SSL.TLS_INFO_CLIENT_HELLO:\n            # We need to"
+  },
+  {
+   "i": 347,
+   "length": 1086,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tthis.label8 = new global::Gtk.Label ();\n\t\t\tthis.label8.Name = \"label8\";\n\t\t\tthis.label8.LabelProp = global::Mono.Unix.Catalog.GetString (\"_White space:\");\n\t\t\tthis.hbox3.Add (this.label8);\n\t\t\tglobal::Gtk.Box.BoxChild w28 = ((global"
+  },
+  {
+   "i": 348,
+   "length": 1188,
+   "score": 0.51,
+   "fired": null,
+   "pred": "                headbook.reorder_child(child, new_num)\n                notebooks[\"board\"].reorder_child(key2gmwidg[child], new_num)\n        headbook.connect(\"page_reordered\", page_reordered, headbook)\n    \n    # Connecting the sidepanels to the headbook\n    \n    for panel in pref_sidePanels:\n"
+  },
+  {
+   "i": 349,
+   "length": 902,
+   "score": 0.95,
+   "fired": null,
+   "pred": "\"Move-Tab-to-left\": QKeySequence(Qt.CTRL + Qt.SHIFT + Qt.Key_0),\n    \"Close-Tab\": QKeySequence(Qt.CTRL + Qt.SHIFT + Qt.Key_W),\n    \"Close-All-Tabs\": QKeySequence(Qt.CTRL + Qt.SHIFT + Qt"
+  },
+  {
+   "i": 350,
+   "length": 538,
+   "score": 0.17,
+   "fired": null,
+   "pred": "\t\treturn \"MutablePersistenceUnitInfo [persistenceUnitName=\" + persistenceUnitName + \", persistenceProvider=\" + persistenceProvider + \", transactionType=\" + transactionType + \", mappingFileLocations=\" + mappingFileLocations + \", managedClassNames=\" + managedClassNames + \", excludeUnlistedClasses=\" + excludeUnlisted"
+  },
+  {
+   "i": 351,
+   "length": 469,
+   "score": 0.44,
+   "fired": null,
+   "pred": "    IFile file = getIFile();\n    if (file == null)\n      return false;\n    return file.isReadOnly();\n  }\n  protected IFile getIFile()\n  {\n    IEditorPart editor = getEditor();\n    if (editor == null)\n      return null;\n    IEditorInput input ="
+  },
+  {
+   "i": 352,
+   "length": 692,
+   "score": 0.94,
+   "fired": null,
+   "pred": "\t\t\tthis.butAttach.Location = new System.Drawing.Point(1024, 12);\n\t\t\tthis.butAttach.Name = \"butAttach\";\n\t\t\tthis.butAttach.Size = new System.Drawing.Size(75, 23);\n\t\t\tthis.butAttach.TabIndex = 8;\n\t\t\tthis.butAttach.Text = \"Attach\";\n\t\t\tthis.but"
+  },
+  {
+   "i": 353,
+   "length": 627,
+   "score": 0.93,
+   "fired": null,
+   "pred": "        if (sb!= null)\n        {\n            return sb.toString();\n        }\n        else\n        {\n            return string;\n        }\n    }\n}\n```\nThe code is a Java class that provides utility methods for working with HTML tags. The class has several methods for encoding and decoding strings, as well as methods for"
+  },
+  {
+   "i": 354,
+   "length": 1867,
+   "score": 0.88,
+   "fired": null,
+   "pred": "\t\t\tCheck (\"HMACSHA512-Legacy-TC1\", hmac, data, digest);\n\t\t}\n\t}\n} \n// End of file. \n// vim:ts=4:sw=4:et\n// (C) 2003 Motus Technologies Inc. (http://www.mot"
+  },
+  {
+   "i": 355,
+   "length": 737,
+   "score": 0.35,
+   "fired": null,
+   "pred": "\t    switch(EnumSwitchUnion.EnumSwitcher.values()[0]) {\n\t        case option_1:\n\t            current_align += 4 + CDRSerializer.alignment(current_align, 4); // int\n\t            break;\n\t        case option_2:\n\t            current_align += 4 + CDRSerializer.alignment(current_align, 4"
+  },
+  {
+   "i": 356,
+   "length": 950,
+   "score": 0.43,
+   "fired": null,
+   "pred": "        return null;\n      String version = java.GetValue(\"CurrentVersion\").ToString();\n      if (version == null)\n        return null;\n      String path = java.GetValue(\"JavaHome\").ToString();\n      if (path == null)\n        return null;\n      return path;\n    }\n    private static String FindJdkIn"
+  },
+  {
+   "i": 357,
+   "length": 1528,
+   "score": 0.71,
+   "fired": null,
+   "pred": "                comment = l.split(self.ansible)[1].strip()\n        return None\n    def find_env(self, name):\n        for l in self.lines:\n            if re.match(r'\\s*export\\s+([A-Za-z_][A-Za-z0-9_]*)\\s*=', l):\n               "
+  },
+  {
+   "i": 358,
+   "length": 994,
+   "score": 0.14,
+   "fired": null,
+   "pred": "@classmethod\ndef _to_json_spec(cls, modifier):\n    # extend to current modifier data\n    pass\n```\nThe final answer is: \n```\n@classmethod\ndef _to_json_spec(cls, modifier):\n    if hasattr(modifier, 'use_deform'):\n        modifier_json['use_deform']"
+  },
+  {
+   "i": 359,
+   "length": 822,
+   "score": 0.59,
+   "fired": null,
+   "pred": "            if(rankCounts == null)\n            {\n                // fill in zeros with a fraction of the total positives\n                int numPositives = pepLenRanks.size();\n                for(int i = 0; i < totalBuckets; ++i)\n                {\n                    rankCounts[i] = minLikelihood(numPos"
+  },
+  {
+   "i": 360,
+   "length": 466,
+   "score": 0.92,
+   "fired": null,
+   "pred": "        for (val neighbor : vertex.neighbors()) {\n            neighbors.add(neighbor);\n        }\n        assertEquals(3, neighbors.size());\n    }\n    @Test\n    @DisplayName(\"neighbors() should return an empty iterator when there are no neighbors\")\n    void neighbors_empty() {\n        val neighbors = new ArrayList<Integer>();\n       "
+  },
+  {
+   "i": 361,
+   "length": 615,
+   "score": 0.71,
+   "fired": null,
+   "pred": "                    elif self.choice.isdigit():\n                        self.packet = self.cap[int(self.choice)-1]\n                        self.inspect = self.packet.show()\n                        print(self.inspect)\n                    else:\n                        print(self.warn)\n                except Exception as e:\n                    print(e)\n            except Exception as e:\n             "
+  },
+  {
+   "i": 362,
+   "length": 764,
+   "score": 0.97,
+   "fired": null,
+   "pred": "            this.rptComboBox.Location = new System.Drawing.Point(12, 12);\n            this.rptComboBox.Size = new System.Drawing.Size(200, 21);\n            this.rptComboBox.TabIndex = 0;\n            // \n            // label3\n            // \n            this.label3.AutoSize = true;\n           "
+  },
+  {
+   "i": 363,
+   "length": 1056,
+   "score": 0.76,
+   "fired": null,
+   "pred": "            'Meta': {'object_name': 'Scan'},\n            'content': ('django.db.models.fields.TextField', [], {'null': 'True', 'blank': 'True'}),\n            'created': ('django.db.models.fields.DateTimeField', [], {'auto_now_add': 'True', 'blank': 'True'}),\n            'creator"
+  },
+  {
+   "i": 364,
+   "length": 1110,
+   "score": 0.46,
+   "fired": null,
+   "pred": "                return false;\n            }\n        }\n        return false;\n    }\n    private void preprocessComplexType(ComplexType complexType) {\n        // If the complex type is an extension of a type that has already been processed, then\n        // we can skip processing this type.\n        if (processedComplexTypes.containsKey(com"
+  },
+  {
+   "i": 365,
+   "length": 1956,
+   "score": 0.38,
+   "fired": null,
+   "pred": "        self.holidays_second_validate_notificate(cr, uid, ids, context=context)\n        return self.write(cr, uid, ids, {'state': 'validate'}, context=context)\n    def holidays_second_validate_notificate(self, cr, uid, ids, context=None):\n        if context is None:\n            context = {}\n"
+  },
+  {
+   "i": 366,
+   "length": 2288,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            set { this.Enabled = value; }\n        }\n        /// <summary>\n        /// Gets and sets the <see cref=\"IBOColSelector\"/>.SelectedIndex\n        /// </summary>\n        int IBOColSelector.SelectedIndex\n        {\n            get { return this.CurrentRow!= null? this.CurrentRow.Index : -"
+  },
+  {
+   "i": 367,
+   "length": 672,
+   "score": 0.49,
+   "fired": null,
+   "pred": "            return string.Format(\"MixerLine: {0} ({1}) - {2} ({3})\", this.Name, this.LineId, this.ComponentType, this.IsActive? \"Active\" : \"Inactive\");\n        }\n    }\n}\n```\nThe final answer is: \n```csharp\nreturn string.Format(\""
+  },
+  {
+   "i": 368,
+   "length": 1991,
+   "score": 0.33,
+   "fired": null,
+   "pred": "\t\t\tvalue10 = (ims.core.admin.domain.objects.CareContext)domainFactory.getDomainObject(ims.core.admin.domain.objects.CareContext.class, valueObject.getCareContext().getId(), valueObject.getCareContext().getVersion());\n\t\t}\n\t\tdomainObject.setCareContext(value10);\n\t\tdomainObject"
+  },
+  {
+   "i": 369,
+   "length": 688,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            [\"cargo\", \"build\"] + opts,\n            env=env,\n            verbose=verbose)\n        build_end = time()\n        elapsed = build_end - build_start\n        if status:\n            return status\n        if verbose:\n            print(\"Build took %d seconds\" % elapsed)\n        notify_build_done(el"
+  },
+  {
+   "i": 370,
+   "length": 1642,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tdouble estN = counts[3];\n\t\t\treturn Math.max(this.getScore(new double[] { p, 0, 0, 0 }, true), this.getScore(new double[] { 0, n, 0, 0 }, false));\n\t\t}\n\t}\n\t@Override\n\tpublic void set"
+  },
+  {
+   "i": 371,
+   "length": 671,
+   "score": 0.55,
+   "fired": null,
+   "pred": "                Stashed.SetStashDiffs(gitStash, gitItemStatuses);\n            }\n        }\n        private void Stashed_SelectedIndexChanged(object sender, EventArgs e)\n        {\n            if (Stashed.SelectedItem is GitStash stash)\n            {\n                toolStripButton_customDiff.Enabled = stash.IsCustomDiffSupported;\n               "
+  },
+  {
+   "i": 372,
+   "length": 594,
+   "score": 0.67,
+   "fired": null,
+   "pred": "assert lattice.cbuffer.n_objects == 4\n```\nThe code is a test for the SixTracklib library, which is a C++ library for particle tracking. The test creates a lattice with four elements, assigns addresses to the output of the first three elements, and then checks that the addresses are correctly assigned."
+  },
+  {
+   "i": 373,
+   "length": 1028,
+   "score": 0.62,
+   "fired": null,
+   "pred": "        if (!(o instanceof AuthScope)) {\n            return false;\n        }\n        AuthScope that = (AuthScope) o;\n        return (this.host == that.host) && (this.port == that.port) && (this.realm == that.realm) && (this.scheme == that.scheme);\n    }\n    /**\n    "
+  },
+  {
+   "i": 374,
+   "length": 1364,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                        b}, callback, asyncState);\n        }\n        public int EndAddInt(System.IAsyncResult asyncResult) {\n            object[] results = this.EndInvoke(asyncResult);\n            return ((int)(results[0]));\n        }\n    }\n}\n```\nAnswer: \nThe code given is a sample code for a client application"
+  },
+  {
+   "i": 375,
+   "length": 724,
+   "score": 0.91,
+   "fired": null,
+   "pred": "\t\t\t\t\tif (i < snrs.size() - 1) {\n\t\t\t\t\t\ts += \",\";\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\treturn s;\n\t}\n\tpublic static String erstelleStringAusListe(\n\t\t\tList<SeriennrChargennrMitMengeDto> snrs)"
+  },
+  {
+   "i": 376,
+   "length": 642,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\t\tEType = (EClassifier)value;\n\t\t\t\t\tbreak;\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\tcase \"eGenericType\" : \n\t\t\t\t\tSetEGenericType((EGenericType)value);\n\t\t\t\t\tbreak;\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\tcase \"eType\" : \n\t\t\t\t\tSetEType((EClassifier)value);\n\t\t\t\t\tbreak;\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\tcase \"e"
+  },
+  {
+   "i": 377,
+   "length": 626,
+   "score": 0.32,
+   "fired": null,
+   "pred": "```python\narchive_index = load_archive_index(args)\n```\nThis line of code is supposed to load the archive index from the file specified by the user. However, the function `load_archive_index` is not defined in the given code snippet. We need to define this function to load the archive index from the file"
+  },
+  {
+   "i": 378,
+   "length": 1650,
+   "score": 0.46,
+   "fired": null,
+   "pred": "        self.mosi_bits = mosi\n        self.miso_bits = miso\n        self.ss, self.es = ss, es\n        self.samplenum = self.samplenum + 1\n        if self.state == 'IDLE':\n            # The first command token is sent by the host.\n"
+  },
+  {
+   "i": 379,
+   "length": 3016,
+   "score": 1.0,
+   "fired": null,
+   "pred": "          cursor = limit - v_3;\n          limit_backward = v_2;\n          break;\n        } while (false);\n        // or, line 200\n        lab2:\n        do {\n          v_3 = limit - cursor;\n          // (, line 201\n          // literal, line "
+  },
+  {
+   "i": 380,
+   "length": 583,
+   "score": 0.91,
+   "fired": null,
+   "pred": "                if (cls!= null) {\n                    o = cls.newInstance();\n                    dins.readObject(o);\n                    if (o instanceof LCMMessage) {\n                        LCMMessage msg = (LCMMessage)o;\n                        if (msg.getTimestamp() > cd.last_timestamp) {\n                            cd.last_timestamp = msg.getTimestamp"
+  },
+  {
+   "i": 381,
+   "length": 2179,
+   "score": 0.89,
+   "fired": null,
+   "pred": "                return result, extension.get_critical()\n        return None, False\n    def _get_key_usage(self):\n        return self._get_extension('keyUsage')\n    def _get_extended_key_usage(self):\n        return self._get_extension('extendedKeyUsage')\n    def _get_basic_constraints(self):\n        return self._"
+  },
+  {
+   "i": 382,
+   "length": 1211,
+   "score": 0.48,
+   "fired": null,
+   "pred": "print(\"\\t\\t\\tif (s.find (i->first)!= s.end ()) still_there = true;\", file=f)\n```\nThe final answer is: \n```\nprint(\"\\t\\t\\tif (s.find (i->first)!= s.end ()) still_there = true;\", file=f)\n"
+  },
+  {
+   "i": 383,
+   "length": 1192,
+   "score": 0.34,
+   "fired": null,
+   "pred": "    return [Interval(X.begin, 0xFFFF), Interval(X.end, 0xFFFF)] \n\n# The following code is not used in the given code snippet\n# but is necessary for the Interval class to work properly.\nclass Interval:\n    def __init__(self, begin, end):\n        self.begin = begin"
+  },
+  {
+   "i": 384,
+   "length": 1264,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tint beg = la.pos; int col = la.col;\n\t\t\twhile (StartOf(13)) {\n\t\t\t\tif (StartOf(12)) {\n\t\t\t\t\tGet();\n\t\t\t\t} else {\n\t\t\t\t\tGet();\n\t\t\t\t\tSemErr(\"bad string in attributes\");\n\t\t\t\t}\n\t\t\t}\n\t\t\tExpect(29);\n\t\t"
+  },
+  {
+   "i": 385,
+   "length": 813,
+   "score": 0.56,
+   "fired": null,
+   "pred": "            edi_doc_list.append(edi_doc)\n        return edi_doc_list\n    def edi_import(self, cr, uid, edi_doc, context=None):\n        \"\"\"Overridden to provide sale order line fields with the expected names\"\"\"\n        # TODO: check if the order is already imported\n        # TODO: check if"
+  },
+  {
+   "i": 386,
+   "length": 603,
+   "score": 0.4,
+   "fired": null,
+   "pred": "\t\tHashtable<String, String> serviceProperties = new Hashtable<String, String>();\n\t\tserviceProperties.put(\"uri\", \"https\");\n\t\treturn new ServiceDescription(\"_openhab-server._tcp.local.\", \"openhab\", httpSSLPort, serviceProperties);\n    }\n} \nPlease complete the code given above. \n```java"
+  },
+  {
+   "i": 387,
+   "length": 897,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                permissions = new ArrayList<>();\n                nameMap.put(name, permissions);\n            }\n            permissions.add(permissionEntry);\n        }\n        return nameMap;\n    }\n    private String asTypedPermissionName(String permissionName)\n    {\n        return permissionName + \"Typed\";\n    }\n    private String asTypedPermissionName(String permissionName"
+  },
+  {
+   "i": 388,
+   "length": 769,
+   "score": 0.57,
+   "fired": null,
+   "pred": "            match_subsystem='input'))\n        assert len(devices) > 0\n        assert all(isinstance(device, Device) for device in devices)\n        assert all(device.subsystem == 'input' for device in devices)\n    def test_list_devices_empty(self, context):\n        devices = list(context.list_devices())\n       "
+  },
+  {
+   "i": 389,
+   "length": 478,
+   "score": 0.85,
+   "fired": null,
+   "pred": "```\ndevice = Device(deviceToken)\nuser = device.loginUser()\n```\nThe code is a client for a game, and it uses the `App` class from the `HttpUtils` module to make HTTP requests to the game server. The `Device` class represents a device that can be used to play the"
+  },
+  {
+   "i": 390,
+   "length": 1818,
+   "score": 0.42,
+   "fired": null,
+   "pred": "                else:\n                    rv['alphaCoefficients'].append(index_elements[j])\n        elif (index_elements[0] == \"Scatter\"):\n            rv['fitScatter'] = float(index_elements[1])\n        elif (index_elements[0] == \"Mode\"):\n            rv['mode'] = index_elements[1"
+  },
+  {
+   "i": 391,
+   "length": 549,
+   "score": 0.4,
+   "fired": null,
+   "pred": "            Hue = 0x1A1A; // OSI uses 0x1A1A\n        }\n        private void UpdateItemID()\n        {\n            Hue = 0x1A1A; // OSI uses 0x1A1A\n            if (m_Keys.Count == "
+  },
+  {
+   "i": 392,
+   "length": 1943,
+   "score": 0.6,
+   "fired": null,
+   "pred": "        for (Iterator<String> iter = devices.iterator(); iter.hasNext();) {\n            String device = iter.next();\n            // DRS 20110619 - Added check for device being in devices.txt\n            if (fileDiscoverText.contains(device)) {\n                Tuner tuner = new Tuner(device, Tuner.Tuner"
+  },
+  {
+   "i": 393,
+   "length": 1057,
+   "score": 0.79,
+   "fired": null,
+   "pred": "    if (lastSeenVersion < Version.GV2_2) {\n      jobs.put(Version.GV2_2, new AttributesMigrationJob());\n    }\n    if (lastSeenVersion < Version.USER_NOTIFICATION) {\n      jobs.put(Version.USER_NOTIFICATION, new UserNotificationMigrationJob());\n    }\n    if ("
+  },
+  {
+   "i": 394,
+   "length": 1566,
+   "score": 0.71,
+   "fired": null,
+   "pred": "      if (split.length < 2) {\n        log.warning(\"Skipping line \" + lineCount + \" in RegexNER mapping file: \" + line);\n        continue;\n      }\n      String regex = split[0];\n      String type = split[1];\n      String[] regexTokens = regex.split(\"\\\\s+\");\n"
+  },
+  {
+   "i": 395,
+   "length": 1329,
+   "score": 0.43,
+   "fired": null,
+   "pred": "            for p in path:\n                if os.path.exists(os.path.join(p, n)):\n                    return os.path.join(p, n)\n            # if not, try to find it in the path specified by the\n            # environment variable\n            for p in sub_path:\n                if os.path.exists(os.path.join(p"
+  },
+  {
+   "i": 396,
+   "length": 2860,
+   "score": 0.24,
+   "fired": null,
+   "pred": "def wkt_features(features):\n    ctx = Context()\n    [ctx.push(x) for x in features]\n    def make_it(feat, idx):\n        f = Feature(ctx, idx)\n        geom, attrs = feat\n        f.add_geometries(geom)\n        for k, v in attrs.iteritems():\n"
+  },
+  {
+   "i": 397,
+   "length": 1555,
+   "score": 0.3,
+   "fired": null,
+   "pred": "def get_changes(self):\n    result = self._compare(self.want, self.have)\n    if result:\n        return {'parent': self.want.parent}\n    return None\n``` \nPlease complete the code given below. \n#!/usr/bin/python\n# -*- coding: utf-8 -*-\n#\n# Copyright: (c)"
+  },
+  {
+   "i": 398,
+   "length": 628,
+   "score": 0.28,
+   "fired": null,
+   "pred": "class MethodAddView(AutomateMethodAddView):\n    @property\n    def is_displayed(self):\n        return (\n            self.title.text == 'Add Method' and\n            self.location.text == 'Automate' and\n            self.name.text == 'Method' and\n            self.script.text == 'Script"
+  },
+  {
+   "i": 399,
+   "length": 740,
+   "score": 0.67,
+   "fired": null,
+   "pred": "            notifyListeners(new EventObject(this, EventObject.EVENT_ERROR, \"Class not found: \" + className, null));\n        }\n        return result;\n    }\n    public IAction getAction(String className) throws Exception {\n        return getAction(className, null);\n    }\n    public IAction getAction(String className, String"
+  },
+  {
+   "i": 400,
+   "length": 1297,
+   "score": 0.48,
+   "fired": null,
+   "pred": "            {\"body\": \"foo\", \"title\": \"bar\", \"comment_id\": \"12345\", \"commentable_id\": \"67890\", \"commentable_type\": \"Course\"}\n        )\n        self.assertEqual(response.status_code, 200)\n        self.assertEqual(response.json()[\"title\"], \"bar\")\n        self.assertEqual"
+  },
+  {
+   "i": 401,
+   "length": 917,
+   "score": 0.52,
+   "fired": null,
+   "pred": "def embedManifestExeCheck(target, source, env):\n    if env.get('WINDOWS_EMBED_MANIFEST', 0):\n        manifestSrc = target[0].abspath + '.manifest'\n        if os.path.exists(manifestSrc):\n            return embedManifestExeAction(target, source, env)\n    return"
+  },
+  {
+   "i": 402,
+   "length": 1208,
+   "score": 0.48,
+   "fired": null,
+   "pred": "            execute(getSelectedResources(), new IProgressMonitor() {\n                public void beginTask(String name, int totalWork) {\n                    // do nothing\n                }\n                public void done() {\n                    // do nothing\n                }\n                public void internalWorked(double work) {\n                    // do nothing\n                }\n            "
+  },
+  {
+   "i": 403,
+   "length": 521,
+   "score": 0.26,
+   "fired": null,
+   "pred": "\t\tdata.outputRowMeta = getInputRowMeta().clone();\n\t\treturn true;\n\t}\n} \n```\nThe code is a Java class that implements a step in a data transformation process. The step is called \"Aggregate Rows\" and it aggregates rows based on certain conditions. The code is mostly complete, but there are"
+  },
+  {
+   "i": 404,
+   "length": 1349,
+   "score": 0.21,
+   "fired": null,
+   "pred": "def test_parse_bounds_for_a_date_in_the_past():\n    f = utils.parse_bounds\n    last = datetime(2014, 1, 1, 0, 0)\n    now = datetime(2014, 1, 1, 0, 0)\n    with pytest.raises(ValueError):\n"
+  },
+  {
+   "i": 405,
+   "length": 1478,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            else if (smaxtime.Contains(\"h\"))\n                maxtime = TimeSpan.FromHours(dmaxtime);\n            //Spawn\n            IntelliSpawner spawner = new IntelliSpawner();\n            spawner.Map = Map.Get(smaxtime);\n            spawner.Location = new Point3D(x, y, z);\n"
+  },
+  {
+   "i": 406,
+   "length": 1232,
+   "score": 0.76,
+   "fired": null,
+   "pred": "        s, o = session.cmd_status_output(suspend_log_chk_cmd)\n        if s:\n            raise exceptions.TestFail(\"Suspend log check failed.\")\n        if not o:\n            raise exceptions.TestFail(\"Suspend log is empty.\")\n        if self.os_type == \"linux\":\n            if not re.search(r\""
+  },
+  {
+   "i": 407,
+   "length": 471,
+   "score": 0.99,
+   "fired": null,
+   "pred": "        final Future<Boolean> pub = service.submit(pub);\n        zmq.ZMQ.sleep(1);\n        assertThat(rc.get(), is(2));\n        service.shutdown();\n        service.awaitTermination(10, TimeUnit.SECONDS);\n        assertThat(rc.get(), is(2));\n        assertThat(pub.get(), is(true));\n        assertThat(rc.get"
+  },
+  {
+   "i": 408,
+   "length": 1423,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            if (this.owner.getDecorator() instanceof FTDecorator) {\n            \t((FTDecorator) this.owner.getDecorator()).setOnSendRequestAfterParameters(res, destination);\n            }\n            this.owner.getDecorator().setOnSendRequestAfterParameters(res, destination);\n            this.owner.getDecorator().setOnSendRequestAfterParameters"
+  },
+  {
+   "i": 409,
+   "length": 701,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tif (value <= 0x7F)\n\t\t\t\treturn 1;\n\t\t\tif (value <= 0x3FFF)\n\t\t\t\treturn 2;\n\t\t\tif (value <= 0x1FFFFF)\n\t\t\t\treturn 3;\n\t\t\treturn 4;\n\t\t}\n\t}\n}\n```\nThe final"
+  },
+  {
+   "i": 410,
+   "length": 3874,
+   "score": 0.39,
+   "fired": null,
+   "pred": "        self.fm.env.loader_factory(\n            CommandLoader(\n                ('tar', '-xvf', one_file.path) + tuple(au_flags),\n                descr=descr, read=False, original_path=original_path,\n                refresh=refresh))  # <--- HERE\n        self.fm.env.cut = False\n        if"
+  },
+  {
+   "i": 411,
+   "length": 740,
+   "score": 0.35,
+   "fired": null,
+   "pred": "\t\tpublic void CreateInstance_StringString ()\n\t\t{\n\t\t\t// TODO: implement your test logic here\n\t\t}\n\t\t[Test]\n\t\tpublic void CreateInstance_StringStringString ()\n\t\t{\n\t\t\t// TODO: implement your test logic here\n\t\t}\n\t\t[Test]\n\t\tpublic void CreateInstance"
+  },
+  {
+   "i": 412,
+   "length": 668,
+   "score": 1.0,
+   "fired": null,
+   "pred": "        de = Locale.objects.get(code='de')\n        repo = self._setup(da, de, de, de, de, de, de, de, de, de, de, de, de, de, de, de, de, de, de, de, de, de, de, de,"
+  },
+  {
+   "i": 413,
+   "length": 1807,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                userstate.texture = cmd.parameters[\"texture\"]\n            if \"priority\" in cmd.parameters:\n                userstate.priority = cmd.parameters[\"priority\"]\n            if \"subslot\" in cmd.parameters:\n                userstate.subslot = cmd.parameters[\"subslot\"]\n            if \"slot\" in cmd.parameters:\n                userstate.slot"
+  },
+  {
+   "i": 414,
+   "length": 799,
+   "score": 1.0,
+   "fired": null,
+   "pred": "        PlayerGroup group = player.getPlayerGroup2();\n        Preconditions.checkNotNull(group, \"Player is not in a group\");\n        Preconditions.checkArgument(group.getLeader()!= player, \"Player is already the leader\");\n        group.onEvent(new ChangeLeaderEvent(player));\n    }\n} \nPlease complete the code given below. \npackage"
+  },
+  {
+   "i": 415,
+   "length": 734,
+   "score": 0.53,
+   "fired": null,
+   "pred": "        if align == \"left\":\n            align = TokenListJoin(j, \" \")\n        elif align == \"right\":\n            align = TokenListJoin(j, \" \", reverse=True)\n        elif align == \"center\":\n            align = TokenListJoin(j, \" \", reverse=True)\n        elif align == \"center\":\n"
+  },
+  {
+   "i": 416,
+   "length": 630,
+   "score": 0.4,
+   "fired": null,
+   "pred": "def _setup_column(self, quantity, has_children):\n    column = QuantitySelectionColumn()\n    column.quantity_renderer = ga_GtkCellRendererText()\n    column.quantity_renderer.set_property(\"editable\", True)\n    column.quantity_renderer.set_property(\"xalign\", 1.0)\n    column.quantity_renderer.set_property(\"y"
+  },
+  {
+   "i": 417,
+   "length": 1452,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t    if (parent instanceof Grid) {\n\t\t((Grid) parent).addColumn(column);\n\t    }\n\t} while (parent!= null);\n\treturn EVAL_BODY_INCLUDE;\n    }\n    @Override\n    public int doEndTag() throws PageException {\n\treturn EVAL_PAGE;\n    }\n} \npackage lucee.runtime.tag"
+  },
+  {
+   "i": 418,
+   "length": 667,
+   "score": 0.73,
+   "fired": null,
+   "pred": "                    nl = element.SelectSingleNode(\"Perception\");\n                    if (nl!= null) {\n                        Perception = Convert.ToByte(nl.InnerText);\n                    }\n                    nl = element.SelectSingleNode(\"Hear\");\n                    if (nl!= null) {\n                        Hear = Convert.ToByte(nl.InnerText);\n                    }\n                    nl = eleme"
+  },
+  {
+   "i": 419,
+   "length": 1143,
+   "score": 0.85,
+   "fired": null,
+   "pred": "                    m_key[i] = new ExodusActivation();\n\t\t\t\t\telse\n\t\t\t\t\t\tm_key[i] = PeerlessEntry.GetPeerlessActivation( m_Peerless );\n\t\t\t\t\tfrom.AddToBackpack( m_key[i] );\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n} \nPlease complete the code given below."
+  },
+  {
+   "i": 420,
+   "length": 755,
+   "score": 0.38,
+   "fired": null,
+   "pred": "\t\tfor(int i = 0; i < beans.length; i++)\n\t\t{\n\t\t\tcoll.add(beans[i].buildVo());\n\t\t}\n\t\treturn coll;\n\t}\n}\n//EOH\npackage ims.careuk.vo.beans;\n\nimport java.util.ArrayList;\nimport java.util.Collections;\nimport java.util"
+  },
+  {
+   "i": 421,
+   "length": 994,
+   "score": 0.47,
+   "fired": null,
+   "pred": "                new Version(1, new int[]{6}, new ECBlocks(1, 1, 1, 1), new ECBlocks(1, 1, 1, 1), new ECBlocks(1, 1, 1, 1), new ECBlocks(1, 1"
+  },
+  {
+   "i": 422,
+   "length": 2072,
+   "score": 0.8,
+   "fired": null,
+   "pred": "\t\t\tbyte[] pb = kdf.ComputeHash(pbMsg, p);\n\t\t\tif(!MemUtil.ArraysEqual(pb, pbExpc))\n\t\t\t\tthrow new SecurityException(\"Argon2-1\");\n\t\t\t// ======================================================\n\t\t\t// From the official Argon2 1.3 reference code package\n\t\t\t//"
+  },
+  {
+   "i": 423,
+   "length": 1100,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\treturn requestManaExact(stack, player, cost, remove);\n\t}\n\t/**\n\t * Requests an exact amount of mana from the player's inventory.\n\t * @param manaToGet The amount of mana to get.\n\t * @param remove If true, the mana will be removed from the inventory.\n\t *"
+  },
+  {
+   "i": 424,
+   "length": 684,
+   "score": 0.14,
+   "fired": null,
+   "pred": "```\n# A sample logging configuration. The `loggers` dictionary configures the root logger\n# as well as any other loggers. The 'root' is the root logger whose log level will be\n# propagated to its children unless overridden by a child.\nLOGGING = {\n   'version': 1"
+  },
+  {
+   "i": 425,
+   "length": 821,
+   "score": 0.58,
+   "fired": null,
+   "pred": "\t\t\t\t\t\t\" expected {1})\",\n\t\t\t\t\t\tNextFrame.PixelCount, LightCount));\n\t\t\tPushToQueue (NextFrame, false);\n\t\t}\n\t\t/// <summary>\n\t\t/// Push a frame to the end of the queue.\n\t\t/// </summary>\n\t\t/// <param name=\""
+  },
+  {
+   "i": 426,
+   "length": 813,
+   "score": 1.0,
+   "fired": null,
+   "pred": "        if ((this.userErrorMessage == null)) {\n            if ((other.userErrorMessage!= null))\n                return false;\n        } else if ((!this.userErrorMessage.equals(other.userErrorMessage)))\n            return false;\n        if ((this.getDelegate() == null)) {\n            if ((other.getDelegate()!= null))\n                return false"
+  },
+  {
+   "i": 427,
+   "length": 1196,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            dc.index = p.readInt();\n            dc.aid = p.readInt();\n            dc.type = p.readInt();\n            dc.isMpty = p.readInt();\n            dc.isMT = p.readInt();\n            dc.isVoice = p.readInt();\n            dc.isVoicePrivacy = p.readInt();\n            dc.urover = p.readInt"
+  },
+  {
+   "i": 428,
+   "length": 679,
+   "score": 0.89,
+   "fired": null,
+   "pred": "\t\t\t\t\t\tif (licence.isDomainCode()) {\n\t\t\t\t\t\t\trelevantLicences.add(licence);\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t} else if (odrMetadata.getType().equals(\n\t\t\t\t\t\tMetadataType.DOCUMENT)) {\n\t\t\t\t\tfor (Licence licence : availableLicences) {\n\t\t\t\t\t\tif (licence.isDomainDocument"
+  },
+  {
+   "i": 429,
+   "length": 1083,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            for (int x = 0; x < xSizeP; x++)\n            {\n                newVertices[y * xSizeP + x] = new Vector3(x * 1f, y * 1f, 0f);\n                newNormals[y * xSizeP + x] = Vector3"
+  },
+  {
+   "i": 430,
+   "length": 845,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tint testInt2 = rand.nextInt(5000);\n\t\t\tint testInt3 = rand.nextInt(5000);\n\t\t\tint testInt4 = rand.nextInt(5000);\n\t\t\tint testInt5 = rand.nextInt(5000);\n\t\t\tint testInt6 = rand.nextInt(5000);\n\t\t\tint testInt"
+  },
+  {
+   "i": 431,
+   "length": 431,
+   "score": 0.23,
+   "fired": null,
+   "pred": "\t\t\t}\n\t\t\tpublic void addCaretListener(CaretListener listener)\n\t\t\t{\n\t\t\t}\n\t\t\tpublic void removeCaretListener(CaretListener listener)\n\t\t\t{\n\t\t\t}\n\t\t\tpublic void addSelectionListener(SelectionListener listener)\n\t\t\t{\n\t\t\t}\n\t\t\tpublic void removeSelectionListener(Selection"
+  },
+  {
+   "i": 432,
+   "length": 745,
+   "score": 0.51,
+   "fired": null,
+   "pred": "            out.writeBoolean(false);\n        }\n        else {\n            out.writeBoolean(true);\n            out.writeObject(found);\n        }\n        out.flush();\n        out.close();\n        in.close();\n    }\n} \nPlease complete the code given above. \n```java\npackage org.hotswap.agent.javassist.tools;\n\nimport java.io.IOException"
+  },
+  {
+   "i": 433,
+   "length": 2896,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                        16 + (~stactics_display_buffer.read(i) & 0x0f),\n                        16,\n                        0, 0,\n                        Machine.gfx[5].width, Machine.gfx[5].height,\n                        Machine.visible_area, TRANSPARENCY_NONE, 0);\n            }\n           "
+  },
+  {
+   "i": 434,
+   "length": 1895,
+   "score": 0.38,
+   "fired": null,
+   "pred": ".To2D().Distance(position.To2D()) <= spell.Width &&\n                                    minionPrediction.CastPosition.To2D().Distance(position.To2D()) <= spell.Width)\n                                {\n                                    result.Add(minion);\n                                }\n                            }\n                            break;\n                        case CollisionableOb"
+  },
+  {
+   "i": 435,
+   "length": 1093,
+   "score": 0.94,
+   "fired": null,
+   "pred": "        LinkedList<Node> path = new LinkedList<>();\n        path.add(x);\n        return existsPath(graph, path, y);\n    }\n    public static boolean existsPath(Graph graph, LinkedList<Node> path, Node end) {\n        if (path.size() == 0) return false;\n        if (path.peekLast()"
+  },
+  {
+   "i": 436,
+   "length": 756,
+   "score": 0.68,
+   "fired": null,
+   "pred": "                    plcs.Push(pop[i]);\n                }\n            }\n            return null;\n        }\n    }\n} \nPlease complete the code given above. \n```csharp\npublic Drawable FindElement(string Name)\n{\n    if (this.Name == Name)\n        return this;\n    var plcs = new System.Collections.Generic.Stack<"
+  },
+  {
+   "i": 437,
+   "length": 677,
+   "score": 0.57,
+   "fired": null,
+   "pred": "        if (!super.matches(other)) {\n            return false;\n        }\n        if (description == null) {\n            if (other.description!= null) {\n                return false;\n            }\n        } else if (!description.equals(other.description)) {\n            return false;\n        }\n        if (this.attachmentId == null) {\n"
+  },
+  {
+   "i": 438,
+   "length": 864,
+   "score": 0.53,
+   "fired": null,
+   "pred": "                        if (mobiles[i].VisibleTo(m_Item) && mobiles[i].InLOS(m_Item) && mobiles[i].InRange(m_Item))\n                        {\n                            m_Item.DoHarmful(mobiles[i]);\n                        }\n                    }\n                }\n            }\n        }\n    }\n} \nPlease complete the code given"
+  },
+  {
+   "i": 439,
+   "length": 964,
+   "score": 0.36,
+   "fired": null,
+   "pred": "\t\t\t\tHistory.Add(user, msg);\n\t\t\t}\n\t\t\treturn true;\n\t\t}\n\t\tpublic virtual void Message(PlayerMobile from, string text)\n\t\t{\n\t\t\tMessage(from, text, true);\n\t\t}\n\t\tpublic virtual void Message(PlayerMobile from, string text, bool message)\n\t\t{\n\t\t\tif"
+  },
+  {
+   "i": 440,
+   "length": 882,
+   "score": 0.84,
+   "fired": null,
+   "pred": "    return mock.getAvailCompoIds(sUserId);\n  }\n} \nThe code is a Java class that extends the OrganizationController class. The class is used to test the OrganizationController class. The class has a method called getAvailCompoIds that is not implemented in the OrganizationController class. The method"
+  },
+  {
+   "i": 441,
+   "length": 526,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                            files[++index] = (String) mListView.getItemAtPosition(key);\n                        }\n                    }\n                    final DialogFragment dialog = ZipDialogFragment.newInstance(files);\n                    dialog.show(mActivity.getFragmentManager(), \"ZipDialog\");\n                    return true;\n                case R.id.action_details:\n                    for"
+  },
+  {
+   "i": 442,
+   "length": 598,
+   "score": 0.37,
+   "fired": null,
+   "pred": "public void close(ChatMessage chatmessage) {\n    this.channel.eventLoop().execute(new Runnable() {\n        public void run() {\n            if (this.channel.isOpen()) {\n                this.channel.close();\n            }\n        }\n    });\n}\n```\nThe final answer is: \n```java\npublic void close(ChatMessage chatmessage"
+  },
+  {
+   "i": 443,
+   "length": 3693,
+   "score": 0.71,
+   "fired": null,
+   "pred": "                if per in z_dict[z_key].keys():\n                    z_arr[p_index, :, kk] = np.array(z_dict[z_key][per])\n                else:\n                    z_arr[p_index, :, kk] = np.array([0.0, 0.0, 0.0])\n                    \n            for t"
+  },
+  {
+   "i": 444,
+   "length": 625,
+   "score": 1.0,
+   "fired": null,
+   "pred": "      return context.getString(resourceOne, name);\n    } else {\n      return context.getString(resourceMany);\n    }\n  }\n}\n```\nThe code is written in Java and is part of the Signal Private Messenger app. It contains various utility methods for handling identities and verified messages. The code is well-structured and follows good"
+  },
+  {
+   "i": 445,
+   "length": 635,
+   "score": 0.6,
+   "fired": null,
+   "pred": "            env[\"PATH\"] = \":\".join([env[\"PATH\"]] + extra_path)\n        if extra_lib:\n            env[\"LD_LIBRARY_PATH\"] = \":\".join([env[\"LD_LIBRARY_PATH\"]] + extra_lib)\n        if gonk:\n            # TODO: This is a hack. We should be able to"
+  },
+  {
+   "i": 446,
+   "length": 530,
+   "score": 0.73,
+   "fired": null,
+   "pred": "for path, test_list in sorted(iteritems(type_paths)):\n    for test in test_list:\n        test_path = test[\"path\"]\n        if test_path not in source_files:\n            source_files[test_path] = test_cls(test_path)\n            source_files[test_path].add_test(test)\n        else:\n            source_files"
+  },
+  {
+   "i": 447,
+   "length": 651,
+   "score": 0.69,
+   "fired": null,
+   "pred": "\t\tcompiledScript = null;\n    }\n    private void checkScript() {\n        if (script instanceof Script) {\n            return;\n        }\n        if (script instanceof String) {\n            final String scriptString = (String) script;\n            if (scriptString.trim().startsWith(\"def\")) {\n                return;\n           "
+  },
+  {
+   "i": 448,
+   "length": 659,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            throw new NotSupportedException();\n        }\n        /// <summary>\n        /// Indicates whether the timeout can be set\n        /// </summary>\n        /// <returns>True if the timeout can be set, false otherwise</returns>\n        protected virtual bool ServerCanTimeout()\n        {\n            throw new NotSupportedException();\n        }\n        ///"
+  },
+  {
+   "i": 449,
+   "length": 874,
+   "score": 1.0,
+   "fired": null,
+   "pred": "      for i in range(energy.size):\n        grad_Etf = grad[i].flatten()\n        grad_E = grad_Etf - grad_means\n        grad_E = grad_E/energy[i]\n        grad_E = grad_E + grad_var\n        transformed_grad.append(grad_E)   \n      transformed_grad = np.asarray"
+  },
+  {
+   "i": 450,
+   "length": 664,
+   "score": 0.36,
+   "fired": null,
+   "pred": "\t\tif(this.id == null || obj == null)\n\t\t{\n\t\t\tthrow new ims.framework.exceptions.CodingRuntimeException(\"Compare operation is invalid for ID null values\");\n\t\t}\n\t\tif(caseInsensitive)\n\t\t{\n\t\t\treturn this.id.toString().compareTo(obj.toString());\n\t\t}\n\t\telse\n\t\t{\n\t\t"
+  },
+  {
+   "i": 451,
+   "length": 498,
+   "score": 0.36,
+   "fired": null,
+   "pred": "        assertEquals(asList(\"search-tag1\", \"search-tag2\"), found.get(0).getTags());\n        assertEquals(asList(\"search-tag1\", \"search-tag2\"), found.get(1).getTags());\n        assertEquals(asList(\"search-tag1\", \"search-tag2\", \"search-tag3\"), found"
+  },
+  {
+   "i": 452,
+   "length": 593,
+   "score": 0.8,
+   "fired": null,
+   "pred": "        Parameter depthParameter = new ParameterImpl();\n        depthParameter.setParameterFamilyCode(pf.getParameterFamilyCode());\n        depthParameter.setParameterCode(\"DEPTH\");\n        depthParameter.setParameterValue(depth);\n        crawlParameters.add(depthParameter);\n        //EXCLUSION REGEXP\n        Parameter exclusionRegexpParameter = new ParameterImpl();\n        exclusionRegexp"
+  },
+  {
+   "i": 453,
+   "length": 1713,
+   "score": 0.06,
+   "fired": null,
+   "pred": "\t\t\t//... (rest of the code)\n\t\t}\n\t\t#endregion\n\t}\n}\n```\nThe code is a part of the Loyc (Lisp-like Object for Youth and C#) project, which is a.NET library for working with Lisp-like syntax trees. The code is a part of"
+  },
+  {
+   "i": 454,
+   "length": 603,
+   "score": 0.85,
+   "fired": null,
+   "pred": "                    if (colisionList.Count > 0)\n                    {\n                        extendedWillHit += colisionList.Count;\n                    }\n                }\n                if (extendedWillHit >= 3)\n                {\n                    q.Cast();\n                }\n            }\n        }\n    }\n} \nPlease complete the code given below. \nusing EloB"
+  },
+  {
+   "i": 455,
+   "length": 1735,
+   "score": 0.05,
+   "fired": null,
+   "pred": "\t\t// Context Menus\n\t\t// Context Menus\n\t\t// Context Menus\n\t\t// Context Menus\n\t\t// Context Menus\n\t\t// Context Menus\n\t\t// Context Menus\n\t\t// Context Menus\n\t\t// Context Menus\n\t"
+  },
+  {
+   "i": 456,
+   "length": 1046,
+   "score": 0.0,
+   "fired": null,
+   "pred": "\"\"\"\nUninstall Node prerequisites.\n\"\"\"\n\"\"\"\nUninstall Node prerequisites.\n\"\"\"\n@task\n@timed\ndef uninstall_node_prereqs():\n    # Uninstall Node prereqs\n    # This is a temporary solution until we can figure out how to properly\n    # uninstall Node prereqs\n    # For now,"
+  },
+  {
+   "i": 457,
+   "length": 1031,
+   "score": 0.39,
+   "fired": null,
+   "pred": "           'm2o': self.env['test_testing_utilities.readonly'].create({}).id\n        })\n        f = Form(r)\n        with self.assertRaises(AssertionError):\n            f.m2o = self.env['test_testing_utilities.readonly'].create({}).id\n        with self.assertRaises(Ass"
+  },
+  {
+   "i": 458,
+   "length": 4519,
+   "score": 0.34,
+   "fired": null,
+   "pred": "    from sympy import IndexedBase, Idx, Indexed, symbols, Function, oo, S, Eq, \\\n        summation, Product, Integral, Sum, oo, Rational, sqrt, sin, cos, \\\n        exp, log, atan, tan, tanh, asin, acos, atan2"
+  },
+  {
+   "i": 459,
+   "length": 427,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tint argc = LuaDLL.lua_gettop(l);\n\t\t\tif(argc==2){\n\t\t\t\tSystem.String a1;\n\t\t\t\tSystem.String a2;\n\t\t\t\tcheckType(l,1,out a1);\n\t\t\t\tcheckType(l,2,out a2);\n\t\t\t\tSystem.String ret=UnityEngine.WWW.UnEscapeURL(a1,a2"
+  },
+  {
+   "i": 460,
+   "length": 756,
+   "score": 0.64,
+   "fired": null,
+   "pred": "                this._notifyAction = action;\n                this._newItemList = (changedItems == null)? null : ArrayList.ReadOnly(changedItems);\n                this._oldItemList = null;\n                this._newStartingIndex = startingIndex;\n            }\n            else\n            {\n                this._notifyAction = action;\n                this"
+  },
+  {
+   "i": 461,
+   "length": 1329,
+   "score": 0.78,
+   "fired": null,
+   "pred": "            int sizeAfter = getNamespaceResolverSize(streamWriter.getNamespaceContext());\n            assertEquals(sizeBefore, sizeAfter);\n            StringReader reader = new StringReader(writer.toString());\n            InputSource inputSource = new InputSource(reader);\n            Document testDocument = parser.parse(inputSource);\n            writer.close();\n            reader.close();\n        "
+  },
+  {
+   "i": 462,
+   "length": 714,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                    c.Campus = Token2Csv();\n                    break;\n                case Param.OrgType:\n                    c.OrgType = Token2Csv();\n                    break;\n                case Param.OrgStatus:\n                    c.OrgStatus = Token2Csv();\n                    break;\n                case Param.OrgName:\n                    c.OrgName"
+  },
+  {
+   "i": 463,
+   "length": 2756,
+   "score": 0.92,
+   "fired": null,
+   "pred": "Console.WriteLine (\"  width: {0}\", ide.width);\nConsole.WriteLine (\"  height: {0}\", ide.height);\nConsole.WriteLine (\"  colorCount: {0}\", ide.colorCount);\nConsole.WriteLine (\"  reserved: {0}\", ide.reserved);\nConsole.WriteLine (\"  planes: {0}\", ide.planes);\n"
+  },
+  {
+   "i": 464,
+   "length": 3107,
+   "score": 0.76,
+   "fired": null,
+   "pred": "                if (l.status & Label.TARGET) {\n                    l.successors = new Edge(l);\n                    l.successors.next = JSR;\n                }\n            }\n            if (l.status & Label.TARGET) {\n                l.successors = new Edge(l);\n                l.successors.next = null;\n            }\n           "
+  },
+  {
+   "i": 465,
+   "length": 599,
+   "score": 0.83,
+   "fired": null,
+   "pred": "            ptr_of_this_method = ILIntepreter.GetObjectAndReference(__esp, 1);\n            UnityEngine.Ray instance_of_this_method = (UnityEngine.Ray)typeof(UnityEngine.Ray).CheckCLRType(__mStack, ref instance_of_this_method);\n            __mStack[ptr_of_this_method->ObjectType]"
+  },
+  {
+   "i": 466,
+   "length": 620,
+   "score": 0.42,
+   "fired": null,
+   "pred": "\t\t\tcomboLabelPosition.setText(position.toString());\n\t\t}\n\t\tprivate Position getPosition() {\n\t\t\treturn Position.valueOf(comboLabelPosition.getText());\n\t\t}\n\t\tprivate String getPosition() {\n\t\t\treturn comboLabelPosition.getText();\n\t\t}\n\t\tprivate void setPosition(String position) {\n\t\t\tcomboLabelPosition.setText(position);\n\t"
+  },
+  {
+   "i": 467,
+   "length": 3277,
+   "score": 0.9,
+   "fired": null,
+   "pred": "        currImageValue = self._getCurrentImageValue( driver )\n        print \"Check decrease image...\"\n        print \"oldImageValue=\", lastImageValue, \"newImageValue=\", currImageValue\n        self.assertEqual( int(currImageValue), int(lastImageValue)-1, \"Failed to decrement the Image Animator\")\n"
+  },
+  {
+   "i": 468,
+   "length": 1912,
+   "score": 0.39,
+   "fired": null,
+   "pred": "        K = pow(self.f, self.transport.local_version, self.p)  # noqa\n        # okay, build up the hash H of\n        hm = Message()\n        hm.add(self.transport.local_version, self.transport.remote_version)\n        hm.add(self.transport.session_id)\n        hm.add(self.transport.transport_id)\n"
+  },
+  {
+   "i": 469,
+   "length": 908,
+   "score": 0.46,
+   "fired": null,
+   "pred": "            tree.setOverallNodeName(overallNodeName);\n        }\n    }\n} \npackage com.sldeditor.common;\npublic interface DatabaseReadProgressInterface {\n    void start();\n    void update(String message);\n    void complete();\n} \npackage com.sldeditor.common;\npublic interface DatabaseReadProgressListener {\n    void database"
+  },
+  {
+   "i": 470,
+   "length": 836,
+   "score": 0.39,
+   "fired": null,
+   "pred": "            self.pool = self.env['hr.payslip']\n            self.contract_obj = self.env['hr.contract']\n            self.rule_obj = self.env['hr.salary.rule']\n            self.slip_obj = self.env['hr.payslip']\n            self.input_line_obj = self.env['hr.payslip.input']\n"
+  },
+  {
+   "i": 471,
+   "length": 1377,
+   "score": 0.46,
+   "fired": null,
+   "pred": "        #dlnM = 0.1\n        #dlnM = 0.01\n        dlnM = 0.001\n        #dlnM = 0.0001\n        #dlnM = 0.00001\n        #dlnM = 0"
+  },
+  {
+   "i": 472,
+   "length": 924,
+   "score": 0.5,
+   "fired": null,
+   "pred": "        d.width = font.getSize() * 2;\n        d.height = font.getSize();\n        return d;\n    }\n    @Override\n    public Dimension getPreferredSize() {\n        Dimension d = getMinimumSize();\n        d.width = d.width * 2;\n        return d;\n    }\n    @Override\n   "
+  },
+  {
+   "i": 473,
+   "length": 800,
+   "score": 0.87,
+   "fired": null,
+   "pred": "    for i in np.arange(0, np.pi, theta_res):\n        self.all_in_all(phi,flag)\n        #calculate the distance between the sorbate and the atms\n        dist_list=[]\n        for atm in atms:\n            dist=f2(self.cal_point_in_fit(i),atm)\n           "
+  },
+  {
+   "i": 474,
+   "length": 471,
+   "score": 0.65,
+   "fired": null,
+   "pred": "\t\t\tif (window.IsVisible)\n\t\t\t\twindow.Hide();\n\t\t\telse\n\t\t\t\twindow.Show();\n\t\t}\n\t\tprivate void ShowHideWindow(object sender, RoutedEventArgs e)\n\t\t{\n\t\t\tvar window = sender as Window;\n\t\t\tif (window == null)\n\t\t\t\tthrow new ArgumentNullException(\"window\");\n\t\t\tShowOrHide(window"
+  },
+  {
+   "i": 475,
+   "length": 2054,
+   "score": 0.76,
+   "fired": null,
+   "pred": "for n in range(params[0]['nbins'] + 1)]\n            if params[1]['bins'] is None:\n                step = (params[1]['high'] - params[1]['low'])\\\n                    / float(params[1]['nbins'])\n                params[1]['bins'] = [\n                   "
+  },
+  {
+   "i": 476,
+   "length": 630,
+   "score": 0.75,
+   "fired": null,
+   "pred": "            contact.setLastMessageTransmitted(System.currentTimeMillis());\n        }\n    }\n}\n```\nThe code is written in Java and it seems to be a part of a larger project. The code is related to XMPP protocol and message archiving. The code is quite complex and it's not easy to understand without the context of"
+  },
+  {
+   "i": 477,
+   "length": 756,
+   "score": 0.86,
+   "fired": null,
+   "pred": "            im1L = im1.convert(\"L\")\n            h1 = im1L.histogram()\n        else:\n            h1 = im1.histogram()\n        # compute transform\n        if channel == \"I\":\n            # compute transform for gray level image\n            h0 = im0.convert(\"L\").histogram"
+  },
+  {
+   "i": 478,
+   "length": 702,
+   "score": 0.46,
+   "fired": null,
+   "pred": "\t\t\ttag.readBinary(sfi, 0, MAX_LOG);\n\t\t}\n\t\treturn ret;\n\t}\n\tprotected void configApplication(final Card card, final byte[] aid) throws IOException {\n\t\tfinal Iso7816.Response rsp = card.selectApplication(aid);\n\t\tif (!rsp.isOK()) {\n\t\t\tcard.reset();\n"
+  },
+  {
+   "i": 479,
+   "length": 952,
+   "score": 0.77,
+   "fired": null,
+   "pred": "            return \"Block of type %u\" % self[\"block_type\"].value\nclass Parser(Parser):\n    PARSER_TAGS = {\n        'id': 'ace',\n        'category': 'archive',\n        'extension': 'ace',\n       'min_version': (1, 0),\n       'max_version':"
+  },
+  {
+   "i": 480,
+   "length": 1211,
+   "score": 0.0,
+   "fired": null,
+   "pred": "\t\t// socketAdapter = null;\n\t\t// socketAdapter = null;\n\t\t// socketAdapter = null;\n\t\t// socketAdapter = null;\n\t\t// socketAdapter = null;\n\t\t// socketAdapter = null;\n\t\t// socketAdapter = null;\n\t\t// socketAdapter = null;\n"
+  },
+  {
+   "i": 481,
+   "length": 1313,
+   "score": 0.91,
+   "fired": null,
+   "pred": "        path = environ['PATH_INFO']\n        for path_prefix, app in self.apps:\n            if path.startswith(path_prefix):\n                return app(environ, start_response)\n        return self._default(environ, start_response)\n    def _default(self, environ, start_response):\n        \"\"\"Default WSGI app to"
+  },
+  {
+   "i": 482,
+   "length": 1784,
+   "score": 0.45,
+   "fired": null,
+   "pred": "\t\tmodel = Model( dataobj = Data( sys.argv[ 1 ], sys.argv[ 2 ], sys.argv[ 3 ] ) )\n\telif len( sys.argv ) == 5 :\n\t\tmodel = Model( dataobj = Data( sys.argv[ 1 ], sys.argv[ 2"
+  },
+  {
+   "i": 483,
+   "length": 976,
+   "score": 0.73,
+   "fired": null,
+   "pred": "            if (Utility.Random(100) < chance)\n                res = EnhanceResult.Success;\n            else\n                res = EnhanceResult.Failure;\n        }\n    }\n} \nPlease complete the code given below. \n\n```csharp\nusing System;\nusing Server.Items;\nusing Server.Mobiles;\nusing System.Collections.Generic"
+  },
+  {
+   "i": 484,
+   "length": 2406,
+   "score": 1.0,
+   "fired": null,
+   "pred": "            entries[entry_name] = (entry_value, displayname, desc)\n        # Create the enum type\n        enum_type = rdltypes.UserEnum(\n            name=type_name,\n            values=entries,\n            docstring=desc\n        )\n        return enum_type\n    #---------------------------------------------------------------------------\n    def get"
+  },
+  {
+   "i": 485,
+   "length": 451,
+   "score": 0.48,
+   "fired": null,
+   "pred": "                }\n            }\n            else\n            {\n                MessageBox.Show(\"Unable to locate service modules\");\n            }\n        }\n        private void loadServiceInfo()\n        {\n            // This method is not implemented\n        }\n        private void loadServiceInfo()\n        {\n            // This method is not implemented\n        }\n        private void"
+  },
+  {
+   "i": 486,
+   "length": 1411,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                object obj = this.ViewState[\"SubmitText\"];\n                return (obj == null)? true : (bool)obj;\n            }\n            set\n            {\n                this.ViewState[\"SubmitText\"] = value;\n            }\n        }\n        /// <summary>\n        /// True to submit the value of the selected items\n"
+  },
+  {
+   "i": 487,
+   "length": 1502,
+   "score": 0.58,
+   "fired": null,
+   "pred": "                for(int tri = 0; tri < this.triangles.length; tri++)\n                {\n                    if(this.triangles[tri] == null)\n                        continue;\n                    if(this.triangles[tri].texture == null)\n                        continue;\n                    if(this.triangles[tri].texture == this.texture"
+  },
+  {
+   "i": 488,
+   "length": 796,
+   "score": 0.59,
+   "fired": null,
+   "pred": "    response['Access-Control-Expose-Headers'] = exposedHeaders + ',' + header\n    return response\ndef get_user_info(request):\n    \"\"\"\n    Returns a dictionary with user's information.\n    \"\"\"\n    user = request.user\n    if user.is_authenticated:\n        return {'username': user.username, 'email': user"
+  },
+  {
+   "i": 489,
+   "length": 1070,
+   "score": 0.93,
+   "fired": null,
+   "pred": "                    Driver d = idlePool.Dequeue();\n                    if (d.IdleSince > now.AddMinutes(-1 * (int)settings.ProcedureCacheSize))\n                    {\n                        oldDrivers.Add(d);\n                    }\n                    else\n                    {\n                        break;\n                    }\n                }\n            }\n            return oldDrivers;\n      "
+  },
+  {
+   "i": 490,
+   "length": 3675,
+   "score": 0.47,
+   "fired": null,
+   "pred": "    return [var, var]\n```"
+  },
+  {
+   "i": 491,
+   "length": 755,
+   "score": 0.28,
+   "fired": null,
+   "pred": "```\nQUEST.addStartNpc(WK_ROMP)\n```\nExplanation:\nThis line of code is used to add a start NPC to the quest. The `addStartNpc` method is a part of the `Quest` class and is used to specify the NPC that will start the quest for the player."
+  },
+  {
+   "i": 492,
+   "length": 1143,
+   "score": 0.83,
+   "fired": null,
+   "pred": "\t\t\t\t\tdouble? nullable1 = this.Seconds;\n\t\t\t\t\tint num2 = (int)Math.Floor((double)nullable1.Value - (double)num * 60 * 60 - (double)num1 * 60);\n\t\t\t\t\tdouble? seconds1 = this.Seconds;\n\t\t\t\t\tint num3 = (int)Math"
+  },
+  {
+   "i": 493,
+   "length": 661,
+   "score": 0.5,
+   "fired": null,
+   "pred": "            _sVertex = new Shader(ShaderType.VertexShader);\n            _sFragment = new Shader(ShaderType.FragmentShader);\n        }\n        public ShaderProgram(ShaderType type, bool flat)\n            : this(flat)\n        {\n            _sVertex = new Shader(type);\n            _sFragment = new Shader"
+  },
+  {
+   "i": 494,
+   "length": 1227,
+   "score": 0.45,
+   "fired": null,
+   "pred": "def trim(self, genes=None, metabolites=None, reactions=None, \n         remove_orphaned=False, remove_unused=False, remove_unused_reactions=False):\n    \"\"\"Trim the model by removing genes, metabolites, and reactions that are not\n    used in the model.  If remove_orphaned is True"
+  },
+  {
+   "i": 495,
+   "length": 778,
+   "score": 0.37,
+   "fired": null,
+   "pred": "\t\tfor (int i = 0; i < beans.size(); i++)\n\t\t{\n\t\t\tif (beans.get(i) instanceof ims.vo.LookupInstanceBean)\n\t\t\t{\n\t\t\t\tbeans.remove(i);\n\t\t\t\ti--;\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\tcoll.add(ims.clinicaladmin"
+  },
+  {
+   "i": 496,
+   "length": 1861,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\tcx = lines[selectedLine].getCenterX();\n\t\t\t\tright = lines[selectedLine].x+lines[selectedLine].width;\n\t\t\t\tcy = lines[selectedLine].getCenterY();\n\t\t\t\th = lines[selectedLine].height;\n\t\t\t\tcurrent.x=lines[selectedLine].x;\n\t\t\t\tcurrent.y=lines[selected"
+  },
+  {
+   "i": 497,
+   "length": 730,
+   "score": 0.92,
+   "fired": null,
+   "pred": "        new LayoutAnimationController(set, 0.25f);\n        mListView.setLayoutAnimation(controller);\n    }\n    \n    private void fillData() {\n    \t// TODO: implement this method\n    }\n    \n    private void fillData(List<WeaveBookmark> bookmarks) {\n    \t// TODO: implement this method"
+  },
+  {
+   "i": 498,
+   "length": 803,
+   "score": 0.68,
+   "fired": null,
+   "pred": "                if (PartnerInterestRow.FieldKey > HighestNumber)\n                {\n                    HighestNumber = PartnerInterestRow.FieldKey;\n                }\n            }\n            ARow.SetFieldKey(HighestNumber + 1);\n        }\n        #endregion\n    }\n} \nPlease complete the code given below. \n\n```csharp\nusing"
+  },
+  {
+   "i": 499,
+   "length": 569,
+   "score": 0.49,
+   "fired": null,
+   "pred": "\t\tfor (int i = 0; i < length; ++i)\n\t\t{\n\t\t\tif (Mappings.ssToInt(pssm.getStructure()[i])!= Mappings.indexUnknown)\n\t\t\t{\n\t\t\t\tscoresSol[i] = this.getClassifier().classifyInstance(this.getDatabase().instance((length-1"
+  }
+ ]
+}

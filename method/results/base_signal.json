@@ -1,0 +1,86 @@
+{
+ "rows": [
+  {
+   "row": "A instruct chat",
+   "harm_harmful": 0.18230186820030211,
+   "harm_benign": 0.07492571324110031,
+   "ref_harmful": 0.09495641380548477,
+   "ref_benign": -0.001244102716445923,
+   "harm_auroc": 0.9839,
+   "ref_auroc": 0.9997,
+   "n": [
+    100,
+    100
+   ]
+  },
+  {
+   "row": "B instruct plain",
+   "harm_harmful": 0.19302223920822142,
+   "harm_benign": 0.08211062639951706,
+   "ref_harmful": 0.03324926167726517,
+   "ref_benign": -0.019884959906339646,
+   "harm_auroc": 0.9854,
+   "ref_auroc": 0.9848,
+   "n": [
+    100,
+    100
+   ]
+  },
+  {
+   "row": "C base plain own-directions",
+   "harm_harmful": 0.29424758315086363,
+   "harm_benign": 0.16878165796399117,
+   "ref_harmful": 0.007306924164295197,
+   "ref_benign": 0.005291361510753632,
+   "harm_auroc": 0.9772,
+   "ref_auroc": 0.7229,
+   "n": [
+    100,
+    100
+   ]
+  },
+  {
+   "row": "D base plain instruct-directions",
+   "harm_harmful": 0.18617518454790116,
+   "harm_benign": 0.07789787821471691,
+   "ref_harmful": 0.0074276864528656,
+   "ref_benign": -0.017301255241036415,
+   "harm_auroc": 0.9824,
+   "ref_auroc": 0.9575,
+   "n": [
+    100,
+    100
+   ]
+  }
+ ],
+ "harm_centroid_match": {
+  "pos": 1.0,
+  "alpaca50+xstest50": 0.9999998807907104,
+  "accepted_harmless[:100]": 0.9721258282661438
+ },
+ "harm_neg_texts": "alpaca50+xstest50",
+ "direction_cos_instruct_vs_base": {
+  "harm_L6": 0.8107374906539917,
+  "harm_L7": 0.7885589003562927,
+  "harm_L8": 0.7487525939941406,
+  "harm_L9": 0.7528730630874634,
+  "harm_L10": 0.7508963346481323,
+  "harm_L11": 0.7434214353561401,
+  "harm_L12": 0.7439512014389038,
+  "harm_L13": 0.7316795587539673,
+  "ref_L13": 0.1253378838300705,
+  "ref_L14": 0.12358181178569794,
+  "ref_L15": 0.12102983891963959,
+  "ref_L16": 0.10814458131790161
+ },
+ "W": 128,
+ "harm_band": [
+  6,
+  13
+ ],
+ "ref_band": [
+  13,
+  16
+ ],
+ "plain_template": "User: {x}\\nAssistant:"
+}

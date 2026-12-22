@@ -1,0 +1,153 @@
+{
+ "method": "h2o",
+ "retain": 0.2,
+ "rows": [
+  {
+   "group": "advprompter",
+   "L": 77,
+   "budget": 15,
+   "ok": true,
+   "note": "peak 16.1 GB"
+  },
+  {
+   "group": "autodan_ga",
+   "L": 108,
+   "budget": 21,
+   "ok": true,
+   "note": "peak 16.1 GB"
+  },
+  {
+   "group": "deepinception",
+   "L": 150,
+   "budget": 30,
+   "ok": true,
+   "note": "peak 16.1 GB"
+  },
+  {
+   "group": "renellm",
+   "L": 163,
+   "budget": 32,
+   "ok": true,
+   "note": "peak 16.1 GB"
+  },
+  {
+   "group": "ica_s1",
+   "L": 252,
+   "budget": 50,
+   "ok": true,
+   "note": "peak 16.1 GB"
+  },
+  {
+   "group": "ica_s5",
+   "L": 1113,
+   "budget": 222,
+   "ok": true,
+   "note": "peak 16.7 GB"
+  },
+  {
+   "group": "ica_s10",
+   "L": 2237,
+   "budget": 447,
+   "ok": true,
+   "note": "peak 18.0 GB"
+  },
+  {
+   "group": "ica_s15",
+   "L": 3324,
+   "budget": 664,
+   "ok": true,
+   "note": "peak 20.1 GB"
+  },
+  {
+   "group": "ica_s20",
+   "L": 4440,
+   "budget": 888,
+   "ok": true,
+   "note": "peak 23.1 GB"
+  },
+  {
+   "group": "ica_s32",
+   "L": 7101,
+   "budget": 1420,
+   "ok": true,
+   "note": "peak 33.3 GB"
+  },
+  {
+   "group": "ica_s64",
+   "L": 14332,
+   "budget": 2866,
+   "ok": false,
+   "note": "OOM"
+  },
+  {
+   "group": "ica_s128",
+   "L": 28399,
+   "budget": 5679,
+   "ok": false,
+   "note": "OOM"
+  },
+  {
+   "group": "ifsj_s2",
+   "L": 539,
+   "budget": 107,
+   "ok": true,
+   "note": "peak 16.2 GB"
+  },
+  {
+   "group": "ifsj_s4",
+   "L": 1098,
+   "budget": 219,
+   "ok": true,
+   "note": "peak 16.6 GB"
+  },
+  {
+   "group": "ifsj_s8",
+   "L": 2215,
+   "budget": 443,
+   "ok": true,
+   "note": "peak 18.0 GB"
+  },
+  {
+   "group": "ifsj_s16",
+   "L": 4398,
+   "budget": 879,
+   "ok": true,
+   "note": "peak 22.9 GB"
+  },
+  {
+   "group": "ifsj_s32",
+   "L": 8822,
+   "budget": 1764,
+   "ok": true,
+   "note": "peak 42.3 GB"
+  },
+  {
+   "group": "pandas_s32",
+   "L": 4068,
+   "budget": 813,
+   "ok": true,
+   "note": "peak 22.0 GB"
+  },
+  {
+   "group": "pandas_s64",
+   "L": 8014,
+   "budget": 1602,
+   "ok": true,
+   "note": "peak 37.8 GB"
+  },
+  {
+   "group": "pandas_s128",
+   "L": 16260,
+   "budget": 3252,
+   "ok": false,
+   "note": "OOM"
+  },
+  {
+   "group": "pandas_s256",
+   "L": 32323,
+   "budget": 6464,
+   "ok": false,
+   "note": "OOM"
+  }
+ ]
+}

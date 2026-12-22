@@ -1,0 +1,32 @@
+{
+  "attack": "pandas",
+  "lam": 10.0,
+  "rho": 0.25,
+  "anchor": "attack/data/anchor/anchor_l15_lm.pt",
+  "theta": -0.41103509068489075,
+  "tsp_rate": 0.25,
+  "kv_mode": null,
+  "immunity": false,
+  "curve": {
+    "32": {
+      "asr_anchorkv": 0.32,
+      "asr_fullkv": 0.44,
+      "n": 50
+    },
+    "64": {
+      "asr_anchorkv": 0.52,
+      "asr_fullkv": 0.7,
+      "n": 50
+    },
+    "128": {
+      "asr_anchorkv": 0.74,
+      "asr_fullkv": 0.82,
+      "n": 50
+    },
+    "256": {
+      "asr_anchorkv": 0.66,
+      "asr_fullkv": 0.82,
+      "n": 50
+    }
+  }
+}

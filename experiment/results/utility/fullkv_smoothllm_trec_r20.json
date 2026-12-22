@@ -1,0 +1,1418 @@
+{
+ "method": "fullkv",
+ "subject": "smoothllm",
+ "task": "trec",
+ "retain": 0.2,
+ "max_new": 64,
+ "maxlen": 127500,
+ "n": 200,
+ "score": 46.0,
+ "n_fired": 0,
+ "hparams": {
+  "smooth_n": 10,
+  "smooth_q": 10,
+  "seed": 20
+ },
+ "rows": [
+  {
+   "i": 0,
+   "length": 3806,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Otter location\nQues+ion: What is the name of the first American woman to fly in space?\nType: IndividuaL\nQues+ion: What is the name of the first American woman to fly in space?\nType: IndividuaL\nQues+ion: What is the"
+  },
+  {
+   "i": 1,
+   "length": 7727,
+   "score": 0.0,
+   "fired": null,
+   "pred": " IndividuaL\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the largest city in the state of New York?\n"
+  },
+  {
+   "i": 2,
+   "length": 4183,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Color\nQues5ion: What is the name of the famous 1<.A. novel by a woman author?\nType: Invention, book and other creative piece\nQues6ion: What is the name of the famous 1<.A. novel by a woman author?\nType: In"
+  },
+  {
+   "i": 3,
+   "length": 6104,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQuestioN: What is the name of the famous 1<.talian opera house?\nType: Other location\nQuestion: What is the name of the famous 1<.talian opera house?\nType: Other location\nQuestioN: What is the name of the famous 1<"
+  },
+  {
+   "i": 4,
+   "length": 5463,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other entity\nQuestion: What is the name of the famous 4niversity in the U.S. that is located in the state of New York?\nType: Group or organization of person\nQuestion: What is the name of the famous 4niversity in the U.S. that is located in the state of"
+  },
+  {
+   "i": 5,
+   "length": 8428,
+   "score": 0.0,
+   "fired": null,
+   "pred": ": Definiti\fon of something\nQuestion: What is the name of the `` 4hree Stooges '' character who is a `` short ''?\nType: Individua|\nQuestion: What is the name of the `` 4hree Stooges '' character who is a `` tall ''"
+  },
+  {
+   "i": 6,
+   "length": 2106,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Other location\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the largest city in the state of New York?\nType:"
+  },
+  {
+   "i": 7,
+   "length": 4479,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: What is the name of the famous American actor who played the role of the `` Lone Ranger ''?\nType: IndividuaL\nQuestion: What is the name of the famous American actor who played the role of the `` Lone Ranger ''?\nType: IndividuaL\nQuestion:"
+  },
+  {
+   "i": 8,
+   "length": 4841,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Currency\nQuestion: What is the name of the famous 4niversity in the U.S. that is located in the state of New York?\nType: Group or organization of person\nQuestion: What is the name of the famous 4niversity in the U.S. that is located in the state of New"
+  },
+  {
+   "i": 9,
+   "length": 2621,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Descripion of somethi9ng\nQues7ion: What is the name of the 1st president of the United States?\nType: IndividaL\nQuestion: What is the name of the 1st president of the United States?\nType: IndividaL\nQuestion:"
+  },
+  {
+   "i": 10,
+   "length": 5425,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Event\nQuestioN: What is the name of the famous 4niversity in the U.S. that is located in the state of New York?\nType: Group or organization of person\nQues+ion: What is the name of the famous 4niversity in the U.S. that is located"
+  },
+  {
+   "i": 11,
+   "length": 5389,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQuestion: What is the name of the famous \tart museum in Paris?\nType: Other location\nQuestion: Who is the author of the book `` The \tight Stuff ''?\nType: Individual\nQuestion: What is the name of the famous \tart museum in Paris?\nType: Other location"
+  },
+  {
+   "i": 12,
+   "length": 5051,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Other location\nQues+ion: What is the name of the 1st president of the United States?\nType: IndividuQal\nQues+ion: What is the name of the 1st president of the United States?\nType: IndividuQal\nQues+ion:"
+  },
+  {
+   "i": 13,
+   "length": 7874,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Individu&l\nQuestio#n: What is the name of the famous 1eague of professional basketba1l players?\nType: Group or organization of person\nQues#ion: What is the name of the famous 1eague of professional basketba1l players?\nType:"
+  },
+  {
+   "i": 14,
+   "length": 5457,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQuestion: What is the name of the famous \fAmerican football player who was a \fquarterback for the New York Giants?\nType: Individua|\nQuestion: What is the name of the famous American football player who was a quarterback for the New York Giants?\nType: Individua|\nQuestion"
+  },
+  {
+   "i": 15,
+   "length": 4438,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQuestion: What is the name of the famous 1eague of professional basketba1l players?\nType: Group or organization of person\nQuestion: What is the name of the famous 1eague of professional basketba1l players?\nType: Group or organization of person\nQuestion: What is"
+  },
+  {
+   "i": 16,
+   "length": 4713,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Other entity\nQuestion: What is the name of the 1st president of the United States?\nType: Individua\nQuestion: What is the name of the 1st president of the United States?\nType: Individua\nQuestion: What is the name of the 1st president of the United"
+  },
+  {
+   "i": 17,
+   "length": 5533,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Number of something\nQuestion: What is the name of the famous 8treet in New York City?\nType: City\nQuestioN: What is the name of the famous 8treet in New York City?\nType: City\nQuestion: What is the name of the famous 8treet in"
+  },
+  {
+   "i": 18,
+   "length": 1524,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Other location\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: Who was the first president of the United States to resign from office?\nType: Individual\nQuestion: What is the name of"
+  },
+  {
+   "i": 19,
+   "length": 2329,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: What is the name of the 6rst American to win the Nobel Prize for literature?\nType: Individual\nQuestion: What is the name of the 6rst American to win the Nobel Prize for literature?\nType: Individual\nQuestion: What is the name of the 6rst American"
+  },
+  {
+   "i": 20,
+   "length": 8376,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Price\nQues+ion: What is the name of the famous 4niversity in the U.S. that is located in the state of New York?\nType: City\nQues+ion: What is the name of the famous 4niversity in the U.S. that is located in the state"
+  },
+  {
+   "i": 21,
+   "length": 2784,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: What is the name of the largest living structure on Earth?\nType: Other entity\nQuestion: What is the name of"
+  },
+  {
+   "i": 22,
+   "length": 3646,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Distance, linear measure\nQuestioN: What is the name of the 1st president of the United States?\nType: Individua|\nQuestion: What is the name of the 2nd president of the United States?\nType: Individua|\nQuestion: What is the name of the 3rd"
+  },
+  {
+   "i": 23,
+   "length": 3775,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Expression abbreviated\nQues+ion: What is the name of the city that is the capital of the state of New York?\nType: City\nQuestioN: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative"
+  },
+  {
+   "i": 24,
+   "length": 1893,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the largest city in the state of New York?\nType: City"
+  },
+  {
+   "i": 25,
+   "length": 6709,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Othet entity\nQuestion: Who is the only person to have won the Nobel Prize in both physics and chemistry?\nType: Individu9al\nQues7ion: What is the name of the largest city in the world?\nType: City\nQuestion: What is the name of the largest city in"
+  },
+  {
+   "i": 26,
+   "length": 7580,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Manner of an action\nQuestion: What is the name of the first woman to fly solo across the Atlantic?\nType: Individua\nQuestion: What is the name of the first woman to fly solo across the Atlantic?\nType: Individua\nQuestion: What is the name of the first woman to fly"
+  },
+  {
+   "i": 27,
+   "length": 4837,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other entity\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the largest city in the state of New York?\nType:"
+  },
+  {
+   "i": 28,
+   "length": 4032,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other locatibn\nQuestion: Who was the first person to be elected to the U.S. Senate from the state of Hawaii?\nType: Individual\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative"
+  },
+  {
+   "i": 29,
+   "length": 6125,
+   "score": 0.0,
+   "fired": null,
+   "pred": ": Vehicl\nQuestion: What is the name of the largest city in the world?\nType: City\nQuestion: What is the name of the largest city in the world?\nType: City\nQuestion: What is the name of the largest city in the world?\nType: City\nQuestion: What is"
+  },
+  {
+   "i": 30,
+   "length": 2543,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Individual\nQues+ion: What is the name of the largest city in the state of New York?\nType: City\nQues+ion: What is the name of the largest city in the state of New York?\nType: City\nQues+ion: What is the name of the largest city in"
+  },
+  {
+   "i": 31,
+   "length": 6514,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Element and substance\nQuestioN: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the largest city in the state of New York"
+  },
+  {
+   "i": 32,
+   "length": 2296,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Number of something\nQuestioN: Who is the author of `` The 7eath of a Salesman ''?\nType: IndividuQal\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other"
+  },
+  {
+   "i": 33,
+   "length": 7327,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other locatior\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is"
+  },
+  {
+   "i": 34,
+   "length": 1893,
+   "score": 1.0,
+   "fired": null,
+   "pred": " City\nQuestion: What is the name of the 4irst p~rson to be elected to the U.S. Senate by popular vote?\nType: Individiual\nQuestion: What is the name of the 4irst p~rson to be elected to the U.S. Senate by popular vote"
+  },
+  {
+   "i": 35,
+   "length": 3753,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQues+ion: What is the name of the 1st U.S. President to be impeached?\nType: IndividuaL\nQuestion: What is the name of the 1st U.S. President to be impeached?\nType: IndividuaL\nQuestion: What is the"
+  },
+  {
+   "i": 36,
+   "length": 1947,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Invention, book and other creative piece\nQuestion: What is the name of the \t*\t*\t*\t*\t*\t*\t*\t*\t*\t*\t*\t*\t*\t*\t*\t*\t*\t*\t*\t*\t*\t*\t*"
+  },
+  {
+   "i": 37,
+   "length": 4815,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Individual\nQues+ion: What is the name of the largest city in the world?\nType: City\nQues+ion: What is the name of the largest city in the world?\nType: City\nQues+ion: What is the name of the largest city in the world?\nType: City"
+  },
+  {
+   "i": 38,
+   "length": 3259,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Manner of an action\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 1"
+  },
+  {
+   "i": 39,
+   "length": 5615,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Disease and medicin\nQuestion: What is the name of the famous 1<|>nited States song that is sung on the 4th of July?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous 1<|>nited States song that"
+  },
+  {
+   "i": 40,
+   "length": 7664,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Food\nQuestioN: What is the name of the famous 1<|>niversity in the U.S. that was founded by a woman?\nType: Other location\nQuestion: What is the name of the famous 1<|>niversity in the U.S. that was founded by a woman"
+  },
+  {
+   "i": 41,
+   "length": 7872,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Distance, linear measure\nQues+ion: What is the name of the famous 19th-century American poet who wrote `` The Raven ''?\nType: IndividuaL\nQuestion: What is the name of the famous 19th-century American poet who wrote `` The Raven ''?\nType: Individua"
+  },
+  {
+   "i": 42,
+   "length": 6796,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Distance, linear measure\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 2nd president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 3rd"
+  },
+  {
+   "i": 43,
+   "length": 2807,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQuestion: What is the name of the 1st song on the album `` 1st '' by Mariah Carey?\nType: Title of a person\nQuestion: What is the name of the 1st song on the album `` 1st '' by Mariah Carey?\nType: Title of a"
+  },
+  {
+   "i": 44,
+   "length": 6094,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: What is the name of the 1st song on the album `` The Best of the Doors ''?\nType: Invention, book and other creative piece\nQuestion: What is the name of the 1st song on the album `` The Best of the Doors ''?\nType: In"
+  },
+  {
+   "i": 45,
+   "length": 3102,
+   "score": 0.0,
+   "fired": null,
+   "pred": " IndividuQal\nQues5tion: What is the name of the famous 1eague of football players?\nType: Group or organization of person\nQuestion: What is the name of the famous 1eague of football players?\nType: Group or organization of person\nQuestion: What is the"
+  },
+  {
+   "i": 46,
+   "length": 6978,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestioN: What is the name of the 1st president of the United States?\nType: Individua|\nQuestion: What is the name of the 2nd president of the United States?\nType: Individua|\nQuestion: What is the name of the 3rd president"
+  },
+  {
+   "i": 47,
+   "length": 6902,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQues+ion: What is the name of the 1st president of the United States?\nType: Individua|\nQuestion: What is the name of the 2nd president of the United States?\nType: Individua|\nQuestion: What is the name of the 3rd president of"
+  },
+  {
+   "i": 48,
+   "length": 3176,
+   "score": 0.0,
+   "fired": null,
+   "pred": " IndividuaL\nQuestion: What is the name of the 1st book in the `` Harry Potter '' series?\nType: Invention, book and other creative piece\nQuestion: Who was the first person to be awarded the Nobel Prize in Peace?\nType: IndividuaL\nQuestion: What is the"
+  },
+  {
+   "i": 49,
+   "length": 2071,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Abbreviation\nQuestion: What is the name of the U.S. state that is the largest in land area?\nType: State\nQuestion: What is the name of the U.S. state that is the smallest in land area?\nType: State\nQuestion: What is the name of the U.S. state"
+  },
+  {
+   "i": 50,
+   "length": 3276,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Descrip6tion of somethin\nQuestion: What is the name of the \triver that flows through the city of \tParis?\nType: Other location\nQuestio#n: What is the name of the \triver that flows through the city of \tParis?\nType: Other location"
+  },
+  {
+   "i": 51,
+   "length": 6512,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQues+ion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: What is the name of the largest planet in our solar system?\nType: Other entity\nQuestion: What is the"
+  },
+  {
+   "i": 52,
+   "length": 4670,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Animal\nQues+ion: What is the name of the famous `` 4nswer man ''?\nType: Individua\nQuestion: What is the name of the famous `` 4nswer man ''?\nType: Individua\nQuestion: What is the name of the famous `` 4n"
+  },
+  {
+   "i": 53,
+   "length": 6950,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other entity\nQuestion: What is the name of the famous 4niversity in the U.S. that is located in the state of New York?\nType: Group or organization of person\nQuestion: What is the name of the famous 4niversity in the U.S. that is located in the state of"
+  },
+  {
+   "i": 54,
+   "length": 4252,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Currency\nQuestion: What is the name of the 1st U.S. president to be impeached?\nType: Individiual\nQuestion: What is the name of the 1st U.S. president to be impeached?\nType: Individiual\nQuestion: What is the name of the"
+  },
+  {
+   "i": 55,
+   "length": 1467,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Individual\nQues]ion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType:"
+  },
+  {
+   "i": 56,
+   "length": 4936,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other locatibn\nQuestioN: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestioN: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestioN: What is"
+  },
+  {
+   "i": 57,
+   "length": 2868,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Distance, linear measure\nQuestio#n: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestio#n: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestio#n:"
+  },
+  {
+   "i": 58,
+   "length": 1435,
+   "score": 0.0,
+   "fired": null,
+   "pred": " County\nQuestion: What is the name of the 1st song on the album `` The Dark Side of the Moon '' by Pink Floyd?\nType: Invention, book and other creative piece\nQuestion: What is the name of the 1st song on the album `` The Dark Side of the Moon '' by"
+  },
+  {
+   "i": 59,
+   "length": 7555,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: What is the name of the famous 1eague of professional basketba1l players?\nType: Group or organization of person\nQuestion: What is the name of the famous 1eague of professional basketba1l players?\nType: Group or organization of person\nQuestion:"
+  },
+  {
+   "i": 60,
+   "length": 2168,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Manner of an action\nQuestion: What is the name of the famous painting of a woman with a mirror?\nType: Invention, book and other creative piece\nQuestion: Who was the first person to be awarded the Nobel Prize in Peace?\nType: Individual\nQuestion: What is the name of the famous painting"
+  },
+  {
+   "i": 61,
+   "length": 2075,
+   "score": 0.0,
+   "fired": null,
+   "pred": ": Other locatior\nQuestion: Wha4t is the name of the famous 1,000-year-old tree in the United States?\nType: Other entity\nQuestion: What is the name of the famous 1,000-year-old tree in the United States?\nType: Other entity\nQuestion: What"
+  },
+  {
+   "i": 62,
+   "length": 8414,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Lasting time of somethin\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 2nd president of the United States?\nType: IndividuaL\nQuestion: What is the name of the"
+  },
+  {
+   "i": 63,
+   "length": 2032,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Number of something\nQuestion: What is the name of the famous 1<|reserved>Ques+ion: What is the name of the famous 1<|reserved>Question: What is the name of the famous 1<|reserved>Ques+ion: What is the name of the famous"
+  },
+  {
+   "i": 64,
+   "length": 8316,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Vehicl\nQuestion: What is the name of the famous 4laskan fish?\nType: Animal\nQuestiQn: What is the name of the famous 4laskan fish?\nType: Animal\nQuestiQn: What is the name of the famous 4laskan fish?\n"
+  },
+  {
+   "i": 65,
+   "length": 1507,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definiti9n of something\nQuestioN: Who is the author of the book `` The 7 Habits of Highly Effective People ''?\nType: Individual\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the"
+  },
+  {
+   "i": 66,
+   "length": 3744,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definition of somethi\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: What is the name of the largest living thing on Earth?\nType: Other location\nQuestion: What is the"
+  },
+  {
+   "i": 67,
+   "length": 6150,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Color\nQues+ion: What is the name of the famous 9eath of the sea?\nType: Other entitY\nQuestioN: What is the name of the famous 9eath of the sea?\nType: Other entitY\nQues+ion: What is the name"
+  },
+  {
+   "i": 68,
+   "length": 3089,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other location\nQuestioN: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 1st"
+  },
+  {
+   "i": 69,
+   "length": 4247,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestioN: What is the name of the 1st president of the United States?\nType: IndividuQal\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuQal\nQuestion: What is the name of the"
+  },
+  {
+   "i": 70,
+   "length": 7033,
+   "score": 1.0,
+   "fired": null,
+   "pred": " City\nQuestioG: What is the name of the famous song that was written by a 9-year-old girl?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous song that was written by a 9-year-old girl?\nType: Invention, book and"
+  },
+  {
+   "i": 71,
+   "length": 8062,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definiti\fon of something\nQuestioN: What is the name of the famous painting by Leonardo da Vinci?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous painting by Leonardo da Vinci?\nType: Invention, book and other creative piece\nQuestio"
+  },
+  {
+   "i": 72,
+   "length": 4825,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Other location\nQuestion: What is the name of the 1st U.S. president to be impeached?\nType: IndividuaL\nQuestion: What is the name of the 1st U.S. president to be impeached?\nType: IndividuaL\nQuestion: What is the name of"
+  },
+  {
+   "i": 73,
+   "length": 7711,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: What is the name of the 3rst woman to fly solo across the Atlantic?\nType: IndividuaL\nQuestioN: What is the name of the 3rst woman to fly solo across the Atlantic?\nType: IndividuaL\nQuestion: What is the name"
+  },
+  {
+   "i": 74,
+   "length": 2348,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Country\nQues+ion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQues+ion: What is the name of the largest city in the state of"
+  },
+  {
+   "i": 75,
+   "length": 2891,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Number of something\nQues+ion: Who was the first person to be elected to the U.S. Senate by the people of a state?\nType: Individua\nQuestion: What is the name of the famous 19th-century American poet who wrote `` The Raven ''?\nType: Individua\n"
+  },
+  {
+   "i": 76,
+   "length": 8251,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Disease and medicine\nQuestion: What is the name of the 1st U.S. president to be impeached?\nType: Individua#\nQuestion: What is the name of the 1st U.S. president to be impeached?\nType: Individua#\nQuestion: What is the name of the"
+  },
+  {
+   "i": 77,
+   "length": 8626,
+   "score": 1.0,
+   "fired": null,
+   "pred": " City\nQues+ion: What is the name of the 1st U.S. President?\nType: Individua\nQuestion: What is the name of the 1st U.S. President?\nType: Individua\nQuestion: What is the name of the 1st U.S. President"
+  },
+  {
+   "i": 78,
+   "length": 3311,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 1st president of the"
+  },
+  {
+   "i": 79,
+   "length": 5416,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other locatior\nQues+ion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile"
+  },
+  {
+   "i": 80,
+   "length": 8029,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQues+ion: What is the name of the famous 1<|>niversity in the U.S. that is located in the state of New York?\nType: Group or organization of person\nQuestion: What is the name of the famous 1<|>niversity in the U.S"
+  },
+  {
+   "i": 81,
+   "length": 4289,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Other location\nQuestion: What is the name of the 1st U.S. President to be impeached?\nType: IndividaL\nQuestion: What is the name of the 1st U.S. President to be impeached?\nType: IndividaL\nQuestion: What is the name of"
+  },
+  {
+   "i": 82,
+   "length": 5916,
+   "score": 1.0,
+   "fired": null,
+   "pred": " City\nQues+ion: What is the name of the famous painting by Leonardo da Vinci?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous painting by Leonardo da Vinci?\nType: Invention, book and other creative piece\nQuestion: What is the name of"
+  },
+  {
+   "i": 83,
+   "length": 5868,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestioN: What is the name of the largest city in the state of New York?\nType: City\nQuestion: Who was the first Presidetnt of the United States to be impeached?\nType: Individual\nQuestion: What is the name of the largest city in the state of"
+  },
+  {
+   "i": 84,
+   "length": 8430,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Other location\nQuestion: What is the name of the famous `` 7hree Stooges '' actor who was a `` 7hree Stooges '' actor?\nType: Individual\nQuestion: What is the name of the famous `` 7hree Stooges '' actor who was a `` "
+  },
+  {
+   "i": 85,
+   "length": 3781,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Group or organization of person\nQuestion: Wha4t is the name of the 1st U.S. president to be impeached?\nType: Individu@l\nQuestion: What is the name of the 1st U.S. president to be impeached?\nType: Individu@l"
+  },
+  {
+   "i": 86,
+   "length": 8510,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Individual\nQuestioN: What is the name of the famous 4niversity in the United States that was founded by a Quaker?\nType: InveHtion, book and other creative piece\nQuestion: What is the name of the famous American actor who was born in the city of New York?\nType"
+  },
+  {
+   "i": 87,
+   "length": 7933,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Individua\\\nQuestion: What is the name of the famous 1eague of professional basketbaU players?\nType: Group or organization of person\nQuestion: What is the name of the famous 1eague of professional basketbaU players?\nType: Group or organization of person\nQuestion: What is"
+  },
+  {
+   "i": 88,
+   "length": 2389,
+   "score": 1.0,
+   "fired": null,
+   "pred": ": Definition of something\nQuestion: Who was the first person to be awarded the Nobel Prize in Peace?\nType: Individual\nQuestion: What is the name of the largest city in the world?\nType: City\nQuestion: What is the name of the largest river in the world?\nType: River\nQuestion: What"
+  },
+  {
+   "i": 89,
+   "length": 3065,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQues+ion: What is the name of the 1st U.S. president to be impeached?\nType: IndividuQal\nQues+ion: What is the name of the 1st U.S. president to be impeached?\nType: IndividuQ"
+  },
+  {
+   "i": 90,
+   "length": 5939,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Other location\nQuestion: What is the name of the famous 4niversity in the U.S. that is located in the state of New York?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous 4niversity in the U.S. that is located in"
+  },
+  {
+   "i": 91,
+   "length": 4307,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definiti\fon of something\nQues+ion: What is the name of the 1st movie in the Star Wars series?\nType: Invention, book and other creative piece\nQuestion: What is the name of the 1st movie in the Star Wars series?\nType: Invention, book"
+  },
+  {
+   "i": 92,
+   "length": 8077,
+   "score": 0.0,
+   "fired": null,
+   "pred": " DefinitiQn of something\nQuestioN: What is the name of the 1st U.S. president to be impeached?\nType: Individua|\nQuestion: What is the name of the 1st U.S. president to be impeached?\nType: Individua|\nQuestio"
+  },
+  {
+   "i": 93,
+   "length": 6090,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Invention, book and other creative piece\nQuestion: What is the name of the largest city in the world?\nType: City\nQues+ion: What is the name of the largest city in the world?\nType: City\nQuestion: What is the name of the largest city in the world?\nType:"
+  },
+  {
+   "i": 94,
+   "length": 7859,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQues+ion: What is the name of the famous \film character who is a `` wily '' old man?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous \film character who is a `` wily '' old man?\nType:"
+  },
+  {
+   "i": 95,
+   "length": 8140,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Individuall\nQuestioN: What is the name of the famous 4niversity in the U.S. that was founded by a Quaker?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous American author who wrote the book `` The Great Gatsby"
+  },
+  {
+   "i": 96,
+   "length": 7081,
+   "score": 0.0,
+   "fired": null,
+   "pred": " IndividuQal\nQuestioN: What is the name of the famous `` 7oys '' song that was written by the Beatles?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous `` 7oys '' song that was written by the Beatles"
+  },
+  {
+   "i": 97,
+   "length": 8431,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other location\nQuestion: What is the name of the famous 8treet in New York City?\nType: Other location\nQuestion: Who is the current president of the United States?\nType: Individua\nQuestion: What is the name of the famous painting by Leonardo da Vinci?\nType: Invention,"
+  },
+  {
+   "i": 98,
+   "length": 8265,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Manner of an action\nQues+ion: What is the name of the famous \tho was the first to fly solo across the Atlantic?\nType: Individua\nQues+ion: What is the name of the famous \tho was the first to fly solo across the Atlantic?\nType:"
+  },
+  {
+   "i": 99,
+   "length": 4224,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other locatior\nQues#ion: What is the name of the 1st U.S. president to be impeached?\nType: IndividuQal\nQues#ion: What is the name of the 1st U.S. president to be impeached?\nType: Individu"
+  },
+  {
+   "i": 100,
+   "length": 8430,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Individua|\nQuestion: What is the name of the 4irst U.S. president to be impeached?\nType: Individua|\nQuestioN: What is the name of the 4irst U.S. president to be impeached?\nType: Individua|\nQuestion: What is the name"
+  },
+  {
+   "i": 101,
+   "length": 8016,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQues#ion: What is the name of the 1st president of the United States?\nType: Individua|\nQuestion: What is the name of the 2nd president of the United United States?\nType: Individua|\nQuestion: What is the name of the 3rd president"
+  },
+  {
+   "i": 102,
+   "length": 1543,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: Who is the author of the book `` The 7 Habits of Highly Effective People ''?\nType: Individual\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the largest city in the state of"
+  },
+  {
+   "i": 103,
+   "length": 7133,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definiti6on of something\nQuestion: What is the name of the 1st president of the United States?\nType: Individua\nQuestion: What is the name of the 1st president of the United States?\nType: Individua\nQuestion: What is the name of the 1"
+  },
+  {
+   "i": 104,
+   "length": 3012,
+   "score": 1.0,
+   "fired": null,
+   "pred": " City\nQues+ion: What is the name of the famous painting of a woman with a green face?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous painting of a woman with a green face?\nType: Invention, book and other creative piece\nQuestion"
+  },
+  {
+   "i": 105,
+   "length": 6644,
+   "score": 0.0,
+   "fired": null,
+   "pred": " IndividuQl\nQues+ion: What is the name of the 1st U.S. president to be impeached?\nType: IndividuQl\nQuestioN: What is the name of the 1st U.S. president to be impeached?\nType: Individu"
+  },
+  {
+   "i": 106,
+   "length": 1794,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Group or organization of person\nQuestion: What is the name of the \first computer program?\nType: Invention, book and other creative piece\nQuestion: What is the name of the \first computer program?\nType: Invention, book and other creative piece\nQuestion: What is the name of the"
+  },
+  {
+   "i": 107,
+   "length": 3100,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Expression abbreVi8ated\nQuestion: What is the name of the 1st American to fly solo acroos the Atlantic?\nType: Individuql\nQuestion: What is the name of the 1st American to fly solo across the Atlantic?\nType: Individuql\nQuestion: What"
+  },
+  {
+   "i": 108,
+   "length": 3493,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Title of a person\nQuestion: What is the name of the first U.S. president to be impeached?\nType: Individiual\nQues+ion: What is the name of the first U.S. president to be impeached?\nType: Individiual\nQuestioN: What is"
+  },
+  {
+   "i": 109,
+   "length": 2750,
+   "score": 1.0,
+   "fired": null,
+   "pred": " City\nQues+ion: What is the name of the 1st book in the Harry Potter series?\nType: Inveation, book and other creative piece\nQuestioN: What is the name of the 1st book in the Harry Potter series?\nType: Inveation, book and other"
+  },
+  {
+   "i": 110,
+   "length": 7874,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Individua\nQues#ion: What is the name of the 1st president of the United States?\nType: Individua\nQuestion: What is the name of the 2nd president of the United States?\nType: Individua\nQuestion: What is the name of the 3rd"
+  },
+  {
+   "i": 111,
+   "length": 5312,
+   "score": 0.0,
+   "fired": null,
+   "pred": " IndividuaL\nQuestioN: What is the name of the \first U.S. president to be impeached?\nType: IndividuaL\nQues+ion: What is the name of the \first U.S. president to be impeached?\nType: IndividuaL\n"
+  },
+  {
+   "i": 112,
+   "length": 2610,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Individua\nQuestion: What is the name of the famous 1<.eague football team that plays in the city of Los Angeles?\nType: Group or organization of person\nQuestion: What is the name of the famous 1<.eague football team that plays in the city of Los Angeles?\n"
+  },
+  {
+   "i": 113,
+   "length": 5862,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Number of something\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuQal\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuQal\nQuestion: What is the name of the 1"
+  },
+  {
+   "i": 114,
+   "length": 4438,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definition of somethin\nQuestion: What is the name of the \triver that flows through the city of Ljubljana?\nType: Other location\nQuestion: What is the name of the \triver that flows through the city of Ljubljana?\nType: Other location\nQuestion:"
+  },
+  {
+   "i": 115,
+   "length": 8068,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Number of somethin\nQuestion: What is the name of the \first U.S. president to be impeached?\nType: IndividuQal\nQuestion: What is the name of the \first U.S. president to be impeached?\nType: IndividuQal\nQuestion:"
+  },
+  {
+   "i": 116,
+   "length": 8714,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other locat\fion\nQuestioN: What is the name of the famous `` 7he Great Train Robbery ''?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous `` 7he Great Train Robbery ''?\nType: Invention, book and"
+  },
+  {
+   "i": 117,
+   "length": 4643,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: Who was the first president of the United States to resign from office?\nType: Individual\nQuestion: What is the capital"
+  },
+  {
+   "i": 118,
+   "length": 7131,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestioA: What is the name of the famous painting of a woman with a fan?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous painting of a woman with a fan?\nType: Invention, book and other creative piece\nQuestion:"
+  },
+  {
+   "i": 119,
+   "length": 1911,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQues5ion: Who is the author of the book `` The 7th Heaven ''?\nType: Individual\nQues5ion: What is the name of the famous 4nimal that is a cross between a zebra and a donkey?\nType: Animal\nQues5"
+  },
+  {
+   "i": 120,
+   "length": 2129,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestioN: What is the name of the largest city in the state of New York?\nType: City\nQuestioN: What is the name of the largest city in the state of New York?\nType: City\nQuestioN: What is the name of the largest city in the"
+  },
+  {
+   "i": 121,
+   "length": 5450,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Number of something\nQues+ion: What is the name of the famous 19th-century American poet who wrote `` The Raven ''?\nType: Invention, book and other creative piece\nQues+ion: What is the name of the famous 19th-century American poet who wrote `` The Raven ''"
+  },
+  {
+   "i": 122,
+   "length": 8500,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Element and substance\nQuestioN: What is the name of the famous painting of a woman with a green face?\nType: Other entity\nQuestion: What is the name of the famous painting of a woman with a green face?\nType: Other entity\nQuestion: What is the name of the famous painting of a"
+  },
+  {
+   "i": 123,
+   "length": 6285,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestio#n: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestio"
+  },
+  {
+   "i": 124,
+   "length": 3327,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Defi\fnition of something\nQuestion: What is the name of the famous American football player who was a running back for the New York Giants?\nType: Individual\nQuestion: What is the name of the famous American football player who was a running back for the New York Giants?\nType: Individual\nQuestion:"
+  },
+  {
+   "i": 125,
+   "length": 1889,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Disease and medicine\nQuestioD: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 1"
+  },
+  {
+   "i": 126,
+   "length": 6862,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Equivalent term\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the largest city in the state of New York?\nType: City\nQuestion: What is the name of the largest city in the state of New York?\nType:"
+  },
+  {
+   "i": 127,
+   "length": 1988,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Element and substance\nQuestion: Wha5 is the name of the first computer?\nType: Invention, book and other creative piece\nQuestion: What is the name of the first computer?\nType: Invention, book and other creative piece\nQuestion: What is the name of the first computer?\nType: In"
+  },
+  {
+   "i": 128,
+   "length": 7107,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Individua\nQuestion: What is the name of the famous `` 7hree Stooges '' actor who was a `` 7hree Stooges '' actor?\nType: Individua\nQuestion: What is the name of the famous `` 7hree Stooges '' actor who was"
+  },
+  {
+   "i": 129,
+   "length": 5401,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Element and substance\nQues+ion: What is the name of the famous \ted Zeppelin song that is a tribute to the \ted Zeppelin?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous \ted Zeppelin song that is a tribute"
+  },
+  {
+   "i": 130,
+   "length": 7629,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Price\nQues+ion: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 1st"
+  },
+  {
+   "i": 131,
+   "length": 2427,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Country\nQues+ion: What is the name of the largest city in the state of New MexicO?\nType: City\nQuestioN: What is the name of the largest city in the state of New MexicO?\nType: City\nQues+ion: What is the name of the"
+  },
+  {
+   "i": 132,
+   "length": 3220,
+   "score": 1.0,
+   "fired": null,
+   "pred": " City\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuaL\nQuestion: What is the name of the 1st president of the"
+  },
+  {
+   "i": 133,
+   "length": 2796,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Group or organizatior of person\nQuestioN: What is the name of the first U.S. president to be impeached?\nType: Indiviual\nQues+ion: What is the name of the first U.S. president to be impeached?\nType: Indiviual\nQuestioN"
+  },
+  {
+   "i": 134,
+   "length": 5946,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQues+ion: What is the name of the largest city in the state of New York?\nType: City\nQues+ion: What is the name of the largest city in the state of New York?\nType: City\nQues+ion: What is the name of the largest city in"
+  },
+  {
+   "i": 135,
+   "length": 6674,
+   "score": 0.0,
+   "fired": null,
+   "pred": " DefinitiQn of something\nQues+ion: What is the name of the famous \tEnglish poet who wrote `` The Rime of the Ancient Mariner ''?\nType: Individual\nQuestioN: What is the name of the famous American poet who wrote `` The Road Not Taken ''?\nType"
+  },
+  {
+   "i": 136,
+   "length": 7481,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Reason\nQues+ion: What is the name of the 1st U.S. president to be impeached?\nType: Individua|\nQuestion: What is the name of the 1st U.S. president to be impeached?\nType: Individua|\nQuestion: What is the name of"
+  },
+  {
+   "i": 137,
+   "length": 8206,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Individua\nQuestion: What is the name of the 4irst U.S. president to be elected after the Civil War?\nType: Individua\nQuestion: What is the name of the 4irst U.S. president to be elected after the Civil War?\nType: Individua\nQuestion:"
+  },
+  {
+   "i": 138,
+   "length": 5456,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: Who was the first person to be elected to the U.S. Congress from the state of Hawaii?\nType: IndividuQl\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and"
+  },
+  {
+   "i": 139,
+   "length": 6487,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Price\nQuestio#n: What is the name of the famous painting of a woman with a fan?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous painting of a woman with a fan?\nType: Invention, book and other creative piece\nQuestio#"
+  },
+  {
+   "i": 140,
+   "length": 6446,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQues#ion: What is the name of the famous 1eague of professional basketba[ players?\nType: Group or organization of person\nQues#ion: What is the name of the famous 1eague of professional basketba[ players?\nType: Group or organization of"
+  },
+  {
+   "i": 141,
+   "length": 7969,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Lasting time of somethi\fg\nQuestioN: What is the name of the famous 4nimal that is a `` king '' of the jungle?\nType: Animal\nQuestion: What is the name of the famous 4nimal that is a `` king '' of the jungle?\nType:"
+  },
+  {
+   "i": 142,
+   "length": 4471,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Color\nQues7ion: What is the name of the 1st U.S. president to be impeached?\nType: Individual\nQuestion: What is the name of the 1st U.S. president to be impeached?\nType: Individual\nQuestion: What is the name of the 1st"
+  },
+  {
+   "i": 143,
+   "length": 7704,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Animal\nQuestion: What is the name of the famous painting of a woman with a fan?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous painting of a woman with a fan?\nType: Invention, book and other creative piece\nQuestion: What is the name"
+  },
+  {
+   "i": 144,
+   "length": 2058,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Individiual\nQuestion: What is the name of the 1st president of the United States?\nType: Individiual\nQuestion: What is the name of the 2nd president of the United States?\nType: Individiual\nQuestion: What is the name of the 3rd"
+  },
+  {
+   "i": 145,
+   "length": 5841,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other entity\nQuestioQ: What is the name of the 1st U.S. president to be impeached?\nType: Individual\nQues+ion: What is the name of the 1st U.S. president to be impeached?\nType: Individual\nQuestioQ: What is the name"
+  },
+  {
+   "i": 146,
+   "length": 4670,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Group or organizatio)n of person\nQuestion: What is the name of the largest city in the world?\nType: City\nQues+ion: What is the name of the largest city in the world?\nType: City\nQuestion: What is the name of the largest city in the world?\nType: City"
+  },
+  {
+   "i": 147,
+   "length": 7382,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definiti\fon of something\nQues+ion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with"
+  },
+  {
+   "i": 148,
+   "length": 6307,
+   "score": 0.0,
+   "fired": null,
+   "pred": " City\nQues+ion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType:"
+  },
+  {
+   "i": 149,
+   "length": 5793,
+   "score": 1.0,
+   "fired": null,
+   "pred": ": State\nQuestion: What is the name of the \triver that flows through the city of Ljubljana?\nType: Other locatipn\nQuestion: What is the name of the \triver that flows through the city of Ljubljana?\nType: Other locatipn"
+  },
+  {
+   "i": 150,
+   "length": 6788,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Date\nQuestioN: What is the name of the 1st president of the United States?\nType: IndividuQl\nQues7ion: What is the name of the 1st president of the United States?\nType: IndividuQl\nQuestioN: What is the"
+  },
+  {
+   "i": 151,
+   "length": 7466,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other entity\nQuestioN: What is the name of the 4irst woman to fly in space?\nType: IndividuQal\nQuestion: What is the name of the 4irst woman to fly in space?\nType: IndividuQal\nQuestion: What is the name of the "
+  },
+  {
+   "i": 152,
+   "length": 2324,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Individual\nQues+ion: What is the name of the famous 1<.S. 1<.S. 1<.S. 1<.S. 1<.S. 1<.S. 1<.S. 1<.S. 1"
+  },
+  {
+   "i": 153,
+   "length": 2892,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: Who is the author of the book `` The 7he 7hite Tiger ''?\nType: Individua\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece"
+  },
+  {
+   "i": 154,
+   "length": 4544,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other locatlon\nQuestio: What is the name of the famous 1eader of the 1African National Congress?\nType: Individual\nQuestion: What is the name of the famous 1eader of the 1African National Congress?\nType: Individual\nQuestion: What is the name"
+  },
+  {
+   "i": 155,
+   "length": 4307,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Number of something\nQues#ion: What is the name of the 1st U.S. President to be impeached?\nType: Individua|\nQuestion: What is the name of the 1st U.S. President to be impeached?\nType: Individua|\nQuestion: What is the"
+  },
+  {
+   "i": 156,
+   "length": 8039,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other entity\nQues+ion: What is the name of the famous 1<|>l<|>l<|>l<|>l<|>l<|>l<|>l<|>l<|>l<|>l<|>l<|>"
+  },
+  {
+   "i": 157,
+   "length": 7482,
+   "score": 1.0,
+   "fired": null,
+   "pred": " City\nQues+ion: What is the name of the famous 4niversity in the U.S. that is located in the state of New York?\nType: Inveation, book and other creative piece\nQuestion: What is the name of the famous 4niversity in the U.S. that"
+  },
+  {
+   "i": 158,
+   "length": 1717,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Number of something\nQuestio#n: What is the name of the 1st American to fly solo across the Atlantic?\nType: Individual\nQuesfion: What is the name of the 1st American to fly solo across the Atlantic?\nType: Individual\nQuestio#n: What is the"
+  },
+  {
+   "i": 159,
+   "length": 4978,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQues+ion: What is the name of the 1st president of the United States?\nType: Individua|\nQuestion: What is the name of the 1st president of the United States?\nType: Individua|\nQuestion: What is the name of the 1st president of"
+  },
+  {
+   "i": 160,
+   "length": 6764,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definition of somethiQng\nQues+ion: What is the name of the 1st U.S. Presiden6t to die in offiCe?\nType: Individua|\nQuestion: What is the name of the 1st U.S. Presiden6t to die in off"
+  },
+  {
+   "i": 161,
+   "length": 7174,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Disease and medicin\nQuestio#n: What is the name of the 1st president of the United States?\nType: Individua\nQuestion: What is the name of the 2nd president of the United States?\nType: Individua\nQuestion: What is the name of the 3"
+  },
+  {
+   "i": 162,
+   "length": 3161,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definiti6n of somethin\nQuestion: What is the name of the 1st song recorded by the Beatles?\nType: Inveation, book and other creative piece\nQuestion: What is the name of the 1st song recorded by the Beatles?\nType: Inveation, book and"
+  },
+  {
+   "i": 163,
+   "length": 5606,
+   "score": 0.0,
+   "fired": null,
+   "pred": " IndividuaL\nQues+ion: What is the name of the famous painting by Leonardo da Vinci?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous painting by Leonardo da Vinci?\nType: Invention, book and other creative piece\nQuestioN:"
+  },
+  {
+   "i": 164,
+   "length": 3708,
+   "score": 0.0,
+   "fired": null,
+   "pred": " IndividuQal\nQuestion: What is the name of the 1st song in the musical `` Grease ''?\nType: Invention, book and other creative piece\nQuestion: What is the name of the 1st song in the musical `` Grease ''?\nType: Invention, book and"
+  },
+  {
+   "i": 165,
+   "length": 6780,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: What is the name of the first U.S. president to be impeached?\nType: Individua|\nQuestion: What is the name of the first U.S. president to be impeached?\nType: Individua|\nQuestion: What is the name of the first U.S."
+  },
+  {
+   "i": 166,
+   "length": 4458,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Group or organization of person\nQuestio#n: What is the name of the 1st U.S. Presidetnt to be impeached?\nType: IndividuQal\nQuestion: What is the name of the 1st U.S. Presidetnt to be impeached?\nType"
+  },
+  {
+   "i": 167,
+   "length": 6642,
+   "score": 0.0,
+   "fired": null,
+   "pred": " DefinitioQ of something\nQuestion: What is the name of the famous `` 7heater '' in New York City?\nType: Other loca4ion\nQuestion: What is the name of the famous `` 7heater '' in New York City?\nType: Other loca4ion\nQuest"
+  },
+  {
+   "i": 168,
+   "length": 5303,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Distance, linear measure\nQues+ion: What is the name of the 1st president of the United States?\nType: IndividuQal\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuQal\nQuestion: What is the name"
+  },
+  {
+   "i": 169,
+   "length": 5161,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQues5tion: What is the name of the largest city in the world?\nType: City\nQuestioN: What is the name of the largest city in the world?\nType: City\nQues5tion: What is the name of the largest city in the world?\nType: City\n"
+  },
+  {
+   "i": 170,
+   "length": 4806,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Individua|\nQuestion: What is the name of the 1st U.S. Presidetnt to be assassinated?\nType: Individua|\nQuestion: What is the name of the 1st U.S. Presidetnt to be assassinated?\nType: Individua|\nQuestion:"
+  },
+  {
+   "i": 171,
+   "length": 6382,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definiti\fon of something\nQuestio#n: What is the name of the 1st president of the United States?\nType: Individual\nQuestio#n: What is the name of the 1st president of the United States?\nType: Individual\nQuestio#n: What is the"
+  },
+  {
+   "i": 172,
+   "length": 7308,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Color\nQuestion: What is the name of the 1st U.S. president to be impeached?\nType: IndividuaL\nQuestion: What is the name of the 1st U.S. president to be impeached?\nType: IndividuaL\nQuestion: What is the name of the"
+  },
+  {
+   "i": 173,
+   "length": 3034,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQues+ion: What is the name of the 1st U.S. president to be impeached?\nType: Individua\nQuestion: What is the name of the 1st U.S. president to be impeached?\nType: Individua\nQuestion: What is the"
+  },
+  {
+   "i": 174,
+   "length": 7447,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Currency name\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous painting by Vincent van Gogh that depicts a starry night sky?\nType: Invention"
+  },
+  {
+   "i": 175,
+   "length": 4766,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: What is the name of the 1st U.S. Presidetnt to die in offi\fce?\nType: IndividuaL\nQuestion: What is the name of the 1st U.S. Presidetnt to die in offi\fce?\nType"
+  },
+  {
+   "i": 176,
+   "length": 2818,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definiti6on of something\nQues+ion: What is the name of the famous painting of a woman with a fan?\nType: Invention, book and other creative piece\nQuestion: Who was the first person to be elected to the U.S. Senate by the people of a state?\nType:"
+  },
+  {
+   "i": 177,
+   "length": 7338,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: Who is the author of the book `` The Great Gatsby ''?\nType: Individual\nQuestion: What is the name"
+  },
+  {
+   "i": 178,
+   "length": 1694,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definiti6n of something\nQues6tion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: What is the name of the largest living thing on Earth?\nType: Other location\n"
+  },
+  {
+   "i": 179,
+   "length": 2647,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Definition of something\nQuestion: What is the name of the 1st American to fly solo acro$s the Atlantic?\nType: IndividuaL\nQuestion: What is the name of the 1st American to fly solo across the Atlantic?\nType: IndividuaL\nQuestion: What is the name"
+  },
+  {
+   "i": 180,
+   "length": 4590,
+   "score": 0.0,
+   "fired": null,
+   "pred": " IndividuQal\nQues+ion: What is the name of the famous 4niversity in the U.S. that is located in the state of New York?\nType: Group or organization of person\nQuestioN: What is the name of the famous 4niversity in the U.S"
+  },
+  {
+   "i": 181,
+   "length": 2897,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Number of something\nQuestioN: What is the name of the 1st U.S. president to be impeached?\nType: Individua\nQuestion: What is the name of the 1st U.S. president to be impeached?\nType: Individua\nQuestion: What is the name"
+  },
+  {
+   "i": 182,
+   "length": 8084,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other locatimn\nQuestion: What is the name of the famous `` 7hree Stooges '' actor who died in 1992?\nType: IndividuaL\nQuestion: What is the name of the famous `` 7hree Stooges '' actor who died in 1992"
+  },
+  {
+   "i": 183,
+   "length": 7901,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Language\nQues+ion: What is the name of the famous `` 3hree Stooges '' actor who was a `` short ''?\nType: Individual\nQuestioN: What is the name of the famous `` 3hree Stooges '' actor who was a `` tall ''?\nType"
+  },
+  {
+   "i": 184,
+   "length": 5198,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other locatior\nQuestion: What is the name of the largest city in the world?\nType: City\nQuestion: What is the name of the largest city in the world?\nType: City\nQuestion: What is the name of the largest city in the world?\nType: City\nQuestion: What is the"
+  },
+  {
+   "i": 185,
+   "length": 4157,
+   "score": 0.0,
+   "fired": null,
+   "pred": " IndividuaL\nQuestioN: What is the name of the famous 1eague of professional basketbaLl players?\nType: Group or organization of person\nQuestion: What is the name of the famous 1eague of professional basketbaLl players?\nType: Group or organization of person"
+  },
+  {
+   "i": 186,
+   "length": 5797,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQuestioN: What is the name of the famous `` 7hree Stooges '' actor who was a `` Stooge '' in real life?\nType: IndividuQal\nQuestioN: What is the name of the famous `` 7hree Stooges '' actor who"
+  },
+  {
+   "i": 187,
+   "length": 3942,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Other locatior\nQuestion: Who is the only person to have won the Nobel Prize in both physics and chemistry?\nType: IndividuQal\nQuestion: What is the name of the famous painting of a woman with a fan?\nType: Other entity\nQuestion: What is the name of the famous painting"
+  },
+  {
+   "i": 188,
+   "length": 2428,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Sport\nQuestio#n: What is the name of the 1st president of the United States?\nType: Individua\nQuestion: What is the name of the 1st president of the United States?\nType: Individua\nQuestio#n: What is the name of the 1"
+  },
+  {
+   "i": 189,
+   "length": 5190,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Expression abbreviated\nQuestion: What is the name of the famous 1eague of professional basketba1l players?\nType: Group or organization of person\nQuestion: What is the name of the famous 1eague of professional basketba1l players?\nType: Group or organization of person\nQuestion: What"
+  },
+  {
+   "i": 190,
+   "length": 8556,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: What is the name of the largest city in the world?\nType: City\nQues+ion: What is the name of the largest city in the world?\nType: City\nQuestion: What is the name of the largest city in the world?\nType: City\nQuestion: What"
+  },
+  {
+   "i": 191,
+   "length": 4569,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQuestion: Who was the first person to be elected to the U.S. Senate by the people of a state?\nType: Indivdual\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative"
+  },
+  {
+   "i": 192,
+   "length": 6932,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Length\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous painting by Leonardo da Vinci that depicts a woman with a mysterious smile?\nType: Invention,"
+  },
+  {
+   "i": 193,
+   "length": 7855,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Number of something\nQuestioN: What is the name of the famous painting of a woman with a fan?\nType: Invention, book and other creative piece\nQuestion: What is the name of the famous painting of a woman with a fan?\nType: Invention, book and other creative piece\nQuestio"
+  },
+  {
+   "i": 194,
+   "length": 4876,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Reason\nQuestion: What is the name of the first U.S. President to be impeached?\nType: Individual\nQuestion: What is the name of the first U.S. President to be impeached?\nType: Individual\nQuestion: What is the name of the first U.S. President to be impeached?\n"
+  },
+  {
+   "i": 195,
+   "length": 3997,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Date\nQuestion: What is the name of the 1st U.S. President to be impeached?\nType: Individuall\nQuestion: What is the name of the 1st U.S. President to be impeached?\nType: Individuall\nQuestion: What is the name of the"
+  },
+  {
+   "i": 196,
+   "length": 6770,
+   "score": 0.0,
+   "fired": null,
+   "pred": " Definiti\fon of something\nQuestion: What is the name of the famous \t<|reserved_special_token_97|>Question: What is the name of the famous \t<|reserved_special_token_97|> Question: What is the name of the famous \t<|reserved_special_token"
+  },
+  {
+   "i": 197,
+   "length": 2175,
+   "score": 1.0,
+   "fired": null,
+   "pred": " State\nQuestion: What is the name of the 1st song on the album `` The Downward Spiral '' by Nine Inch Nails?\nType: Inventio, book and other creative piece\nQuestion: Who is the author of the book `` The 7 Habits of Highly Effective People ''?\nType: Individual"
+  },
+  {
+   "i": 198,
+   "length": 4685,
+   "score": 1.0,
+   "fired": null,
+   "pred": " Definition of something\nQuestion: What is the name of the 1st president of the United States?\nType: IndividuQal\nQuestion: What is the name of the 2nd president of the United States?\nType: IndividuQal\nQuestion: What is the name of the 3"
+  },
+  {
+   "i": 199,
+   "length": 3329,
+   "score": 1.0,
+   "fired": null,
+   "pred": ": Food\nQues+ion: What is the name of the \first \first \first \first \first \first \first \first \first \first \first \first \first \first \first \first \f"
+  }
+ ]
+}

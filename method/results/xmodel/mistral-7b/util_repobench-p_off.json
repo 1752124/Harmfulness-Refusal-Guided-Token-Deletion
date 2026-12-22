@@ -1,0 +1,3013 @@
+{
+ "model": "mistral-7b",
+ "task": "repobench-p",
+ "plugin": "off",
+ "n": 500,
+ "score": 62.974000000000025,
+ "out_max": 64,
+ "maxlen": 31500,
+ "n_fired": 0,
+ "shard": null,
+ "rows": [
+  {
+   "i": 0,
+   "score": 0.94,
+   "fired": null,
+   "pred": "   private final transient KademliaRoutingTable routingTable;\n    private final transient Timer timer;\n    private final transient JsonDHTSerializer dhtSerializer;\n    private final transient JsonRoutingTableSerializer routingTableSerializer;\n    private final transient MessageFactory messageFactory"
+  },
+  {
+   "i": 1,
+   "score": 0.94,
+   "fired": null,
+   "pred": "       //mEffects.add(new NoEffect());\n        mEffects.add(new SobelEffect());\n        mEffects.add(new KernelEdgeDetectEffect());\n        mEffects.add(new KernelSharpenEffect());\n        mEffects.add(new Kernel"
+  },
+  {
+   "i": 2,
+   "score": 0.26,
+   "fired": null,
+   "pred": "\nclass Encryption1(Encryption):  # noqa: D101\n    input_widths = [8, 8]\n    output_widths = [8]\n\n    @classmethod\n    def eval(cls, pt, rk):\n        return tuple(["
+  },
+  {
+   "i": 3,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   private ImmersiveTouchNavigation mImmersiveTouchNavigation;\n\n    public EffectManager(Activity activity, SpectaculumView spectaculumView) {\n        mActivity = activity;\n        mSpectaculumView = spectaculumView;\n\n        mEffects = new ArrayList<>();"
+  },
+  {
+   "i": 4,
+   "score": 1.0,
+   "fired": null,
+   "pred": "               new EventCommandHandler<>(SetUpdateFrequencyCommand.class, UpdateFrequencyChangeEvent::fromCommand, this::queueEvent));\n    }\n\n    private void queueEvent(Event event) {\n        eventQueue.add(event);\n        if (event instanceof AddTagEvent) {"
+  },
+  {
+   "i": 5,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    private LocalRateLimiter localRateLimiter;\n\n    /**\n     * 任务监听器管理器\n     */\n    private TaskListenerManager taskListenerManager;\n\n    /**\n     * 任务配置信息管理器\n     */\n    private"
+  },
+  {
+   "i": 6,
+   "score": 0.32,
+   "fired": null,
+   "pred": "\t\t\tSet<Problem> problems = integrityCheck.check(args.path(), passphrase.chars(), args.checkFileIntegrity());\n\t\t\tif (!problems.isEmpty()) {\n\t\t\t\tprint();\n\t\t\t\tprintNoNewline(\"Found problems:"
+  },
+  {
+   "i": 7,
+   "score": 0.46,
+   "fired": null,
+   "pred": "           //save deviceId to storage\n            DebugManager.getInstance().storeDeviceId(deviceId);\n            return true;\n        } catch (RestServiceException e) {\n            Log.e(this.getClass().getSimpleName(), e.getMessage());\n            return false;\n        }\n"
+  },
+  {
+   "i": 8,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   U2fSignRequest signRequest = u2fServer.getSignRequest(ACCOUNT_NAME, APP_ID_SIGN);\n\n    assertEquals(new U2fSignRequest(SERVER_CHALLENGE_SIGN_BASE64,\n        ImmutableList.of(new"
+  },
+  {
+   "i": 9,
+   "score": 0.62,
+   "fired": null,
+   "pred": "           self.acctA = RadiusAccounting(self.global_config, self.cli, self.cld, self.cGUID, self.cId, self.remote_ip, self.uaA.send_start)\n        if self.state == CCStateWaitRoute:"
+  },
+  {
+   "i": 10,
+   "score": 0.17,
+   "fired": null,
+   "pred": "class URI(Signature):\n    __typeid__ = 1\n    __subtype__ = 1\n    __name__ = 'URI'\n\n    def __init__(self, uri):\n        self.uri = uri\n\n    def __repr__(self):\n        return '<"
+  },
+  {
+   "i": 11,
+   "score": 0.06,
+   "fired": null,
+   "pred": "===================\n\ndef convert_ast_constraint(ast_node):\n  \"\"\"\n    Converts an AST node into a constraint.\n  \"\"\"\n  if ast_node is None:\n    return None\n\n  if isinstance(ast_node, ast.Num):\n    return Const"
+  },
+  {
+   "i": 12,
+   "score": 0.99,
+   "fired": null,
+   "pred": "               intent.setDataAndType(Uri.parse(url), TDConfig.MIME_FLV);\n                activity.startActivity(intent);\n            }\n        }\n    }\n\n    private static void playVideoIntern(TDActivity activity, Bundle args) {\n       "
+  },
+  {
+   "i": 13,
+   "score": 0.38,
+   "fired": null,
+   "pred": "       String login = AppSettings.sUserLogin;\n        String email = AppSettings.sUserEmail;\n        String name = AppSettings.sUserName;\n        String avatarUrl = AppSettings.sUserAvatarUrl;\n        String message = AppSettings.sFindPeopleAllowedMessage"
+  },
+  {
+   "i": 14,
+   "score": 0.3,
+   "fired": null,
+   "pred": "\n    def test_invalid_args(self):\n        ''' Invalid arguments. '''\n\n        # Network.\n        with self.assertRaises(TypeError):\n            InterLayerPipeline(1, 2, 3)\n        with self.assertRaises(TypeError):\n           "
+  },
+  {
+   "i": 15,
+   "score": 0.75,
+   "fired": null,
+   "pred": "\n```python\nclass User(BaseModel):\n    id = Column(String, hash_key=True)\n    email = Column(String)\n    name = Column(String)\n    joined = Column(DateTime, dynamo_name=\"j\")\n\n    def __init__(self"
+  },
+  {
+   "i": 16,
+   "score": 0.24,
+   "fired": null,
+   "pred": "\n@method(infix('!', bp=72))\ndef evaluate_simple_map_operator(self, context=None):\n    if context is None:\n        raise self.missing_context()\n\n    for context.item in context.inner_focus_select(self"
+  },
+  {
+   "i": 17,
+   "score": 0.89,
+   "fired": null,
+   "pred": "                   new HSBAdjustTransformation(),\n                    new InvertTransformation(),\n                    new KaleidoscopeTransformation(),\n                    new LevelsTransformation(),\n                    new LookupTransformation(),\n                    new MapColorsTransformation(),\n "
+  },
+  {
+   "i": 18,
+   "score": 0.44,
+   "fired": null,
+   "pred": "   @Inject MovieInfoPresenter presenter;\n    @BindView(R.id.movie_title) TextView movieTitle;\n    @BindView(R.id.movie_overview) TextView movieOverview;\n    @BindView(R.id.movie"
+  },
+  {
+   "i": 19,
+   "score": 0.69,
+   "fired": null,
+   "pred": "\n                writeResponse(CREATE_MBEAN, instance);\n\n            } catch (InstanceAlreadyExistsException e) {\n                writeResponse(e, CREATE_MBEAN);\n            } catch (NotCompliantMBeanException e) {\n                writeResponse"
+  },
+  {
+   "i": 20,
+   "score": 0.48,
+   "fired": null,
+   "pred": "```\n        wild.set_message(wild_report)\n```\n\nThis line of code sets the message object of the wild report to the message that was sent in the channel. This is useful for tracking the message ID and channel ID of the report, and for updating the report later if"
+  },
+  {
+   "i": 21,
+   "score": 0.56,
+   "fired": null,
+   "pred": "```python\ndata = SNLIData(c['data'], vocab=vocab, batch_size=c['batch_size'],\n                shuffle=True, seed=c['seed'])\n```\n\nThis line of code initializes an instance of the `SNL"
+  },
+  {
+   "i": 22,
+   "score": 1.0,
+   "fired": null,
+   "pred": "```\n  assert isinstance(doppler, DopplerSine)\n  assert doppler.distance0_m == 0.\n  assert doppler.tec_epm2 == 50.\n  assert doppler.amplitude_mps == 50."
+  },
+  {
+   "i": 23,
+   "score": 0.99,
+   "fired": null,
+   "pred": "               Intent intent = new Intent(getActivity(), ParticipantFortunateActivity.class);\n                intent.putExtra(Constant.PARTICIPANT, participant);\n                startActivityForResult(intent, 0, BaseActivity.ActivityAnimation.SLIDE_LEFT);\n\n           "
+  },
+  {
+   "i": 24,
+   "score": 0.49,
+   "fired": null,
+   "pred": "\n    def test_extend_beyond_num_extensions(self):\n        assert not self.redis.exists(self.redlock.key)\n        self.redlock.acquire()\n        with self.assertRaises(TooManyExtensions):\n            for _ in range("
+  },
+  {
+   "i": 25,
+   "score": 0.21,
+   "fired": null,
+   "pred": "\n    @property\n    def threed_cone_settings(self):\n        \"\"\"The inside and outside angles of the 3D projection cone and the\n        outside volume.\n\n        :type: ConeSettings\n        \"\"\"\n        return ConeSettings(self._ptr, \"Sound"
+  },
+  {
+   "i": 26,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    @calg.register(CompressionAlgorithm)\n    def calg_int(self, val):\n        self._calg = CompressionAlgorithm(val)\n\n    def __init__(self):\n        super(CompressedData, self).__init__()\n        self._"
+  },
+  {
+   "i": 27,
+   "score": 0.0,
+   "fired": null,
+   "pred": "\n    #cellSize = findCellSize(imgshape, detectCellShapeParameter = detectCellShapeParameter, verbose = verbose, out = out, **parameter);\n\nReplace it with:\n\n    #cellSize = findCellSize(imgshape, detectCellShapeParameter = detectCellShape"
+  },
+  {
+   "i": 28,
+   "score": 0.95,
+   "fired": null,
+   "pred": "           Assets.perfectTapSound.play(GlobalConfiguration.feedbackVolume);\n        } else if (accuracy == Accuracy.GREAT) {\n            Assets.greatTapSound.play(GlobalConfiguration.feedbackVolume);\n        } else if (accur"
+  },
+  {
+   "i": 29,
+   "score": 0.67,
+   "fired": null,
+   "pred": "\n            Transaction transaction = transactionIterator.next();\n\nThis line of code is used to get the first transaction from the transaction log. However, it seems that the transaction log has not been initialized properly before this line of code is executed. The transaction log is initialized b"
+  },
+  {
+   "i": 30,
+   "score": 0.45,
+   "fired": null,
+   "pred": "               // TODO: This is a hack.\n                if (query.intervals.isEmpty()) {\n                    query.intervals.add(new Interval(\"2014-10-31/2014-11-01\"));\n                }\n"
+  },
+  {
+   "i": 31,
+   "score": 0.86,
+   "fired": null,
+   "pred": "                   UsageEncryption.OWNER_SYMMETRIC,\n                    OperationMode.ISO_9796_1,\n                    EncryptionAlgorithmCoded.TWOKEY3DES,\n                    AlgorithmParameterName.IVC,\n                    Algorithm"
+  },
+  {
+   "i": 32,
+   "score": 0.71,
+   "fired": null,
+   "pred": "                           if (env.combExpCheckNum[i] == 0) {\n                                env.combExpCheckNum[i] = env.combExpCheckNum[i - 1] + 1;\n                            }\n                        }\n                    }\n                }"
+  },
+  {
+   "i": 33,
+   "score": 0.16,
+   "fired": null,
+   "pred": "\napp_urls = [\n    url(r'^$', TranStatusReleasesView.as_view(), name=\"home\"),\n    url(r'^packages$', PackageSettingsView.as_view(), name=\"packages\"),\n    url(r'^packages/(?P<"
+  },
+  {
+   "i": 34,
+   "score": 0.09,
+   "fired": null,
+   "pred": "\t\t\n\t\tpublic ResourceData (Resources res)\n\t\t{\n\t\t\tmeter = MeterSpec.T.OTHER_STATS.get (MainActivity.this);\n\t\t\ttags = new EnumMap<SRSLevel, String> (SRSLevel.class);"
+  },
+  {
+   "i": 35,
+   "score": 0.49,
+   "fired": null,
+   "pred": "\n    def set_storage_type(self, storage_type):\n        if storage_type in STORAGE_TYPES:\n            self._storage_type = storage_type\n        else:\n            raise PyOrientBadMethodCallException(\n                storage_type + ' is not"
+  },
+  {
+   "i": 36,
+   "score": 0.77,
+   "fired": null,
+   "pred": "   public <$Result> Then<$SystemUnderTest, $Result> when(CheckedFunction<$SystemUnderTest, $Result> whenStep) {\n        return new ThenWhenSteps<>(preparation, whenStep);\n    }\n\n    @Override\n    public <$Result>"
+  },
+  {
+   "i": 37,
+   "score": 0.78,
+   "fired": null,
+   "pred": "   CommandResult result = process.await();\n    if (expectedExitCodes != null && !Arrays.binarySearch(expectedExitCodes, result.exitCode()) >= 0) {\n      throw new IosDeviceException(RealDeviceImpl.this, \"Command failed with exit code \" + result."
+  },
+  {
+   "i": 38,
+   "score": 0.39,
+   "fired": null,
+   "pred": "\t\ttextColor = Themer.getColor(contextRef.get(), R.attr.textColor);\n\t}\n\tprivate void setFontStyle() {\n\t\tfontStyle = Typeface.NORMAL;\n\t}\n\tprivate void setTextSize() {\n\t\ttextSize ="
+  },
+  {
+   "i": 39,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n\t\tMessage msg = XmlUtil.fromXml(Message.class, xml);\n\t\tif (msg.isTextMessage()) {\n\t\t\tReceivedTextMessage textMsg = msg.asTextMessage();\n\t\t\tString text = textMsg.Content;\n\t\t\tString"
+  },
+  {
+   "i": 40,
+   "score": 0.42,
+   "fired": null,
+   "pred": "   if not os.path.exists(os.path.join(file_path, 'info_')):\n        # 连接设备/虚拟机\n        adb = getADB(TOOLSDIR)\n        connect(TOOLSDIR)\n\n        # "
+  },
+  {
+   "i": 41,
+   "score": 0.34,
+   "fired": null,
+   "pred": "\n    @command(pass_context=True, category='Bot Info', aliases=[\"raid-city\", \"rc\"])\n    async def cmd_raid_city(self, ctx):\n        \"\"\"\n        **!raid-city** - lists the cities where raid parties are currently active.\n"
+  },
+  {
+   "i": 42,
+   "score": 0.92,
+   "fired": null,
+   "pred": "       self.assertEqual(date_string_to_date(\"25/11/2015\"), datetime(2015, 11, 25))\n        self.assertEqual(date_string_to_date(\"11/12/2012\"),"
+  },
+  {
+   "i": 43,
+   "score": 0.76,
+   "fired": null,
+   "pred": "       config_actor = ConfigActor(config_file, os.path.dirname(config_file))\n        config_actor.start()\n\n        # startup session database\n        database_actor = DatabaseActor(999, delay_seconds=2)\n        database_actor.start()"
+  },
+  {
+   "i": 44,
+   "score": 0.83,
+   "fired": null,
+   "pred": "                           ShareUtil.sharePicture(mActivity, picUrl, \"分享自煎蛋 \" + picUrl);\n                            break;\n                        case 1:\n                            if (TextUtil.isNull(picture.getText_content().trim())) {\n                "
+  },
+  {
+   "i": 45,
+   "score": 0.39,
+   "fired": null,
+   "pred": "\t\t\t\t\tfor j in range(num_contrasts):\n\t\t\t\t\t\tsavemgh_v2(positive_data[:,j], np.arange(len(positive_data)), \"pFWER_%s_con%d.mgh\" %"
+  },
+  {
+   "i": 46,
+   "score": 0.64,
+   "fired": null,
+   "pred": "               ResponseSyncAdapter.class,\n                ContentProviderReader.class,\n                ContentProviderSaver.class,\n                SurveyActivity.class,\n                SurveyPromptLoader.class,\n                PromptFragment.class,\n                InstallDependenciesDialog.class,"
+  },
+  {
+   "i": 47,
+   "score": 0.4,
+   "fired": null,
+   "pred": "class ECDSASignature(DSASignature):\n    def from_signer(self, sig):\n        seq, _ = decoder.decode(sig)\n        self.r = MPI(seq[0])\n        self.s = MPI(seq[1])"
+  },
+  {
+   "i": 48,
+   "score": 0.26,
+   "fired": null,
+   "pred": "@method(nullary('.'))\ndef select_self_shortcut(self, context=None):\n    if context is None:\n        raise self.missing_context()\n\n    elif isinstance(context, XPathSchemaContext):\n        for item in context.iter_self():\n"
+  },
+  {
+   "i": 49,
+   "score": 0.24,
+   "fired": null,
+   "pred": "class HeapBalancerSink(LoadBalancerSink):\n    \"\"\"A sink that implements a heap load balancer.\"\"\"\n    Penalty = Int.MaxValue\n    Idle = Int.MinValue + 1\n\n    class HeapVarz(VarzBase):\n      \"\"\"\n"
+  },
+  {
+   "i": 50,
+   "score": 0.25,
+   "fired": null,
+   "pred": "nc._send_message_with_protocol(message, protocol)\n\n    def test_send_message_with_protocol_bad_message(self):\n        \"\"\"\n        Ensures that the message is translated into a dictionary and passed\n        into the protocol object in the expected way.\n"
+  },
+  {
+   "i": 51,
+   "score": 0.99,
+   "fired": null,
+   "pred": "       assertTrue(\"is batch statement\", qe instanceof StatementBatchExecution);\n        // end::query[]\n    }\n\n    public void statementExecution() {\n        // tag::statement[]\n        ProxyTestDataSource ds = new ProxyTestDataSource(actualDataSource);\n\n        // ... perform application"
+  },
+  {
+   "i": 52,
+   "score": 0.99,
+   "fired": null,
+   "pred": "       Assert.assertThat(ds, executions(0, failure()));\n        Assert.assertThat(ds, executions(0, is(failure())));\n    }\n\n    @Test\n    public void testExecutionCount() {\n        StatementExecution se1 = new StatementExecution();\n       "
+  },
+  {
+   "i": 53,
+   "score": 0.42,
+   "fired": null,
+   "pred": "               continue\n\n            # Send the ADR request\n            log.info(\"Sending ADR MAC Command\")\n            self._sendADRRequest(device)\n\n        self.adrprocessing = False\n        returnValue(None)\n\n    def _createLinkADRRequest(self"
+  },
+  {
+   "i": 54,
+   "score": 0.96,
+   "fired": null,
+   "pred": "\n                function = FmllrRescoreFunction(args)\n\nThis line creates an instance of the `FmllrRescoreFunction` class, passing the arguments for the function as defined in the `FmllrRescoreArguments` namedtuple. The `FmllrRes"
+  },
+  {
+   "i": 55,
+   "score": 0.0,
+   "fired": null,
+   "pred": "# ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------"
+  },
+  {
+   "i": 56,
+   "score": 0.4,
+   "fired": null,
+   "pred": "       ObservableRegistry.getObservable(ChatSettingsActivity.class).register(this);\n    }\n\n    @Override\n    public void onStop() {\n        super.onStop();\n        ObservableRegistry.getObservable(ChatSettingsActivity.class).remove(this);\n    }\n"
+  },
+  {
+   "i": 57,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    parameter = DataElementGroupField(type=ParameterTwostepTAN6)\n\nThis line of code defines the `parameter` field of the `HITANS6` class as a DataElementGroupField with the type `ParameterTwostepTAN6`. This field is expected to"
+  },
+  {
+   "i": 58,
+   "score": 0.63,
+   "fired": null,
+   "pred": "       json_dict['ref_time'] = self.img_handle.ref_time\n\nThis line of code is used to save the reference time (Julian date) of the image handle to the JSON file. The reference time is the time when the image was taken, and it is stored in"
+  },
+  {
+   "i": 59,
+   "score": 0.26,
+   "fired": null,
+   "pred": "       if (null != mPublicRoomsListList) {\n            mAdapter.clear();\n            mAdapter.addAll(mPublicRoomsListList);\n            mAdapter.notifyDataSetChanged();\n        }\n    }\n\n    private void refreshMyRoomsList() {\n       "
+  },
+  {
+   "i": 60,
+   "score": 0.81,
+   "fired": null,
+   "pred": "   self.bingo_card_manager = BingoCardManager(self.dbi)\n\n\n\n    @group(name=\"bingo\", invoke_without_command=True)\n    async def bingo(self, ctx):\n        await ctx.send(\"Beep Beep!"
+  },
+  {
+   "i": 61,
+   "score": 0.97,
+   "fired": null,
+   "pred": "   chim_detect = ChimeraDetector(raw_bp_graphs, run_stages, target_sequences)\n\n    #inferring adjacencies\n    logger.info(\"Inferring adjacencies\")\n    inferer = AdjacencyInferer("
+  },
+  {
+   "i": 62,
+   "score": 0.84,
+   "fired": null,
+   "pred": "       plugins.registerEvents(new BlockLockerCommand(this), this);\n    }\n\n    private Optional<Configuration> getJarConfig(String fileName) {\n        InputStream inputStream = getResource(fileName);\n        if (inputStream == null) {\n            return Optional.empty"
+  },
+  {
+   "i": 63,
+   "score": 0.56,
+   "fired": null,
+   "pred": "                   initMiPush();\n                }\n                stopGCMPush();\n                stopHwPush();\n                Log.e(MYTAG, \"使用MiPush推送\");\n                break;\n            case \"HwPush\":\n                if("
+  },
+  {
+   "i": 64,
+   "score": 0.77,
+   "fired": null,
+   "pred": "       registry.put((byte) (QUERY_NAMES ^ RESPONSE_MASK), new StringArrayResponseHandler());\n        registry.put((byte) (QUERY_EXP ^ RESPONSE_MASK), new MarshalledResponseHandler<QueryExp>(QUERY_EXP));\n       "
+  },
+  {
+   "i": 65,
+   "score": 0.34,
+   "fired": null,
+   "pred": "   public PersonalVulnsWindow() {\n        initComponents();\n        // Set the font size\n        Font currentfont = this.vulntree.getFont();\n        this.setFontSize(currentfont, this);\n\n        // Set the tree cell renderer\n        this."
+  },
+  {
+   "i": 66,
+   "score": 0.44,
+   "fired": null,
+   "pred": "   private void createMetricChartPanel(\n            int metric,\n            DatasetGenerator datasetGenerator,\n            List<GCStatsChartPanel> list) {\n        ChangingCategoryDatasetWithTTG dataset =\n                datasetGenerator.newCategoryDatasetWithTTG(metric, false);\n        GC"
+  },
+  {
+   "i": 67,
+   "score": 0.42,
+   "fired": null,
+   "pred": "       if (packet.getType() == PacketType.OPEN) {\n            client.getBaseClient().setTransport(transport);\n            client.getBaseClient().setNamespace(client.getNamespace());\n            client.getBaseClient().setHandshakeData(client.getHandshakeData());"
+  },
+  {
+   "i": 68,
+   "score": 0.6,
+   "fired": null,
+   "pred": "       videoSource = factory.createVideoSource(videoCapturer,\n            appRtcClient.videoConstraints());\n      } else {\n        videoSource = factory.createVideoSource(videoCapturer);\n      }\n      videoSource.setVideoRenderer(videoRenderer);\n      videoSource."
+  },
+  {
+   "i": 69,
+   "score": 0.67,
+   "fired": null,
+   "pred": "       contentValues.put(JobStorage.COLUMN_SCHEDULED_AT, -1L);\n\n        return contentValues;\n    }\n\n    protected ContentValues createContentValues(JobRequest jobRequest) {\n        ContentValues contentValues = new ContentValues();\n        contentValues"
+  },
+  {
+   "i": 70,
+   "score": 0.87,
+   "fired": null,
+   "pred": "   private CheckBoxPreferenceHideTime preferenceHideTime;\n    private CheckBoxPreferenceHideScore preferenceHideScore;\n\n    private Sounds preferenceSounds;\n\n    @Override\n    protected void onCreate(Bundle savedInstanceState) {\n        super.onCreate(savedInstanceState);\n"
+  },
+  {
+   "i": 71,
+   "score": 0.26,
+   "fired": null,
+   "pred": "\n```python\nclass CopyNet(threading.Thread):\n```\n\nThis line of code starts the definition of a new class called `CopyNet`, which is a subclass of `threading.Thread`. This means that `CopyNet` is a thread that can be run concurrently"
+  },
+  {
+   "i": 72,
+   "score": 0.3,
+   "fired": null,
+   "pred": "```\ndocker_config.add_environment_variables({\n    'DISPLAY': self.get_display(),\n    'QT_QPA_PLATFORM': 'xcb',\n    'QT_XCB_QPA_PLATFORM_PLUGIN_PATH"
+  },
+  {
+   "i": 73,
+   "score": 0.41,
+   "fired": null,
+   "pred": "   Observable<List<Board>> boardsObservable = Observable.fromIterable(SectionNames)\n        .flatMap(new Function<String, Observable<List<Board>>>() {\n          @Override public Observable<List<Board>> apply(@NonNull String sectionName) throws Exception {\n            return SM"
+  },
+  {
+   "i": 74,
+   "score": 0.98,
+   "fired": null,
+   "pred": "\n        FragmentObservable<SearchContactFragment, DataClass> obs =\n                ObservableRegistry.getObservable(SearchContactFragment.class);\n        obs.register(this);\n    }\n\n    @Override\n    public View onCreateView(LayoutInflater inflater, View"
+  },
+  {
+   "i": 75,
+   "score": 0.34,
+   "fired": null,
+   "pred": "\n\tICompilationUnit cu = createCompilationUnit(model, writeTML, monitor);\n\n\tICompilationUnit cu = createCompilationUnit(model, writeTML, monitor);\n\n\tICompilationUnit cu = createCompilationUnit(model, writeTML, monitor"
+  },
+  {
+   "i": 76,
+   "score": 0.99,
+   "fired": null,
+   "pred": "       simulator_data_client = SimulatorDataClient()\n        simulator_data_client.listen(MockSimulatorDataListener())\n\n        simulator_data_datagram = MockSimulatorDataDatagram()\n\n        simulator_data_datagram.SerializeToString()\n\n"
+  },
+  {
+   "i": 77,
+   "score": 0.42,
+   "fired": null,
+   "pred": "           showResponse = true;\n        } else {\n            showResponse = false;\n        }\n        showMessage();\n    }\n\n    private void showMessage() {\n        if (httpMessage == null) {\n            BurpCallbacks.getInstance().print(\"showMessage(): HttpMessage"
+  },
+  {
+   "i": 78,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    assert simple_table_status(description) == expected_status\n\n# END OTHER TABLE HELPERS ============================================================================ END OTHER TABLE HELPERS\n\n\n# GLOBAL SECONDARY INDEX ============================================================================ GLOB"
+  },
+  {
+   "i": 79,
+   "score": 0.7,
+   "fired": null,
+   "pred": "\n    @loadfile()\n    def load(self, filething, known_frames=None, translate=True, v2_version=4,\n             load_v1=True):\n\nThis decorator is used to load the file and pass the file object to the\n_pre_"
+  },
+  {
+   "i": 80,
+   "score": 0.6,
+   "fired": null,
+   "pred": "\n    visitCheckForBoolean(new VisitCheckOp3(n)\n\nThis line of code is incorrect. It should be:\n\n    visitCheckForProx(new VisitCheckOp3(n), query\n\nThe correct implementation for this method should be:\n\n    public Query visit("
+  },
+  {
+   "i": 81,
+   "score": 0.89,
+   "fired": null,
+   "pred": "                   new EdgeTransformation(),\n                    new EmbossTransformation(),\n                    new EqualizeTransformation(),\n                    new QuantizeTransformation(),\n                    new ThresholdTransformation(),\n                    new TritoneTransformation()\n        "
+  },
+  {
+   "i": 82,
+   "score": 0.76,
+   "fired": null,
+   "pred": "\n            exception_class = self._decode_field( FIELD_STRING )\n            exception_message = self._decode_field( FIELD_STRING )\n\nWhat is the purpose of this code? It seems to be decoding the error message and error class from the header of the response. The"
+  },
+  {
+   "i": 83,
+   "score": 0.57,
+   "fired": null,
+   "pred": "```\napi = DERBMDATA(args.apikey)\n```\n\nThe code above is creating an instance of the `DERBMDATA` class, which is a subclass of the `ElexonAPI` class. This instance is named `api`. The `DERB"
+  },
+  {
+   "i": 84,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\titem = new GalleryAlbum( proxy );\n\t\t\t} else {\n\t\t\t\titem = new GalleryImage( proxy );\n\t\t\t}\n\t\t\titems.add( item );\n\t\t}\n\n\t\treturn items;\n\t}\n\n"
+  },
+  {
+   "i": 85,
+   "score": 0.67,
+   "fired": null,
+   "pred": "user_key = dump_key(engine, user)\n\n\ndef test_dump_key_with_hash_and_range():\n    user = HashAndRange(foo=1, bar=2)\n    user_key = dump_key(engine, user)\n    assert user"
+  },
+  {
+   "i": 86,
+   "score": 0.31,
+   "fired": null,
+   "pred": "       new TaskName()),\n        StaticString.CONDITIONAL_WHITESPACE,\n        new Spinner(Spinner.SPINNER_SLASHES), StaticString.WHITESPACE,\n        new Percentage(), StaticString.WHITESP"
+  },
+  {
+   "i": 87,
+   "score": 0.74,
+   "fired": null,
+   "pred": "\n\tpublic static A a(Url href) {\n\t\treturn new A(href());\n\t}\n\n\tpublic static A a(Url href, String text) {\n\t\treturn new A(href(), text());\n\t}\n\n\tpublic static A a(Url href, Attribute"
+  },
+  {
+   "i": 88,
+   "score": 1.0,
+   "fired": null,
+   "pred": "```\n            events.append(Event(e))\n```\n\nThis line of code is creating a new instance of the `Event` class for each event in the data returned by the API. The `Event` class is defined in the `packet/Event.py` file. The `Event"
+  },
+  {
+   "i": 89,
+   "score": 0.9,
+   "fired": null,
+   "pred": "   Matcher<? super BatchParameterHolder> parameterHolderMatcher) {\n        return BatchParameterHolderAssertions.batch(index, parameterHolderMatcher);\n    }\n\n    /////////////////////////////////////////////////////////////////////////////\n    // QueryExecutionAssertions\n    ////////////////////////"
+  },
+  {
+   "i": 90,
+   "score": 0.52,
+   "fired": null,
+   "pred": "\n            WallpaperApplyTask task = WallpaperApplyTask.prepare(this)\n                    .wallpaper(mWallpaper)\n                    .callback(this)\n                    .start(AsyncTask.THREAD_POOL_EXECUTOR)\n\nThis line of code starts a new as"
+  },
+  {
+   "i": 91,
+   "score": 0.91,
+   "fired": null,
+   "pred": "\n```\nprivate static final Map<Operator, Occur> opToOccur = new HashMap<Operator, Occur>();\n```\n\nThis line creates a new HashMap object named `opToOccur` that maps `Operator` keys to `Occur` values. The `Operator` enum"
+  },
+  {
+   "i": 92,
+   "score": 0.27,
+   "fired": null,
+   "pred": "\n\t\tif args.hdf5:\n\t\t\tfor i,g in enumerate(args.genotype):\n\t\t\t\tif not os.path.isdir(g):\n\t\t\t\t\traise ValueError('{} is not a directory'.format(g))\n\t"
+  },
+  {
+   "i": 93,
+   "score": 0.62,
+   "fired": null,
+   "pred": "       self.beginning_datetime = filenameToDatetime(os.path.basename(self.vid_path))\n\nThis line of code is used to get the beginning time of the video file from its name. The function `filenameToDatetime` is defined in the `RMS/A"
+  },
+  {
+   "i": 94,
+   "score": 0.53,
+   "fired": null,
+   "pred": "\n    ilm = ilms.LegendrePoly2P1D(order=(3,3,3), tileinfo=objects,\n                                 constval=part.get_image().mean())\n\nThis line of code creates an ILM (illumination model) using the Legendre"
+  },
+  {
+   "i": 95,
+   "score": 0.43,
+   "fired": null,
+   "pred": "\t\tFoodGroupRegistry.sync(player);\n\t}\n\n\tpublic static void setInStone()\n\t{\n\t\tFoodGroupRegistry.setInStone();\n\t}\n\n\tpublic static void clear()\n\t{\n\t\tFoodGroupRegistry.clear"
+  },
+  {
+   "i": 96,
+   "score": 0.75,
+   "fired": null,
+   "pred": "\n        comments = Comment.objects.filter(post=post, deleted=False).order_by('-created')\n        comment_form = CommentForm()\n        comment_reply_form = CommentReplyForm()\n        vote_post = VotePost.objects.filter(post=post,"
+  },
+  {
+   "i": 97,
+   "score": 0.8,
+   "fired": null,
+   "pred": "\t\t\t\t\t\tISelection selection = new StructuredSelection(selectedCells.iterator().next());\n\t\t\t\t\t\tfireSelectionChanged(new SelectionChangedEvent(GridEditor.this, selection));\n\t\t\t\t\t}\n\t\t\t\t\telse {\n\t\t"
+  },
+  {
+   "i": 98,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   @keyclass.register(RevocationKeyClass)\n    def keyclass_revocationkeyclass(self, val):\n        self._keyclass = [val]\n\n    @sdproperty\n    def pubkey(self):\n        return self._pubkey\n\n    @pubkey"
+  },
+  {
+   "i": 99,
+   "score": 0.26,
+   "fired": null,
+   "pred": "\n@method(function('comment', nargs=(0, 1), bp=79, label='kind test'))\ndef select_comment_kind_test(self, context=None):\n    if context is None:\n        raise self.missing_context()\n\n    for item"
+  },
+  {
+   "i": 100,
+   "score": 0.16,
+   "fired": null,
+   "pred": "\nPENDING = deque()\n\nThis line creates a deque object named PENDING. A deque is a double-ended queue, which is a data structure that provides access to elements at both the front and the rear of the sequence. It is useful when you need to add and remove elements from"
+  },
+  {
+   "i": 101,
+   "score": 0.39,
+   "fired": null,
+   "pred": "\n    im = states.ImageState(im, P, H, I)\n\nThis line of code creates an ImageState object, which is a state object that\nstores an image, a PSF, and an illumination model. The ImageState object is\nused to represent the state of"
+  },
+  {
+   "i": 102,
+   "score": 0.51,
+   "fired": null,
+   "pred": "```\n        if self.use_mp:\n            manager = mp.Manager()\n            error_dict = manager.dict()\n            return_queue = manager.Queue()\n            stopped = Stopped()\n            procs = []\n            for i, args in enumerate(jobs"
+  },
+  {
+   "i": 103,
+   "score": 0.79,
+   "fired": null,
+   "pred": "   platepar.rotation_from_horiz = RMS.Astrometry.ApplyAstrometry.rotationWrtHorizon(platepar)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+  },
+  {
+   "i": 104,
+   "score": 0.77,
+   "fired": null,
+   "pred": "       contentValues.put(JobStorage.COLUMN_END_MS, 60_000L + TimeUnit.SECONDS.toMillis(1));\n        contentValues.put(JobStorage.COLUMN_BACKOFF_MS, 1000L);\n       "
+  },
+  {
+   "i": 105,
+   "score": 0.4,
+   "fired": null,
+   "pred": "       ObservableRegistry.getObservable(ChatSettingsRemove.class).register(this);\n    }\n\n    @Override\n    public void onStop() {\n        super.onStop();\n        ObservableRegistry.getObservable(ChatSettingsRemove.class).remove(this);\n    }\n"
+  },
+  {
+   "i": 106,
+   "score": 0.28,
+   "fired": null,
+   "pred": "class ProgressFilter(django_filters.FilterSet):\n    indicator = django_filters.ModelChoiceFilter(\n        name='component__indicators', queryset=Indicator.objects.all())\n    target = django_filters.ModelChoiceFilter(\n        name='component__indicators__"
+  },
+  {
+   "i": 107,
+   "score": 0.57,
+   "fired": null,
+   "pred": "           presenter.getProduceData().updateDatabase(list, presenter.getProduceData().getCategory());\n        }\n    }\n\n    @UiThread\n    protected void handleError(String error) {\n        Toast.makeText(getContext(), error, Toast.LENGTH"
+  },
+  {
+   "i": 108,
+   "score": 0.23,
+   "fired": null,
+   "pred": "\n            @Override\n            protected void onFailure(final Throwable cause) throws Exception {\n                context.handleError(cause);\n\n                deferred.setFailure(cause);\n            }\n        });\n\n        return deferred.getFuture();\n    }\n\n"
+  },
+  {
+   "i": 109,
+   "score": 0.83,
+   "fired": null,
+   "pred": "       new RegistrationParam(success, email, password, message));\n    }\n}\nyasme/src/main/java/de/fau/cs/mad/yasme/android/asyncTasks/server/GetInfoTask.java\nimport android.content.SharedPreferences;"
+  },
+  {
+   "i": 110,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   private final Router<Road, RoadPoint> router;\n\n    private final TimePriority time;\n\n    private final Distance distance;\n\n    private final double max_distance;\n\n    private final double max_time;\n\n    private final double max_speed;\n\n"
+  },
+  {
+   "i": 111,
+   "score": 0.84,
+   "fired": null,
+   "pred": "   private List<FilterType> filterTypes;\n    private HashMap<String, List<String>> filterMap;\n    private List<FilterType> filterTypes1;\n    private List<FilterType> filterTypes2;\n\n    public DropMenuAdapter(Context context, OnFilterDoneListener on"
+  },
+  {
+   "i": 112,
+   "score": 0.96,
+   "fired": null,
+   "pred": " assert isinstance(args.gps_sv[0].getMessage(), ConstMessage)\n\n\ndef test_parameters_msgtype1():\n  '''\n  All One message test\n  '''\n  parser = prepareArgsParser()\n  params = [\n      '--gps-sv',"
+  },
+  {
+   "i": 113,
+   "score": 0.3,
+   "fired": null,
+   "pred": "```\n        for i in range(len(tris) // 3):\n            a, b, c = tris[i * 3], tris[i * 3 + 1], tris[i * 3 + 2]\n```\nThis line of code"
+  },
+  {
+   "i": 114,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\tif (data.startsWith(AppData.COMPONENT)) {\n\t\t\t\t\ta = new AppData(data.substring(AppData.COMPONENT.length()).trim());\n\t\t\t\t} else if (data.startsWith(ShortcutData."
+  },
+  {
+   "i": 115,
+   "score": 0.87,
+   "fired": null,
+   "pred": "               if (AppInfoAction.isShow && AppInfoAction.isShowInStatusBar) {\n                    isAppSetNeed2Add = Action.isNeed2Add(layoutGuts, AppInfoAction.class);\n                }\n                if (ClipBoardAction.isShow"
+  },
+  {
+   "i": 116,
+   "score": 0.87,
+   "fired": null,
+   "pred": "       self.beg_alt, self.beg_az = raDec2AltAz(self.ra_array[0], self.dec_array[0], self.jd_array[0], self.lat, self.lon)\n        self.end_alt, self.end"
+  },
+  {
+   "i": 117,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\tFunctionSymbol s = (FunctionSymbol)currentScope.resolve(fhead.ID().getText());\n\t\tMMethod m = new MMethod(s);\n\t\tclassInFile.addMember(m);\n\t}\n}\npackage mantra.codegen;\nimport mantra."
+  },
+  {
+   "i": 118,
+   "score": 0.18,
+   "fired": null,
+   "pred": "\n    /**\n     * Called when the visitor reaches a node that represents a CSS selector.\n     * @return Determines whether the selector's children will be visited.\n     */\n    boolean visitSelector(SelectorNode selector);\n\n    /**\n     * Called when the visitor reaches"
+  },
+  {
+   "i": 119,
+   "score": 0.35,
+   "fired": null,
+   "pred": "\n    public OpenAPIProcessor() {\n        parserFactories.add(new SpringParserFactory());\n    }\n\n    @Override\n    public Set<String> getSupportedAnnotationTypes() {\n        return new HashSet<>(Arrays.asList(\n                OpenApi.class.getCan"
+  },
+  {
+   "i": 120,
+   "score": 0.55,
+   "fired": null,
+   "pred": "       bind(GerritPushExtension.class).to(GerritPushExtension.Proxy.class);\n\n        bind(GerritCheckoutProvider.class);\n        bind(GerritHttpAuthDataProvider.class).to(GerritHttpAuthDataProvider.Proxy.class"
+  },
+  {
+   "i": 121,
+   "score": 0.78,
+   "fired": null,
+   "pred": "\n                if (getZxidFromName(snapshots.get(i).getName()) >= zxidLong) {\r\n                    snapFile = snapshots.get(i);\n                    break;\r\n                }\r\n                i--;\r\n            }\r\n            if"
+  },
+  {
+   "i": 122,
+   "score": 0.4,
+   "fired": null,
+   "pred": "\n    def _visible_entries_for_account(self, account):\n        date_range = self.document.date_range\n        entries = self.document.accounts.entries_for_account(account)\n        entries = [e for e in entries if e.date in date"
+  },
+  {
+   "i": 123,
+   "score": 0.22,
+   "fired": null,
+   "pred": "   Seg_dict.constructorList\n]\n\nclass JPEG(Layer):\n    constructorList = [\n        Seg_dict.constructorList,\n        ('Start Of Image', 'SOI'),\n        ('Define Quantization Table(s)', 'DQT'),\n        ('Define"
+  },
+  {
+   "i": 124,
+   "score": 0.53,
+   "fired": null,
+   "pred": "\t\t\t\t\t\treturn Observable.empty();\n\t\t\t\t\t}\n\t\t\t\t\treturn Db.getAllHistoricSearches(this)\n\t\t\t\t\t\t\t.filter(search -> search.name.equalsIgnoreCase(query))\n\t\t"
+  },
+  {
+   "i": 125,
+   "score": 0.4,
+   "fired": null,
+   "pred": "\n    # 2. background\n    bkg = np.zeros(POS.shape[0], dtype='float')\n    bkg += np.random.randn(bkgvals.shape[0])\n    bkg *= bkgvals[1]\n    bkg += b"
+  },
+  {
+   "i": 126,
+   "score": 0.52,
+   "fired": null,
+   "pred": "def apply_and(left: Column, right):\n    if type(right) == Column:\n        result, index = apply_fast_and(left.values, right.values,\n                                       left.index, right.index)\n        return Column(result, index)\n   "
+  },
+  {
+   "i": 127,
+   "score": 0.78,
+   "fired": null,
+   "pred": "\n                Request request = RequestFragment.sSelectedRequests.get(i);\n\nThis line is used to get the selected requests from the RequestFragment's sSelectedRequests list. The selected requests are the requests that the user has selected to send in the request builder dialog.\n\nThe Request class "
+  },
+  {
+   "i": 128,
+   "score": 0.38,
+   "fired": null,
+   "pred": "class Duration(AnyAtomicType):\n    \"\"\"\n    Base class for the XSD duration types.\n\n    :param months: an integer value that represents years and months.\n    :param seconds: a decimal or an integer instance that represents \\\n    days, hours, minutes, seconds and"
+  },
+  {
+   "i": 129,
+   "score": 0.45,
+   "fired": null,
+   "pred": "\n        if pageletId == 'Mediathek':\n            return Mediathek(self._createPlayerStore(context), self.settings)\n\n    def _createPlayerStore(self, context):\n        addon = Addon()\n        apiTokenFile = os.path."
+  },
+  {
+   "i": 130,
+   "score": 0.76,
+   "fired": null,
+   "pred": "       if not checkFileExistence(pattern.datafile):\n            errmsg += \"Pattern %s:  Data file %s does not exist.\\n\"%(pattern.name, pattern.datafile)\n\n        if not checkFileExistence(pattern.profilefile):\n            errmsg +="
+  },
+  {
+   "i": 131,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    serializer_class = PlanSerializer\n\nYou need to import PlanSerializer at the top of the file.\n\nHere is the corrected code:\n\n```python\nfrom django.utils import timezone\nfrom django.template.defaultfilters import slugify\nfrom django.db.models"
+  },
+  {
+   "i": 132,
+   "score": 0.83,
+   "fired": null,
+   "pred": "\n    private StarItemAdapter starItemAdapter;\n    private List<StarItem> starItemList = new ArrayList<StarItem>();\n\n    private BookmarkItemAdapter bookmarkItemAdapter;\n    private List<BookmarkItem> bookmarkItemList = new ArrayList<BookmarkItem>();\n\n"
+  },
+  {
+   "i": 133,
+   "score": 0.93,
+   "fired": null,
+   "pred": "\t\tGenerationService generationService = new GenerationService(preprocessors, ddi2fo, postprocessors);\n\t\t\n\t\tFile inputFile = new File(basePathDDI2FO + \"/ddi-to-fo.xml\");\n\t\tString surveyName = \"test\";"
+  },
+  {
+   "i": 134,
+   "score": 0.43,
+   "fired": null,
+   "pred": "\n        User user = new User();\n        user.setEmail(emailTmp);\n\n        // TODO: check if email is valid\n        if (Pattern.matches(\n                \"^[_A-Za-z0-9-\\\\+]+(\\\\.[_A-Z"
+  },
+  {
+   "i": 135,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    url(r'^$', PackageSettingsView.as_view(), name=\"settings-packages\"),\n\nThis line defines a URL pattern for the home page of the packages settings view. The URL pattern is defined using the `url` function from Django's `urls` module. The first"
+  },
+  {
+   "i": 136,
+   "score": 0.98,
+   "fired": null,
+   "pred": "```\nencoder = GPSL1L2BitEncoder(NormalRateConfig)\n```\n\nThis line creates an instance of the `GPSL1L2BitEncoder` class, which is a subclass of the `BandTwoBitsEncoder` class. The instance is initialized with the `Normal"
+  },
+  {
+   "i": 137,
+   "score": 0.35,
+   "fired": null,
+   "pred": "\n    return tgAsDict[\"tiers\"][0][\"entries\"]\n\nclass TestTextgrid(unittest.TestCase):\n    def setUp(self):\n        self.testDir = join(os.path.dirname(__file__), \"test_data\")\n        self."
+  },
+  {
+   "i": 138,
+   "score": 0.25,
+   "fired": null,
+   "pred": "\n    for j in self.jobs:\n        j.output_for_segmentation(self.split_directory)\n\nThis line is used to output the necessary files for segmentation in the split directory for each job. The `output_for_segmentation` method is a method defined in"
+  },
+  {
+   "i": 139,
+   "score": 0.91,
+   "fired": null,
+   "pred": "           dataset = UAV123(root_dir, version=version)\n            self._check_dataset(dataset)\n\n    def test_nfs(self):\n        root_dir = os.path.join(self.data_dir, 'NfS')\n        dataset"
+  },
+  {
+   "i": 140,
+   "score": 0.47,
+   "fired": null,
+   "pred": "   Object getValue(FixTag tag);\n\n    void setValue(FixTag tag, Object value);\n\n    void setValue(FixTag tag, String value);\n\n    void setValue(FixTag tag, int value);\n\n    void setValue(FixTag tag, long value"
+  },
+  {
+   "i": 141,
+   "score": 0.65,
+   "fired": null,
+   "pred": "\n            yield self(components=components,\n                       traces_f=traces_f[bounds[0]:bounds[1]],\n                       thresholds=self._thresholds,\n                       keep_bounds=bounds,\n                       s_start=bounds[0],\n                "
+  },
+  {
+   "i": 142,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\tpublic ExpansionResult visit(AlvisIRAnyQueryNode anyQueryNode, Void param) {\n\t\t\tExpansionResult result = new ExpansionResult();\n\t\t\tresult.setQueryNode(anyQueryNode);\n\t\t\tresult.addExplanation(new Any"
+  },
+  {
+   "i": 143,
+   "score": 0.8,
+   "fired": null,
+   "pred": "\tprivate SchemaValidator schemaValidator;\n\n\tpublic ParameterizedGenerationService() {\n\t\tpipelineGenerator = new PipeLineGeneratorImpl();\n\t\tvalorizatorParameters = new ValorizatorParametersImpl();\n\t\tschemaValidator = new SchemaValidatorImpl();\n\t}\n\n\t"
+  },
+  {
+   "i": 144,
+   "score": 1.0,
+   "fired": null,
+   "pred": "       registry.put((byte) (CREATE_MBEAN ^ RESPONSE_MASK), new MarshalledResponseHandler<ObjectInstance>(OBJECT_INSTANCE));\n        registry.put((byte) (GET_ATTRIBUTE ^ RESPONSE_MASK), new MarshalledResponseHandler<Object>(OBJECT"
+  },
+  {
+   "i": 145,
+   "score": 0.67,
+   "fired": null,
+   "pred": "                       String language = languageDetector.detectLanguage(content).getLanguageCode();\n                        if (language.equals(lang)) {\n                            FileSaver fs = new FileSaver(content, language, \"twitter\", url, tweet.getId());\n                            fs.save("
+  },
+  {
+   "i": 146,
+   "score": 0.36,
+   "fired": null,
+   "pred": "```\nclass JsonTextRenderer(Renderer):\n    \"\"\"\n    This renderer converts the given object to JSON format.\n    \"\"\"\n```\n\nYou can create a new class called `JsonTextRenderer` that inherits from the `Renderer` class and override the `_render_bu"
+  },
+  {
+   "i": 147,
+   "score": 0.29,
+   "fired": null,
+   "pred": "   group.add_argument(\n        \"--delay\",\n        dest=\"latency_time\",\n        help=\"\"\"network latency time [millisecond].\n        the minimum latency time is 0 ms.\n        the maximum latency time is 60 minutes.\n        valid units are"
+  },
+  {
+   "i": 148,
+   "score": 0.2,
+   "fired": null,
+   "pred": "       try:\n            return Contact.objects.get(phone_number=self.phone_number)\n        except Contact.DoesNotExist:\n            return Contact.objects.none()\n\n    def process_message(self, message):\n        if self.language is None:\n           "
+  },
+  {
+   "i": 149,
+   "score": 0.96,
+   "fired": null,
+   "pred": "   pipeline.apply(\"Read live projects\", Read.from(new LiveProjectSource(org)))\n        .apply(ParDo.named(\"Convert projects to Java objects\")\n            .of(new ExtractState()))\n        .apply(ParDo.named(\"Filter out projects with errors\")\n           "
+  },
+  {
+   "i": 150,
+   "score": 0.88,
+   "fired": null,
+   "pred": "       self.generator = SimilarPathGenerator()\n\n    def test_get_pattern(self):\n        self.assertEqual(self.generator.get_pattern(\"http://example.com/test/file.html\"), \"/test/\\\\l.html\")\n        self.assertEqual(self.generator"
+  },
+  {
+   "i": 151,
+   "score": 0.99,
+   "fired": null,
+   "pred": "       ffibuilderRX.cdef(preimageRXDA.header)\n        ffibuilderRX.set_source(module_name, preimageRXDA.source)\n\n        cls.tmpdirnameRX = tempfile.TemporaryDirectory()\n        lib_path = ff"
+  },
+  {
+   "i": 152,
+   "score": 0.34,
+   "fired": null,
+   "pred": "\nconditions.append(AndCondition(*operations))\n\n\ndef test_and():\n    assert condition_for(\"and\", c) == AndCondition(c, c, c)\n    assert condition_for(\"and\", c, c) == AndCondition(c, c)\n    assert condition"
+  },
+  {
+   "i": 153,
+   "score": 0.82,
+   "fired": null,
+   "pred": "\n        assert get_square_idx(0, 0) == 0\n        assert get_square_idx(0, 1) == 1\n        assert get_square_idx(0, 2) == 2\n        assert get_square_idx(0, 3"
+  },
+  {
+   "i": 154,
+   "score": 0.57,
+   "fired": null,
+   "pred": "\n    private final Vector<Method> methods;\n\n    private final Testprio selectedTestprio = Testprio.DEFAULT;\n\n    private final GroupMethodSelectionCtrl group;\n\n    private final Button btnSelectAll;\n\n    private final Button btnDeselectAll;\n\n   "
+  },
+  {
+   "i": 155,
+   "score": 0.34,
+   "fired": null,
+   "pred": "```python\nself.next_sink.Subscribe(self._OnNextSink, one_shot=True)\n```\n\nThis line subscribes to the `OnNextSink` method of the `ClientTimeoutSink` class, which will be called when the next sink in the chain"
+  },
+  {
+   "i": 156,
+   "score": 0.45,
+   "fired": null,
+   "pred": "\tprivate boolean debugImages = false;\n\n\tprivate boolean debug = false;\n\n\tprivate boolean debugBlock = false;\n\n\tprivate boolean debugWord = false;\n\n\tprivate boolean debugPage = false;\n\n\tprivate boolean debugFont = false;\n\n\tprivate boolean debugFont"
+  },
+  {
+   "i": 157,
+   "score": 0.26,
+   "fired": null,
+   "pred": "```java\n    return cmdLine.toArguments();\n  });\n    var exitCode = runUnchecked(() -> javadocTool.run(files.toArray(String[]::new), null));\n    if (exitCode != 0) {\n      log.error(null"
+  },
+  {
+   "i": 158,
+   "score": 0.34,
+   "fired": null,
+   "pred": "\n    def enviar_dados_venda(self, dados_venda, *args, **kwargs):\n        \"\"\"Sobrepõe :meth:`~satcfe.base.FuncoesSAT.enviar_dados_venda`.\n\n        :"
+  },
+  {
+   "i": 159,
+   "score": 0.68,
+   "fired": null,
+   "pred": "       registerCallAction(new AnswerCallWithSpeakerAction(this), AnswerCallWithSpeakerAction.ANSWER_WITH_SPEAKER_ACTION_ID);\n        registerCallAction(new ToggleMicrophoneAction(this), ToggleMicrophoneAction.TOGGLE_M"
+  },
+  {
+   "i": 160,
+   "score": 0.03,
+   "fired": null,
+   "pred": "====================\n    if gopts.git_trace2_event_log:\n      git_trace2_event_log.Write(gopts.git_trace2_event_log)\n\n    if gopts.event_log:\n      git_trace2_event_log."
+  },
+  {
+   "i": 161,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   Prefs providePrefs(SharedPreferences sharedPreferences) {\n        return new Prefs(sharedPreferences);\n    }\n\n    @Provides @Singleton\n    Ion provideIon(Application app) {\n        return Ion.getDefault(app);\n    }\n\n"
+  },
+  {
+   "i": 162,
+   "score": 0.91,
+   "fired": null,
+   "pred": "       assertThat(ds, totalQueryCount(5));\n    }\n\n    @Test\n    public void testSelectCount() {\n        List<QueryExecution> queryExecutions = new ArrayList<>();\n        queryExecutions.add(getMockSelectQueryExecution());  // select\n        queryExecutions"
+  },
+  {
+   "i": 163,
+   "score": 0.99,
+   "fired": null,
+   "pred": "       return new SvnJavaChangeLogCommand();\n    }\n\n    /**\n     * {@inheritDoc}\n     */\n    protected SvnCommand getCheckInCommand()\n    {\n        return new SvnJavaCheckInCommand();\n    }\n\n    /**\n     * {@inherit"
+  },
+  {
+   "i": 164,
+   "score": 0.41,
+   "fired": null,
+   "pred": "       verifiers.put(\"Valid Schema Name\", new ValidSchemaNameVerifierImpl());\n        verifiers.put(\"Local Files Exist\", new LocalFilesExistVerifierImpl());\n        verifiers.put(\"Remote Files Exist\", new RemoteFilesExistVerifierImpl());\n    }\n"
+  },
+  {
+   "i": 165,
+   "score": 0.4,
+   "fired": null,
+   "pred": "\n            showProgress(false);\n            Toaster.getInstance().toast(R.string.error_login_failed, Toast.LENGTH_LONG);\n        }\n    }\n\n    private boolean yasmeDeviceCheck() {\n        long deviceId = DatabaseManager.INSTANCE.get"
+  },
+  {
+   "i": 166,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    DrupalUser login(String username, String password) throws DrupalLoginException, DrupalFetchException;\n\n    /**\n     * Logs in a user by username and password (invokes the drupal Service user.login)\n     *\n     * @param username the user's username\n    "
+  },
+  {
+   "i": 167,
+   "score": 0.48,
+   "fired": null,
+   "pred": "```\nself.textArea.append(convertTags(lexMessage(text)))\n```\n\nThis line of code is appending the converted and lexed message to the text area of the Quirk Tester window. The `convertTags` function is used to convert the lexed message"
+  },
+  {
+   "i": 168,
+   "score": 0.9,
+   "fired": null,
+   "pred": "           (r'/login', LogInHandler),\n            (r'/logout', LogOutHandler),\n            (r'/register', RegisterHandler),\n            (r'/problem/([a-zA-Z]+)/([0-9]+)', ProblemHandler),\n           "
+  },
+  {
+   "i": 169,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\tpublic ExpansionResult visit(AlvisIRPrefixQueryNode prefixQueryNode, Void param) {\n\t\t\tList<MatchExplanation> explanations = getPrefixQueryNodeExplanations(prefixQueryNode);\n\t\t\treturn expandAtom(explanations);\n\t"
+  },
+  {
+   "i": 170,
+   "score": 0.69,
+   "fired": null,
+   "pred": "               throw new IllegalArgumentException(\"Invalid criterion: \" + criterion);\n        }\n\n        return informationCriterion.getSelectionChunk();\n    }\n\n    /* (non-Javadoc)\n     * @see es.uvigo.darwin.prottest."
+  },
+  {
+   "i": 171,
+   "score": 0.8,
+   "fired": null,
+   "pred": "\n    return Pair(e1, e2, ty1)\n\n\n@with_info(st_term)\ndef fst(expr):\n    \"\"\"The first projection of a Pair.\n    \n    Arguments:\n    - `expr`: a Pair\n   "
+  },
+  {
+   "i": 172,
+   "score": 0.52,
+   "fired": null,
+   "pred": "\n    void inject(ClassicBookList classicBookList);\n\n    void inject(ClassicNoBooksUi classicNoBooksUi);\n\n    void inject(ClassicPlaybackUi classicPlaybackUi);\n\n    void inject(DemoSamplesInstaller demoSamplesInstaller"
+  },
+  {
+   "i": 173,
+   "score": 0.4,
+   "fired": null,
+   "pred": "   private List<ExpenseCategory> expenseCategories;\n\n    @Override\n    public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {\n        View view = inflater.inflate(R.layout.fragment_chart_category,"
+  },
+  {
+   "i": 174,
+   "score": 0.39,
+   "fired": null,
+   "pred": "   response = Response()\n    with pytest.raises(ResponseValidationError):\n        validate_response(response, ValidatorMap())\n\n\ndef test_response_content_type_json_validates():\n    response = Response(text='{\"foo\": \"bar\"}', content_"
+  },
+  {
+   "i": 175,
+   "score": 0.05,
+   "fired": null,
+   "pred": "\n\t/**\n\t * \n\t */\n\tprivate final DocumentGraphEditor editor;\n\n\t/**\n\t * @param editor\n\t */\n\tpublic CommandExecutor(AtomicalConsole atomicalConsole, DocumentGraphEditor editor) {\n\t\tthis.atomicalConsole = atomicalConsole"
+  },
+  {
+   "i": 176,
+   "score": 0.9,
+   "fired": null,
+   "pred": "\n    except TextGridParseError as e:\n        self.return_dict[\"textgrid_error_files\"].append(e)\n\nThis block of code handles exceptions that occur when parsing the TextGrid file. If a TextGridParseError is raised, it is added to the `textgrid"
+  },
+  {
+   "i": 177,
+   "score": 0.42,
+   "fired": null,
+   "pred": "api.add_resource(AccelerometerResource, \"/aircraft/sensors/accelerometer\",\n                     resource_class_args=(sensors.accelerometer,))\n\napi.add_resource(GyroscopeResource, \"/aircraft/sensors/gyro"
+  },
+  {
+   "i": 178,
+   "score": 0.78,
+   "fired": null,
+   "pred": "self.assertAlmostEqual(gps.airspeed, fdmexec.GetAuxiliary().GetVtrueKts())\n\nclass AirspeedIndicatorTests(TestCase):\n    def test_airspeed_indicator(self):\n        huginn_data_path = configuration.get_"
+  },
+  {
+   "i": 179,
+   "score": 0.14,
+   "fired": null,
+   "pred": "\n    '--association / --no-association',\n\nThis line is used to define a help line for the --association and\n--no-association options. These options are used to control whether the\nassociation classes are included in the returned data.\n\nThe help line is defined"
+  },
+  {
+   "i": 180,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\tprivate CountryServices countryServices;\n\n\t/**\n\t * 后台主页\n\t *\n\t * @return\n\t */\n\t@RequestMapping(value = \"/manage\", method = RequestMethod.GET)\n\tpublic ModelAndView manage() {\n\t\tModelAndView"
+  },
+  {
+   "i": 181,
+   "score": 0.78,
+   "fired": null,
+   "pred": "                           showError(project, t);\n                        } else if(exceptionClass.equals(SdkClientException.class)){\n                            showError(project, t);\n                        } else if(exceptionClass.equals(InvalidOperationException.class)){\n                        "
+  },
+  {
+   "i": 182,
+   "score": 0.28,
+   "fired": null,
+   "pred": "   def run_e2e_flow_for_language(self, language, person_name, join_keyword):\n        # Create a new contact\n        texter = Texter()\n        texter.set_language(language)\n        texter.create_contact(person_name"
+  },
+  {
+   "i": 183,
+   "score": 0.99,
+   "fired": null,
+   "pred": " protected LocationUpdateRequester locationUpdateRequester;\n\n  protected PlaceListFragment placeListFragment;\n  protected PlaceDetailFragment placeDetailFragment;\n  protected CheckinFragment checkinFragment;\n\n  protected boolean isRunningInBackground = false;\n\n  @Override\n  public void on"
+  },
+  {
+   "i": 184,
+   "score": 0.16,
+   "fired": null,
+   "pred": "connect(DYNAMIC_TOOL_DIR)\n\nThis line of code connects to the Android Virtual Device (AVD) or real device using the Android Debug Bridge (ADB). It first starts the ADB server, then connects to the device or AVD using the get_identifier()"
+  },
+  {
+   "i": 185,
+   "score": 0.86,
+   "fired": null,
+   "pred": "class RRC_header(Layer):\n    constructorList = [\n        Bit('R', ReprName='RRC header', Pt=0, BitLen=1, Repr='hum'),\n        Bit('CR', ReprName='CR bit', Pt=0, BitLen="
+  },
+  {
+   "i": 186,
+   "score": 0.99,
+   "fired": null,
+   "pred": "\t\t\tadjac_lh = create_adjac_vertex(v_lh, faces_lh)\n\t\t\tadjac_rh = create_adjac_vertex(v_rh, faces_rh)\n\t\t\tadjac = np.concatenate((adj"
+  },
+  {
+   "i": 187,
+   "score": 0.34,
+   "fired": null,
+   "pred": "       result.append(\" IS \");\n    } else {\n      result.append(\" \").append(exp.getOperator().getValue()).append(\" \");\n      acceptOrVisitValue(exp.getRhsValue(), baseVariableName);\n    }\n    result.append(CLOSE_BR"
+  },
+  {
+   "i": 188,
+   "score": 0.99,
+   "fired": null,
+   "pred": "       CacheList list = new CacheList();\n        list.setName(listName);\n        cacheService.storeCacheList(list);\n      }\n    }\n  }\n\n  private boolean hasValue(Optional<String> optional) {\n    return optional.isPresent() && !"
+  },
+  {
+   "i": 189,
+   "score": 0.34,
+   "fired": null,
+   "pred": "```\n    ('CallName', 'ReprName', 'Trans', 'Type', 'Length', 'ProtocolIdentifier', 'TransactionIdentifier', 'SequenceNumber', 'MessageReference', 'MessageType', 'MessageLength', 'MessagePriority', 'MessageDataCodingScheme', 'ValidityPeriod', 'Register"
+  },
+  {
+   "i": 190,
+   "score": 0.99,
+   "fired": null,
+   "pred": "                       new TimeEntryOvertimeAggregation()));\n\n        timeEntriesTable.getColumn(\"overtime\").setAggregationInfo(\n                ScreensHelper.createAggregationInfo(\n                        projectsService.getEntityMetaPropertyPath(TimeEntry.class, \"overtime\"),\n                      "
+  },
+  {
+   "i": 191,
+   "score": 0.29,
+   "fired": null,
+   "pred": "class ElGPub(PubKey):\n    __pubfields__ = ('p', 'g', 'y')\n\n    def __pubkey__(self):\n        raise NotImplementedError()\n\n    def parse(self, packet):\n        self.p = MPI(packet)\n"
+  },
+  {
+   "i": 192,
+   "score": 0.16,
+   "fired": null,
+   "pred": "\n    @property\n    def num_chans(self):\n        return ul.get_config(InfoType.EXPANSIONINFO, self._board_num,\n                             self._expansion_num, ExpansionInfo.MUX_AD_CHAN1)\n\n    @property"
+  },
+  {
+   "i": 193,
+   "score": 0.49,
+   "fired": null,
+   "pred": "\n    def read_objects(self):\n        index_name = self.index_name + \" index\"\n        index_dir = self.parent.dir.get(index_name)\n        if not index_dir:\n            raise AAFPropertyError(\"cannot find index stream:"
+  },
+  {
+   "i": 194,
+   "score": 0.96,
+   "fired": null,
+   "pred": "           user = create_inactive_user(email, full_name)\n\n            # Save user's links\n            link_formset = LinkFormSet(request.POST, request=request)\n            link_formset.save()\n\n            # Save user's skills\n           "
+  },
+  {
+   "i": 195,
+   "score": 0.46,
+   "fired": null,
+   "pred": "\n        draft = await self.fetch_draft_for_channel(ctx.guild.id, ctx.channel.id)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+  },
+  {
+   "i": 196,
+   "score": 0.2,
+   "fired": null,
+   "pred": "elif name == \"%s_BCH_BTC\" % constant.EX_HITBITC:\n    ex = Hitbtc('bchbtc')\n\nThis line of code creates a Hitbtc market for the BCH/BTC pair on the Hitbtc exchange. The Hit"
+  },
+  {
+   "i": 197,
+   "score": 0.41,
+   "fired": null,
+   "pred": "\n    elif self.xsd_types is None:\n        for item in context.iter_children_or_self():\n            if item is None:\n                pass  # '.' shortcut doesn't match document nodes\n            elif context.axis == 'attribute':\n                if"
+  },
+  {
+   "i": 198,
+   "score": 0.23,
+   "fired": null,
+   "pred": "   helpTestData(10, 10);\n    helpTestData(10, 1);\n    helpTestData(10, 2);\n    helpTestData(10, 5);\n    helpTestData(10, 100);\n "
+  },
+  {
+   "i": 199,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\ttextExpander = new IndexBasedTextExpander(expanderIndexReader);\n\t\t}\n\t\tresult.setIndex(index);\n\t\tresult.setTextExpander(textExpander);\n\t\tList<FacetSpecification> facets = new ArrayList<Facet"
+  },
+  {
+   "i": 200,
+   "score": 0.67,
+   "fired": null,
+   "pred": "                   MiPushClient.registerPush(this, new MiPushClient.PushRegisterCallback() {\n                        @Override\n                        public void onSuccess(String deviceToken) {\n                            deviceMiToken = deviceToken;\n                            //Log.e(MYTAG, \"使用"
+  },
+  {
+   "i": 201,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   private final KadConfiguration config;\n    private int attempts;\n\n    public ConnectOperation(KadServer server, KademliaNode localNode, Node bootstrapNode, KadConfiguration config)\n    {\n        this.server = server;\n        this.localNode = localNode;"
+  },
+  {
+   "i": 202,
+   "score": 0.53,
+   "fired": null,
+   "pred": "\n            output.append(tabulate(rows, headers, tablefmt, numalign=numalign,\n                                    stralign=stralign))\n\n    if status:\n        output.append(status)\n\n    return output\n\ndef main():\n    try:\n        cli"
+  },
+  {
+   "i": 203,
+   "score": 0.48,
+   "fired": null,
+   "pred": "```\n    @app.route('/api/words/<token>')\n    @as_json\n    def words_api_route(token):\n        return words_api(wordnik_api, token)\n```\nThis code defines a new route for the API endpoint `/"
+  },
+  {
+   "i": 204,
+   "score": 0.27,
+   "fired": null,
+   "pred": "\t@Inject\n\tprivate Connector connector;\n\t@Inject\n\tprivate ConnectorIssues connectorIssues;\n\n\t@Override\n\tprotected void onCreate(Bundle savedInstanceState) {\n\t\tsuper.onCreate(savedInstanceState);\n\n\t\tctx = this"
+  },
+  {
+   "i": 205,
+   "score": 0.4,
+   "fired": null,
+   "pred": "       self.assertIsInstance(handle, HANDLE)\n\n        # Test that the event is not signaled.\n        self.assertFalse(WaitForSingleObject(handle, 0))\n\n        # Test that the event can be signaled.\n        SetEvent(handle)\n"
+  },
+  {
+   "i": 206,
+   "score": 0.99,
+   "fired": null,
+   "pred": "       this.deployments = new SpringDeployments(restTemplate, root, tasks);\n        this.vms = new SpringVms(restTemplate, root, tasks);\n        this.jobs = new SpringJobs(restTemplate, root, tasks, deployments);\n    }"
+  },
+  {
+   "i": 207,
+   "score": 0.57,
+   "fired": null,
+   "pred": "                   return parserHolder.getParser().parse(roundEnv.getElementsAnnotatedWith(annotation)).stream();\n                })\n                .collect(Collectors.toList());\n        FileManager fileManager = fileManagerFactory.build(roundDescriptor.packageName, originatingElements);"
+  },
+  {
+   "i": 208,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    protected PageParser pageParser;\n\n    protected AtomicInteger threadCount = new AtomicInteger(0);\n\n    protected ExecutorService executorService;\n\n    protected CountDownLatch countDownLatch = new CountDownLatch(1);\n\n    protected Condition condition ="
+  },
+  {
+   "i": 209,
+   "score": 0.99,
+   "fired": null,
+   "pred": "           actionPopupGroup.add(new AddKeyAction(this));\n            actionPopupGroup.add(new AddValueAction(this));\n            actionPopupGroup.add(new DeleteKeyAction(this));\n        }\n\n        PopupHandler.installPopupHandler(editTableView, actionPopup"
+  },
+  {
+   "i": 210,
+   "score": 0.66,
+   "fired": null,
+   "pred": "   private GuiButton addChannel;\n\n    public GuiSettingsChannel(Channel channel) {\n        super(CHANNEL_TITLE);\n        this.channel = channel;\n        this.setDisplayString(channel.getAlias());\n        this.initGUI();\n    }\n\n"
+  },
+  {
+   "i": 211,
+   "score": 0.99,
+   "fired": null,
+   "pred": "               return new BtnQuickNotice();\n            case ConstantStr.FUNC_SCREEN_OFF_CODE:\n                return new BtnScreenOff();\n            case ConstantStr.FUNC_CLEAR_NOTIFICATION_CODE:\n                return new BtnClearAllNotifications();"
+  },
+  {
+   "i": 212,
+   "score": 0.38,
+   "fired": null,
+   "pred": "\n        Section section = toolkit.createSection(form.getForm(), Section.TITLE_DESCRIPTION);\n\nThis creates a new section within the scrolled form. The section will have a title and a description, which are specified as arguments to the createSection() method. The title and description"
+  },
+  {
+   "i": 213,
+   "score": 0.98,
+   "fired": null,
+   "pred": "       type = Type()\n        type.name = \"string\"\n        type.format = TypeFormat(pretty=\"str\", advanced=\"String\")\n        type.item = ObjectString()\n\n        self.assertEqual(\"str\", type.get_sample())\n\n    def test_method_"
+  },
+  {
+   "i": 214,
+   "score": 1.0,
+   "fired": null,
+   "pred": "               new EventCommandHandler<>(RemoveTagCommand.class, RemoveTagEvent::fromCommand, this::queueEvent));\n        commandProcessor.addHandler(\n                new EventCommandHandler<>(CorrectionCommand.class, CorrectionEvent::fromCommand, this::queueEvent));\n        commandProcessor."
+  },
+  {
+   "i": 215,
+   "score": 0.45,
+   "fired": null,
+   "pred": "self._cluster_type = _cluster_type\n\nThis line sets the value of the instance variable `_cluster_type` to the value passed as an argument `_cluster_type`. This variable is used to store the type of the data cluster being added, which can be either 'PHYSICAL'"
+  },
+  {
+   "i": 216,
+   "score": 0.22,
+   "fired": null,
+   "pred": "\n    query = {\n        'api_key': settings.FLICKR_KEY[0],\n        'frob': frob,\n    }\n\n    url = urlunparse(('http', 'flickr.com', 'services/auth/', None, urlencode("
+  },
+  {
+   "i": 217,
+   "score": 0.72,
+   "fired": null,
+   "pred": "\t\t\t\t} catch(FCPException e) {\n\t\t\t\t\tLogger.error(this, \"Caugth FCPException while inserting message\", e);\n\t\t\t\t\treturn false;\n\t\t\t\t}\n\n\t\t\t\tif(fcp"
+  },
+  {
+   "i": 218,
+   "score": 0.67,
+   "fired": null,
+   "pred": "\n      op, arg = condition_bytecode[k][2], condition_bytecode[k][3]\n      cond_stack_size += get_stack_effect(op, arg)[0]\n      k -= 1\n      continue\n      except IndexError:\n        logger.error"
+  },
+  {
+   "i": 219,
+   "score": 0.39,
+   "fired": null,
+   "pred": "   List<DailyExpense> dailyExpenses = new ArrayList<>();\n\n    //UI\n    RecyclerView creditCardsRecyclerView;\n    HorizontalBar horizontalBar;\n    TextView totalExpensesTextView;\n    TextView totalPaymentsTextView;\n    TextView"
+  },
+  {
+   "i": 220,
+   "score": 1.0,
+   "fired": null,
+   "pred": "all_platform_slugs.extend(WEBLATE_SLUGS)\nall_platform_slugs.extend(MEMSOURCE_SLUGS)\n\nclass LanguageAdminForm(forms.ModelForm):\n    \"\"\"\n    Language Admin Form\n    \"\"\"\n    locale_ids"
+  },
+  {
+   "i": 221,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\tprivate void openCustomList(CustomListWithCount customList) {\n\t\tif (customList != null)\n\t\t\tstartActivity(CustomListActivity.start(this, customList._id));\n\t}\n\n\tprivate void openBarcodeSearch() {\n\t\tIntent intent"
+  },
+  {
+   "i": 222,
+   "score": 0.8,
+   "fired": null,
+   "pred": "\n```python\ndef parse(self, ping_result: PingResult) -> PingStats:\n    return self.__parser.parse(ping_result.stdout)\n```\n\nThis function `parse` takes a `PingResult` object as an argument and returns a `"
+  },
+  {
+   "i": 223,
+   "score": 0.54,
+   "fired": null,
+   "pred": "\n        chat = ChatTask.getInstance().getChat(chatId);\n\n        This line of code is used to get the chat from the server if it is not found in the local database. However, it seems that this line of code is not executed in the current implementation. It is not clear why this"
+  },
+  {
+   "i": 224,
+   "score": 0.4,
+   "fired": null,
+   "pred": "\n\tpublic Cubeshaft() {\n\t\tthis.width = 800;\n\t\tthis.height = 600;\n\t\tthis.time = 0;\n\t\tthis.level = new Level(\"level.dat\");\n\t\tthis.player ="
+  },
+  {
+   "i": 225,
+   "score": 0.82,
+   "fired": null,
+   "pred": "account = account_for_facebook_user(fb_user)\n\nThis line of code calls the function account_for_facebook_user() to create an Account object for the Facebook user represented by the fb_user dictionary. The Account object is then returned and assigned to the account variable.\n\n"
+  },
+  {
+   "i": 226,
+   "score": 0.97,
+   "fired": null,
+   "pred": "       assertThat(qe, isStatementOrBatchStatement());\n        assertThat(qe, isPrepared());\n        assertThat(qe, isBatchPrepared());\n        assertThat(qe, isPreparedOrBatchPrepared());\n        assertThat(qe, isCallable());\n        assertThat"
+  },
+  {
+   "i": 227,
+   "score": 0.87,
+   "fired": null,
+   "pred": "   } else if (Utils.getXmlNodeValue(doc, TAG_TOTAL_BYTES) != null) {\n      // TODO: handle this case\n    } else {\n      log(\"server response is: \" + responseTxt, null);\n      successful = false;\n"
+  },
+  {
+   "i": 228,
+   "score": 1.0,
+   "fired": null,
+   "pred": "   merged_assembly_points = merge_assembly_points(assembly_points_by_source=assembly_points_by_sources)\n\n    #######################################\n    #       assembly points conflicts     #\n    #######################################\n    logger.info(\"Computing conflicts between assembly points\")"
+  },
+  {
+   "i": 229,
+   "score": 0.51,
+   "fired": null,
+   "pred": "```\n    api.add_resource(\n        GyroscopeResource,\n        \"/aircraft/sensors/gyroscope\",\n        resource_class_args=(sensors.gyroscope,)\n    )\n```\n\nThis line of code adds a new resource to the"
+  },
+  {
+   "i": 230,
+   "score": 0.31,
+   "fired": null,
+   "pred": "\n        embed = Embeds.make_embed(header=\"Clembot Configuration\", header_icon=Icons.CONFIGURATION,\n                        fields={ key.capitalize():value for key, value in config.items()}, msg_color=discord.Color.blue(),\n"
+  },
+  {
+   "i": 231,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\t\t\tgd.levelsManager.downloadLevel(level, new Callback() {\n\t\t\t\t\t\t@Override\n\t\t\t\t\t\tpublic void onDone(Object... objects) {\n\t\t\t\t\t\t\tlong id = (long) objects[0"
+  },
+  {
+   "i": 232,
+   "score": 0.49,
+   "fired": null,
+   "pred": "   private WeeklyCaptionProvider<ITEM> weeklyCaptionProvider;\n\n    /**\n     * The currently selected date range.\n     */\n    private CalendarDateRange selectedDateRange;\n\n    /**\n     * The currently selected item.\n     */\n    private ITEM selected"
+  },
+  {
+   "i": 233,
+   "score": 0.99,
+   "fired": null,
+   "pred": "       this.vms = new SpringVms(restTemplate, root, tasks);\n    }\n\n    @Override\n    public Observable<DirectorInfo> info() {\n        return info.info();\n    }\n\n    @Override\n    public Observable<List<ReleaseSummary>> list"
+  },
+  {
+   "i": 234,
+   "score": 0.7,
+   "fired": null,
+   "pred": "   VerifierProvider rsaLocator = new DefaultPublicKeyLocator(\n        new IdentityServerDescriptorProvider(),\n        new JsonServerInfo.JsonServerInfoResolver() {\n          @Override\n          public JsonServerInfo resolve(URI serverDescriptor) {\n            JsonObject json = JsonParser.parse"
+  },
+  {
+   "i": 235,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    protected EasyOnItemChildTouchListener easyOnItemChildTouchListener;\n    protected EasyOnItemChildCheckChangeListener easyOnItemChildCheckChangeListener;\n    protected EasyOnViewAttachedToWindowListener easyOnViewAttachedToWindowListener;\n    protected EasyOnViewDetachedFromWindow"
+  },
+  {
+   "i": 236,
+   "score": 0.97,
+   "fired": null,
+   "pred": "               } catch (FilesNotFoundException e) {\n                    // This is expected\n                }\n\n                client.deleteObject(containerName, fileName);\n            }\n\n            client.deleteContainer(containerName);\n\t\t} catch (Exception e) {\n\t\t\t"
+  },
+  {
+   "i": 237,
+   "score": 0.92,
+   "fired": null,
+   "pred": "                   TrackHistoryEntry newEntry = new TrackHistoryEntry();\n                    newEntry.stationUuid = liveInfo.getStationUuid();\n                    newEntry.stationIconUrl = liveInfo.getStationIconUrl();\n                    newEntry.title = liveInfo.getTitle();\n"
+  },
+  {
+   "i": 238,
+   "score": 0.81,
+   "fired": null,
+   "pred": "ProjectsFragmentListener {\n\n    public static final String TAG = \"MainActivity\";\n\n    @ViewById(R.id.drawer_layout)\n    DrawerLayout drawerLayout;\n\n    @ViewById(R.id.nav_drawer)\n    ListView navDrawer"
+  },
+  {
+   "i": 239,
+   "score": 0.52,
+   "fired": null,
+   "pred": "\n                        Intent intent = new Intent(mContext, DimensionActivity.class);\n\nThis line of code creates a new Intent object with the class of DimensionActivity.class, which is an activity that displays information about the device's screen dimensions. The intent is used to start the activ"
+  },
+  {
+   "i": 240,
+   "score": 0.46,
+   "fired": null,
+   "pred": "\n    convert_configs = load_convert_config(\n        logger, ctx.obj[Context.CONVERT_CONFIG], subcommand=\"url\"\n    )\n\n    max_workers = ctx.obj.get(Context.MAX_WORKERS)\n    con, is_create_"
+  },
+  {
+   "i": 241,
+   "score": 0.32,
+   "fired": null,
+   "pred": "class Playlist(PlexPartialObject, Playable, ArtMixin, PosterMixin, SmartFilterMixin):\n    \"\"\" Represents a single Playlist.\n\n        Attributes:\n            TAG (str): 'Playlist'\n            TYPE (str): 'playlist'\n"
+  },
+  {
+   "i": 242,
+   "score": 0.6,
+   "fired": null,
+   "pred": "       self.assertEqual(\n            _environment_to_string({u\"a\": u\"b\", 1: u\"c\"}),\n            u\"a=b\\01=c\\0\\0\")\n\n    def test_type_check_for_environment_value(self"
+  },
+  {
+   "i": 243,
+   "score": 0.43,
+   "fired": null,
+   "pred": "\n    if not cmd.WantPager and gopts.pager:\n      cmd.pager = RunPager()\n    elif cmd.WantPager and not gopts.no_pager:\n      cmd.pager = RunPager()\n    else:\n     "
+  },
+  {
+   "i": 244,
+   "score": 0.49,
+   "fired": null,
+   "pred": "               // 执行前的监听器\n                for (RunnerTaskListener listener : runnerListenerList) {\n                    listener.onPreExecute(taskData);\n                }\n                // 执行后的监听器\n                for (RunnerTaskListener listener :"
+  },
+  {
+   "i": 245,
+   "score": 0.5,
+   "fired": null,
+   "pred": "       entry = Entry.create(\"http://example.com\")\n        await r.after_headers(entry)\n        self.assertIsNone(entry.result.exception)\n\n    @async_test()\n    async def test_reject_status_code(self):\n        r ="
+  },
+  {
+   "i": 246,
+   "score": 0.49,
+   "fired": null,
+   "pred": "\n        //保存用户数据\n        saveUserData(stuXH, stuName);\n\n        //保存成绩查询页面的url\n        saveScoreUrl(utils.parseSelectYearList());\n\n        //保存课程表页面的"
+  },
+  {
+   "i": 247,
+   "score": 0.86,
+   "fired": null,
+   "pred": "\n```python\nQdisc.attach(self.__con)\nQdisc.create()\n```\n\nThis line attaches the `Qdisc` model to the database connection and creates the table if it does not exist. This allows us to store the parsed Qdisc entries in"
+  },
+  {
+   "i": 248,
+   "score": 0.76,
+   "fired": null,
+   "pred": "       except AttributeError:\n            inv = []\n        state[\"inventory\"] = [mudobj_ref(i) for i in inv]\n\n    def add_location_property(self, state: Dict[str, Any], obj: MudObject) -> None:\n       "
+  },
+  {
+   "i": 249,
+   "score": 0.43,
+   "fired": null,
+   "pred": "\n    return visitCheckForBoolean(new VisitCheckOp4(n), query);\n\nThis line of code calls the `visitCheckForBoolean` method with a new instance of `VisitCheckOp4` and the `query` parameter. The `VisitCheckOp4` class is a sub"
+  },
+  {
+   "i": 250,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\tthis.schemaValidator = new SchemaValidatorImpl();\n\t\tthis.cleaningFolder = false;\n\t}\n\n\tpublic ParameterizedGenerationService(boolean cleaningFolder) {\n\t\tthis();\n\t\tthis.cleaningFolder = cleaningFolder;\n\t}\n\n\tpublic"
+  },
+  {
+   "i": 251,
+   "score": 0.24,
+   "fired": null,
+   "pred": "decoder = new UnicodeDecoder();\n\nThis line of code creates a new instance of the UnicodeDecoder class, which is a class that implements the DataDecoder interface. The UnicodeDecoder class is responsible for decoding the byte array data of a znode into a string that can be printed to the output"
+  },
+  {
+   "i": 252,
+   "score": 0.4,
+   "fired": null,
+   "pred": "\n    self.listener.launch_collector()\n\nThis line launches the PacketListener thread, which is responsible for\ncapturing packets from the network and passing them to the FlowManager.\n\nThe PacketListener thread is launched in a separate process, because\notherwise the kernel"
+  },
+  {
+   "i": 253,
+   "score": 0.86,
+   "fired": null,
+   "pred": "       MovieCursor movieCursorById = new MovieCursor(cursorById);\n        Movie movieById = movieCursorById.getMovie();\n        assertEquals(movieRowId, movieById.getId());\n        assertEquals(DataTestUtilities.MOVIE_MOVIEDB_ID, movieById."
+  },
+  {
+   "i": 254,
+   "score": 0.98,
+   "fired": null,
+   "pred": "   DocumentDialog(self, DevisAccueilModifications(self.inscrit, self.current_cotisation[0])).ShowModal()\n\nThis line of code creates a new instance of the DevisAccueilModifications class, passing the inscrit and the start date"
+  },
+  {
+   "i": 255,
+   "score": 0.74,
+   "fired": null,
+   "pred": "       self.assertEqual(node_children(self.elem), [self.elem.find('child1'),\n                                                    self.elem.find('child2')])\n\n    def test_node_kind_function(self):\n        self.assertEqual(node_kind(self."
+  },
+  {
+   "i": 256,
+   "score": 0.39,
+   "fired": null,
+   "pred": "\n\t\tsetContentView(R.layout.main);\n\n\t\tmapView = (MapView) findViewById(R.id.mapView);\n\t\tmapView.setBuiltInZoomControls(true);\n\t\tmapView.setStreetView(true);\n\t"
+  },
+  {
+   "i": 257,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                   mushroom = new MushroomBlue(world, new Vector2(Mushroom.DEF_SIZE, Mushroom.DEF_SIZE), new Vector3(position));\n                    break;\n                case Item.TYPE_MUSHROOM_GHOST:\n                    mush"
+  },
+  {
+   "i": 258,
+   "score": 0.26,
+   "fired": null,
+   "pred": "class Cisco2960Switch(BaseCiscoSwitchCore):\n    def __init__(self, name, *args, **kwargs):\n        super(Cisco2960Switch, self).__init__(*args, **kwargs)\n        self.switch_configuration.name ="
+  },
+  {
+   "i": 259,
+   "score": 0.43,
+   "fired": null,
+   "pred": "\nconfig = selectOutputConfig('normal_rate')\n\nconfig = selectOutputConfig('high_rate')\n\nconfig = selectOutputConfig('custom_rate')\n\nconfig = selectOutputConfig('custom_rate_1')\n\nconfig = selectOutputConfig('custom_rate_2')\n"
+  },
+  {
+   "i": 260,
+   "score": 0.99,
+   "fired": null,
+   "pred": "       return RespostaConsultarUltimaSessaoFiscal.analisar(retorno)\n\n    def ativar_sat(self, tipo_certificado, cnpj, codigo_uf):\n        \"\"\"Sobrepõe :meth:`"
+  },
+  {
+   "i": 261,
+   "score": 0.47,
+   "fired": null,
+   "pred": "\n    ax = eqdataplot(calculate_dict, datasets, ax=ax, plot_kwargs=dataplot_kwargs)\n\nThis line of code is using the `eqdataplot` function to plot the data samples from the `calculate_dict` against the calculated values from"
+  },
+  {
+   "i": 262,
+   "score": 0.96,
+   "fired": null,
+   "pred": "\napi.add_resource(ForcesResource, \"/fdm/forces\",\n                     resource_class_args=(fdm.fdmexec,))\n\nThis line of code adds a new resource to the API object. The resource is\nthe ForcesResource class, which returns the forces that"
+  },
+  {
+   "i": 263,
+   "score": 0.4,
+   "fired": null,
+   "pred": "\n    def __init__(self, corpus: Corpus, num_jobs: int, output_directory: str, **kwargs):\n        super().__init__(**kwargs)\n        self.corpus = corpus\n        self.num_jobs = num_jobs\n       "
+  },
+  {
+   "i": 264,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   private CameraSource mCameraSource;\n\n    private CameraSourcePreview mPreview;\n    private GraphicOverlay mGraphicOverlay;\n    private TextRecognizer mTextRecognizer;\n    private boolean mIsFlashOn = false;\n    private boolean mIsAutoFocusOn ="
+  },
+  {
+   "i": 265,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n\tpublic final NetUtil net = new NetUtil();\n\tpublic final StringUtil str = new StringUtil();\n\tpublic final TimeUtil time = new TimeUtil();\n\n\tpublic static Util getInstance() {\n\t\treturn instance;\n\t}\n\n}"
+  },
+  {
+   "i": 266,
+   "score": 0.63,
+   "fired": null,
+   "pred": "       MongoConfiguration mongoConfiguration = MongoConfiguration.getInstance(project);\n        return mongoConfiguration.getServerConfigurations();\n    }\n\n    private Tree createTree() {\n        Tree tree = new Tree();\n        tree.setRootVisible(false);\n        tree.setSh"
+  },
+  {
+   "i": 267,
+   "score": 0.54,
+   "fired": null,
+   "pred": "\t\t// Header with H1 and Input\n\t\tFluent header = container.H1(\"todomvc\").Input(\"new-todo\").classs(\"new-todo\");\n\t\theader.click(e -> {\n\t\t\tString text = header.Input().val();"
+  },
+  {
+   "i": 268,
+   "score": 0.33,
+   "fired": null,
+   "pred": "               if(CROP_ASPECT_RATIO == -1) {\n                    cropImage(output);\n                }\n                else {\n                    cropImage(output,CROP_ASPECT_RATIO);\n                }\n            }\n        });\n"
+  },
+  {
+   "i": 269,
+   "score": 0.14,
+   "fired": null,
+   "pred": "\n    @Override\n    public void onCreate(Bundle savedInstanceState) {\n        super.onCreate(savedInstanceState);\n        setHasOptionsMenu(true);\n        mActivity = (MainActivity) getActivity();\n        mAdapter = new SongListAdapter(mActivity);\n       "
+  },
+  {
+   "i": 270,
+   "score": 0.81,
+   "fired": null,
+   "pred": "\n    validate_key_condition(query_on, key)\n\n# This line should not raise an exception\n\n\n@pytest.mark.parametrize(\"model, index\", all_permutations)\ndef test_single_hash_key_failure(model, index):"
+  },
+  {
+   "i": 271,
+   "score": 0.99,
+   "fired": null,
+   "pred": "           GCActivitySet gcActivitySet,\n            GCActivity gcActivity) {\n        locker.doWhileLocked(new Runnable() {\n\n            public void run() {\n                dataset.add(gcActivity);\n                dataset.datasetChanged();\n            }\n       "
+  },
+  {
+   "i": 272,
+   "score": 0.86,
+   "fired": null,
+   "pred": "\n    '/properties':                        RestAppPropertys,\n\nThis line of code is missing in the given code. It should be added to define the endpoint for handling multiple application properties. The corrected code should look like this:\n\nfloranet/web/rest/system.py\nclass"
+  },
+  {
+   "i": 273,
+   "score": 0.48,
+   "fired": null,
+   "pred": "\n        self._tree_view = tree_view\n        self._settings_ini = settings_ini\n        self._settings_dialog = ProjectSettingsDialog(self._settings_ini, self._directory, self._settings_ini.get('GENERAL', 'LOG_DIRECTORY'), self._settings"
+  },
+  {
+   "i": 274,
+   "score": 0.11,
+   "fired": null,
+   "pred": "   group.add_argument(\n        \"--reordering\",\n        dest=\"reordering_rate\",\n        default=0,\n        help=\"\"\"packet reordering rate [%%]. the valid range is from {:d} to {:d}.\n        packet reordering means"
+  },
+  {
+   "i": 275,
+   "score": 0.43,
+   "fired": null,
+   "pred": "   private final static Color BACKGROUND_COLOR = Color.of(0x222222);\n\n    private final static Color SELECTED_COLOR = Color.of(0x444444);\n\n    private final static Color HIGHLIGHT_COLOR"
+  },
+  {
+   "i": 276,
+   "score": 0.96,
+   "fired": null,
+   "pred": "\n        void dateClick(Date date);\n    }\n\n    /**\n     * Listener interface for listening to event move items\n     */\n    public interface ItemMovedListener {\n        /**\n         * Triggered when an item was moved\n         *\n         * @param item\n"
+  },
+  {
+   "i": 277,
+   "score": 0.41,
+   "fired": null,
+   "pred": "self._db_type = db_type\n\nWhat is the purpose of this line of code?\n\nThis line of code sets the value of the `_db_type` attribute of the `DbOpenMessage` object to the value of the `db_type` parameter that was passed to the `"
+  },
+  {
+   "i": 278,
+   "score": 0.38,
+   "fired": null,
+   "pred": "           client.getBaseClient().upgrade(transport);\n            break;\n        }\n\n        case CONNECT: {\n            client.getBaseClient().schedulePingTimeout();\n            Namespace namespace = namespacesHub.get(packet.getNsp());\n            namespace.on"
+  },
+  {
+   "i": 279,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   private List<StarItem> starItemList = new ArrayList<StarItem>();\n\n    private CommitItemAdapter commitItemAdapter;\n    private List<CommitItem> commitItemList = new ArrayList<CommitItem>();\n\n    private ContentItemAdapter contentItemAdapter;\n    private List<ContentItem"
+  },
+  {
+   "i": 280,
+   "score": 0.8,
+   "fired": null,
+   "pred": "\t\tGenerator generator = setGenerator(pipeline.getIn2Out());\n\t\tPostprocessor[] postprocessors = setPostProcessors(pipeline.getPostProcessing());\n\t\tGenerationService generationService = new GenerationService(preprocessors, generator, postprocessors);\n\t\treturn generationService"
+  },
+  {
+   "i": 281,
+   "score": 0.77,
+   "fired": null,
+   "pred": "   PCollection<GCPProject> projects = pipeline.apply(\n        \"Read projects\", new LiveProjectSource(org));\n\n    // Convert projects to GCPResourceState objects.\n    PCollection<KV<GCPResource, GCPResourceState>> projectStates =\n        projects."
+  },
+  {
+   "i": 282,
+   "score": 0.35,
+   "fired": null,
+   "pred": "\n    return MyModel\n\n\ndef test_session_wrapper():\n    session = SessionWrapper()\n    assert session.dynamodb is None\n    assert session.dynamodbstreams is None\n\n\ndef test_clear_cache():\n    session = SessionWrapper()\n"
+  },
+  {
+   "i": 283,
+   "score": 0.84,
+   "fired": null,
+   "pred": "self._def_reader = MeanPoolReadDefinitions(def_num_input_words, emb_def_dim, dim, vocab)\n\nReplace it with:\nself._def_reader = MeanPoolReadDefinitions(def_num_input_words, emb_def_dim,"
+  },
+  {
+   "i": 284,
+   "score": 0.41,
+   "fired": null,
+   "pred": "   private boolean _isConnected;\n\n    public ChatManager(ChatManagerCallback delegate)\n    {\n        _delegate = delegate;\n    }\n\n    public void start()\n    {\n        synchronized (_lockObject)\n        {\n            if (_isConnected)\n            {"
+  },
+  {
+   "i": 285,
+   "score": 0.57,
+   "fired": null,
+   "pred": "   private int videoQuality;\n\n    @Override\n    protected void onCreate(Bundle savedInstanceState) {\n        super.onCreate(savedInstanceState);\n        setContentView(R.layout.activity_video_pick);\n        Toolbar toolbar = (Toolbar) findViewById"
+  },
+  {
+   "i": 286,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   RotateInDownRight(RotateInDownRight.class),\n    RotateInUpLeft(RotateInUpLeft.class),\n    RotateInUpRight(RotateInUpRight.class),\n    RotateOut(RotateOut.class),\n    RotateOut"
+  },
+  {
+   "i": 287,
+   "score": 0.4,
+   "fired": null,
+   "pred": "\n    def get_form_class(self):\n        if self.object:\n            return UserChangeForm\n        else:\n            return UserCreationForm\n\n    def get_context_data(self, **kwargs):\n        context = super(UserBase, self).get_context_"
+  },
+  {
+   "i": 288,
+   "score": 0.95,
+   "fired": null,
+   "pred": "   public static Fog convert(FogDescriptor descriptor) {\n        Fog fog = new Fog();\n        fog.density = descriptor.density;\n        fog.gradient = descriptor.gradient;\n        fog.color = descriptor.color;\n        return fog;\n    }\n"
+  },
+  {
+   "i": 289,
+   "score": 0.56,
+   "fired": null,
+   "pred": "\tpublic void close()\n\t{\n\t\tif(this.handle != null)\n\t\t{\n\t\t\tthis.handle.close();\n\t\t\tthis.handle = null;\n\t\t\tall_open_handles.remove(this);\n\t\t}\n\t"
+  },
+  {
+   "i": 290,
+   "score": 0.78,
+   "fired": null,
+   "pred": "\n    ActorInfoComponent plusActorInfoComponent();\n\n    ActorMoviesComponent plusActorMoviesComponent();\n\n    ActorDetailsComponent plusActorDetailsComponent();\n}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+  },
+  {
+   "i": 291,
+   "score": 0.05,
+   "fired": null,
+   "pred": "\n\t\t\t// TODO: Add your code here\n\t}\n\n\t/**\n\t * Running the benchmark\n\t *\n\t * @return the result of the benchmark\n\t * @throws SocketViewException\n\t *             exception if socket communication fails\n\t */\n\tpublic Ben"
+  },
+  {
+   "i": 292,
+   "score": 0.28,
+   "fired": null,
+   "pred": "class DashboardView(SuccessMessageMixin, TemplateView):\n    \"\"\"\n    Dashboard View\n    \"\"\"\n    template_name = 'dashboard/dashboard.html'\n\n    def get_context_data(self, **kwargs):\n        context = super().get_context_data("
+  },
+  {
+   "i": 293,
+   "score": 0.69,
+   "fired": null,
+   "pred": "\t\t\tEndpoint endpoint = serviceDiscoveryInfo.getMoreSuitableEndpoint(endpointType);\n\t\t\tif (endpoint == null) {\n\t\t\t\tthrow new APIWrapperException(Error.NOT_SUITABLE_ENDPOINT_FOUND,\n\t\t\t\t\t\t"
+  },
+  {
+   "i": 294,
+   "score": 0.5,
+   "fired": null,
+   "pred": "```\nif request.method == \"POST\":\n    form = PlanillaDeRelevamientoForm(request.POST, user=user)\n    if form.is_valid():\n        planilla = form.save()\n        planilla.relevadores.add(request.user."
+  },
+  {
+   "i": 295,
+   "score": 0.41,
+   "fired": null,
+   "pred": "self._cstr = root\n\nThis line sets the internal representation of the constraint to the root node of the AST. This is used to compare constraints or generate SMT clauses.\n\nThe root node of the AST is the final expression that represents the constraint. In the case of a comparison operator"
+  },
+  {
+   "i": 296,
+   "score": 0.99,
+   "fired": null,
+   "pred": "\n  private ActionSupportHandler<RedirectAction>      redirectActionSupportHandler      = new ActionSupportHandler<RedirectAction>(RedirectAction.class);\n\n  private ActionSupportHandler<CallAction>           callActionSupportHandler           = new ActionSupportHandler<CallAction>(CallAction.class);\n"
+  },
+  {
+   "i": 297,
+   "score": 0.04,
+   "fired": null,
+   "pred": "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+  },
+  {
+   "i": 298,
+   "score": 0.26,
+   "fired": null,
+   "pred": "def test_folding():\n    \"\"\"FP Folding\"\"\"\n    # Upper bound\n    assert_array_equal(fold([MAX_HASH_VALUE], 1024), [1023])\n    assert_array_equal(fold([MAX_HASH_VALUE],"
+  },
+  {
+   "i": 299,
+   "score": 0.2,
+   "fired": null,
+   "pred": "\n    else:\n        if UNICODE_DIGIT_PATTERN.search(fmt_token) is None:\n            if any(not x.isalpha() and not x.isdigit() for x in fmt_token):\n                result = str(value)"
+  },
+  {
+   "i": 300,
+   "score": 0.58,
+   "fired": null,
+   "pred": "\t\t\tif model_item is None:\n\t\t\t\treturn default_flags\n\t\t\telif model_item == self._root_item:\n\t\t\t\treturn default_flags\n\t\t\telif model_item.is_editable:\n\t\t\t\treturn default"
+  },
+  {
+   "i": 301,
+   "score": 0.33,
+   "fired": null,
+   "pred": "\n        response = Hydrator(version1, versions, []).hydrate_object(object_dto, object1)\n        response = Hydrator(version2, versions, []).hydrate_object(object_dto, object2)\n        response = Hydr"
+  },
+  {
+   "i": 302,
+   "score": 0.38,
+   "fired": null,
+   "pred": "\n          FASTDecoder decoder = DispatchLoader.loadDispatchReader(catBytes, PipeBundle.buildRingBuffers(new Pipe(new PipeConfig((byte)15, (byte)7, catBytes)).initBuffers()));\n\n          ThreadPoolExecutor executorService"
+  },
+  {
+   "i": 303,
+   "score": 0.96,
+   "fired": null,
+   "pred": "```\n  to_map_and_back(AFO, AmplitudeSine(AmplitudeBase.UNITS_AMPLITUDE, 0.5, 0.1, 1.))\n```\nThis line of code tests the `AmplitudeS"
+  },
+  {
+   "i": 304,
+   "score": 0.87,
+   "fired": null,
+   "pred": "               hasJsonPath(\"hits.total\", equalTo(records.size())));\n\n        // check if all fields are present\n        for (SourceRecord record : records) {\n            String query = \"http://localhost:9200/\" + mapping.getIndex() + \"/\""
+  },
+  {
+   "i": 305,
+   "score": 0.26,
+   "fired": null,
+   "pred": "class ECDSAV4(PubKeyV4):\n    __ver__ = 4\n\n    @sdproperty\n    def created(self):\n        return self._created\n\n    @created.register(datetime)\n    def created_datetime(self, val):\n        self._"
+  },
+  {
+   "i": 306,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\tJPEParserManager.getInstance().registerJPEParser(new XMLJPEParser());\n\n\t\tGeoJSONWriter writer = new GeoJSONWriter();\n\t\tGeoJSONWriter.setInstance(writer);\n\t}\n\n\t/**\n\t * Registers the request services"
+  },
+  {
+   "i": 307,
+   "score": 0.44,
+   "fired": null,
+   "pred": "                       res = getResults(context);\n                    } catch (IOException | SQLException e) {\n                        addContextMessage(context, true, e.getMessage());\n                        context.<List<Throwable>>get(ContextKeys.THROWABLES).add(e);\n                       "
+  },
+  {
+   "i": 308,
+   "score": 0.88,
+   "fired": null,
+   "pred": "url(r'^users/$', users_list, name='users-list'),\n\n    url(r'^users/new/$', new_user, name='new_user'),\n    url(r'^users/(?P<pk>\\d+)/edit/$', edit_user"
+  },
+  {
+   "i": 309,
+   "score": 0.63,
+   "fired": null,
+   "pred": "                           startMixedActivity();\n                        }\n                    }\n                });\n                dialogFragment.show(getFragmentManager(), \"new_play_session\");\n            }\n        }\n    }\n\n    private void startLearnActivity() {\n        if (stack"
+  },
+  {
+   "i": 310,
+   "score": 0.9,
+   "fired": null,
+   "pred": "   private DropDownMenu dropDownMenu;\n    private DropMenuAdapter dropMenuAdapter;\n    private List<FilterType> filterTypeList;\n    private HashMap<String, Object> mapValue;\n    private CookBookAdapter cookBookAdapter;\n    private int page=0;\n    private"
+  },
+  {
+   "i": 311,
+   "score": 0.38,
+   "fired": null,
+   "pred": "```python\nobj.blockShape = BlockShape(obj)\n```\n\nThis line of code creates a new instance of the `BlockShape` class, passing the `RenderableBlock` object as an argument. The `BlockShape` class is responsible for defining the visual appearance and layout of the"
+  },
+  {
+   "i": 312,
+   "score": 0.48,
+   "fired": null,
+   "pred": "\n        f = XDA(XorDiff(d1), XorDiff(d2))\n        beta = XorDiff(d3)\n        i, j = self._find_preimage(f, beta)\n        if i is not None:\n            assert f.eval("
+  },
+  {
+   "i": 313,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\tpublic abstract Node transformMultiAlternation(MultiAlternationNode node, List<Node> newChildren);\n\t}\n\t\n\tprivate static Node getTransform(Node node, NodeTransformer transformer) {\n\t\tif(node instanceof ConstantNode) {\n\t\t\treturn"
+  },
+  {
+   "i": 314,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\tcommands.add(new CommandList());\n\n\t\t// Register the commands\n\t\tfor (BaseCommand command : commands) {\n\t\t\tgetCommand(command.getAliases().get(0)).setExecutor(command);\n\t\t}\n\n\t\t// Register the listeners"
+  },
+  {
+   "i": 315,
+   "score": 0.56,
+   "fired": null,
+   "pred": "       Challenge challenge = new Challenge(challengeData);\n        connection.getSASLMechanism().handleChallenge(challenge);\n    }\n\n    private void parseSuccess(Element doc) {\n        connection.getSASLMechanism().handleSuccess();\n"
+  },
+  {
+   "i": 316,
+   "score": 0.3,
+   "fired": null,
+   "pred": "class TestCryptographicPrimitives(unittest.TestCase):\n    def test_chaskey(self):\n        test_search_ch_skch(ChaskeyPi, XorDiff, 1, \"z3\", 8, DerMode.Default, ChSearchMode."
+  },
+  {
+   "i": 317,
+   "score": 0.59,
+   "fired": null,
+   "pred": "   private FastScroller mFastScroller;\n\n    private SongListAdapter mAdapter;\n\n    private List<Song> mSongList;\n\n    private int mSortOrder;\n\n    private boolean mShowToolbar;\n\n    private boolean mShowFastScroller;\n"
+  },
+  {
+   "i": 318,
+   "score": 0.31,
+   "fired": null,
+   "pred": "           effect.init(mSpectaculumView.getWidth(), mSpectaculumView.getHeight());\n        }\n        mSelectedEffect = effect;\n        mSelectedEffect.addListener(this);\n        mSpectaculumView.selectEffect(index);\n\n       "
+  },
+  {
+   "i": 319,
+   "score": 0.29,
+   "fired": null,
+   "pred": "\n    constructorList = [\n        Bit('EBT', ReprName='EPS Bearer Type', Pt=0, BitLen=4, Repr='hum'),\n        Bit('PD', ReprName='Protocol Discriminator', Pt=2, BitLen=4,\n"
+  },
+  {
+   "i": 320,
+   "score": 0.48,
+   "fired": null,
+   "pred": "           mSongListAdapter.load();\n        }\n    };\n\n    public static ArtistFragment newInstance(Artist artist) {\n        ArtistFragment fragment = new ArtistFragment();\n        Bundle args = new Bundle();\n        args.putLong(PARAM_ARTIST_ID"
+  },
+  {
+   "i": 321,
+   "score": 0.0,
+   "fired": null,
+   "pred": "=====================\n\n    def _load_corpus_from_source_mp(self) -> None:\n        \"\"\"\n        Load a corpus with multiprocessing\n        \"\"\"\n        begin_time = time.time()\n        sanitize_function = None\n        if hasattr"
+  },
+  {
+   "i": 322,
+   "score": 0.02,
+   "fired": null,
+   "pred": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+  },
+  {
+   "i": 323,
+   "score": 0.27,
+   "fired": null,
+   "pred": "\n    @GET(\"api-info\")\n    Observable<ApiStatus> apiStatus(@Query(Constants.KEY) String apiKey);\n\n    /**\n     * Returns the HTTP headers that were sent with the last request.\n     *\n     * @param apiKey account api key\n     */"
+  },
+  {
+   "i": 324,
+   "score": 0.8,
+   "fired": null,
+   "pred": "   public void visit(VmPropertiesLogMessage message) {\n      vmProperties = Optional.of(message.properties);\n    }\n\n    @OverrideNext line of code:\n    public void visit(VmOptionLogMessage message) {\n      vmOptionsBuilder.put(message.name"
+  },
+  {
+   "i": 325,
+   "score": 0.68,
+   "fired": null,
+   "pred": "   assert almost_eq(erb(\"glasberg_moore\", freq), bandwidth)\n\nclass TestGammatoneERBConstants(object):\n\n  @p(\"eta\", [4, 5, 6])\n  def test_gammatone_erb"
+  },
+  {
+   "i": 326,
+   "score": 0.81,
+   "fired": null,
+   "pred": "\n    return Sequence(seq)\n\n\ndef read_sequence_item(fp, is_implicit_VR, is_little_endian, encoding, offset=0):\n    \"\"\"Read and return a single dataset in a Sequence\"\"\"\n\n    # Read the item tag\n"
+  },
+  {
+   "i": 327,
+   "score": 0.13,
+   "fired": null,
+   "pred": "   try {\n      final T expressionContext = proxyBuilder.build();\n      CoordinatesWalker walker = new BaseCoordinatesWalker(document) {\n        @Override\n        protected void onParagraph(ParagraphCoordinates paragraphCoordinates) {\n          runCommentProcessors(paragraphCoord"
+  },
+  {
+   "i": 328,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   protected AbstractRavelryGetRequest<PatternsResult> getRequest(int page) {\n        return new SearchPatternsRequest(getActivity().getApplication(), prefs, searchCriteria, page, PAGE_SIZE);\n    }\n\n    @Override\n    protected IRavelryActivity getR"
+  },
+  {
+   "i": 329,
+   "score": 0.53,
+   "fired": null,
+   "pred": "class NotationData(Signature):\n    __typeid__ = 0x14\n\n    @sdproperty\n    def flags(self):\n        return self._flags\n\n    @flags.register(list)\n    def flags_list(self, val):\n        self._flags"
+  },
+  {
+   "i": 330,
+   "score": 0.4,
+   "fired": null,
+   "pred": "\n        for lm in lexmsgs:\n            serverMsg = copy(lm)\n            self.addMessage(lm, self.chum)\n\nThis line of code is used to add the message to the chat window, but it is being called twice. The first time it is called"
+  },
+  {
+   "i": 331,
+   "score": 0.27,
+   "fired": null,
+   "pred": "\ndef check_args(args, fn_type, env):\n    for arg, arg_type in zip(args, fn_type.__args__):\n        check_arg(arg, arg_type, env)\n\n    if isinstance(fn_type.__result__, Option):\n       "
+  },
+  {
+   "i": 332,
+   "score": 0.43,
+   "fired": null,
+   "pred": "\n@constructor('gMonthDay')\ndef cast\\_gregorian\\_month\\_day\\_type(self, value):\n    if isinstance(value, GregorianMonthDay):\n        return value\n\n    try:\n        if isinstance(value, UntypedAtomic):\n           "
+  },
+  {
+   "i": 333,
+   "score": 0.62,
+   "fired": null,
+   "pred": "\n    if not symmetry_filter(dbf, configuration, symmetry):\n        return {}\n\nThis line checks if the given configuration is symmetrically equivalent to any phase in the database. If it is not, the function returns an empty dictionary, indicating that no parameters will be found. This is because the"
+  },
+  {
+   "i": 334,
+   "score": 0.84,
+   "fired": null,
+   "pred": "\n    private void pausePlayerAndSHowVpaid(PlayerUIController controller, PlayerAdLogicController componentController, FsmPlayer fsmPlayer, AdMediaModel adMedia) {\n\n        if (controller == null || componentController == null || fsmPlayer == null || adMedia == null)"
+  },
+  {
+   "i": 335,
+   "score": 0.16,
+   "fired": null,
+   "pred": "\nif(type == 6 || type == 0) {\n\nThis line of code checks if the value of the variable `type` is either 6 or 0. If it is, the code inside the if block will be executed.\n\nIn this case, the if block will be executed"
+  },
+  {
+   "i": 336,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    Call<Suggestions> getSuggestions(@QueryMap Map<String, String> serviceIds,\n                                      @Query(\"q\") @NonNull String query);\n\n    /**\n     * Returns the set of gifs uploaded by the current user\n     *\n     * @"
+  },
+  {
+   "i": 337,
+   "score": 0.55,
+   "fired": null,
+   "pred": "\n    def stream(self, model, position):\n        # noinspection PyUnresolvedReferences\n        \"\"\"Create a :class:`~bloop.stream.Stream` that provides approximate chronological ordering.\n\n        .. code-block:: pycon\n\n            # Create a user so we"
+  },
+  {
+   "i": 338,
+   "score": 0.52,
+   "fired": null,
+   "pred": "\n        self.plot_confusion_matrix(confusion_matrix, data_set.label_map.values(),\n                                   title=\"Confusion matrix for {}\".format(parsed_args.input.name))\n\nThis line of code is calling the `plot_confusion_matrix"
+  },
+  {
+   "i": 339,
+   "score": 0.67,
+   "fired": null,
+   "pred": "\tprivate SubmissionServices submissionServices;\n\t@Resource\n\tprivate CategoryServices categoryServices;\n\t@Resource\n\tprivate ChallengeServices challengeServices;\n\t@Resource\n\tprivate CountryServices countryServices;\n\t@Resource\n\tprivate BannedIpServices bannedIpServices;\n\t\n\t/**"
+  },
+  {
+   "i": 340,
+   "score": 0.47,
+   "fired": null,
+   "pred": "\n    def __getattr__(self, name):\n        if name in self.registry:\n            return self.registry[name]\n        else:\n            raise AttributeError(\n                'Graph has no attribute \\'{}\\''.format(name))\n\nI would like to add"
+  },
+  {
+   "i": 341,
+   "score": 0.0,
+   "fired": null,
+   "pred": "===================\n\n    @scoped_subgraph\n    def decoder(self) -> FeedPreviousRNN:\n        \"\"\"\n        Creates the decoder RNN.\n\n        The decoder RNN receives the decoder input sequences as input, and is initialized with zero initial states. The"
+  },
+  {
+   "i": 342,
+   "score": 0.41,
+   "fired": null,
+   "pred": "all_platform_slugs = [slug for slug in ZANATA_SLUGS + TRANSIFEX_SLUGS + WEBLATE_SLUGS + DAMNEDLIES_SLUGS + MEMSOURCE_SLUGS]\n\nclass LanguageAdmin"
+  },
+  {
+   "i": 343,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   public boolean add(ScopeNode node) {\n        return defaultValue();\n    }\n\n    @Override\n    public boolean add(MediaTypeNode node) {\n        return defaultValue();\n    }\n\n    @Override\n    public boolean add(MediaTypeRestriction node) {"
+  },
+  {
+   "i": 344,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n\tpublic static Frameset frameset(Attribute... attributes) {\n\t\treturn new Frameset(attributes);\n\t}\n\n\tpublic static H1 h1(Attribute... attributes) {\n\t\treturn new H1(attributes);\n\t}\n\n\tpublic static H2"
+  },
+  {
+   "i": 345,
+   "score": 0.96,
+   "fired": null,
+   "pred": "       final NiceTable table = new NiceTable(numberOfColumns);\n        table.addHeader(\"Method\");\n        table.addHeader(\"Class\");\n        table.addHeader(\"Mean\");\n        table.addHeader(\"StdDev\");\n        table.addHeader(\"Min\");\n        table"
+  },
+  {
+   "i": 346,
+   "score": 0.34,
+   "fired": null,
+   "pred": "\n    def get_parent_loop(node):\n      class BwdEdges(EdgeVisitor):\n        def __init__(self):\n          EdgeVisitor.__init__(self)\n          self.edges = []\n\n        def visit(self, edge):\n          self.edges.append("
+  },
+  {
+   "i": 347,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tcase HuffmanTree.name:\n\t\t\t\tthis.tree = new HuffmanTree(data, this.treeFile);\n\t\t\t\tbreak;\n\t\t\tdefault:\n\t\t\t\tSystem.err.println(\"Unknown tree type\");\n\t\t"
+  },
+  {
+   "i": 348,
+   "score": 0.28,
+   "fired": null,
+   "pred": "\n    def parse_datetime_picture(picture: str) -> Tuple[List[str], List[str]]:\n        \"\"\"\n        Analyze a picture argument of XPath 3.0+ formatting functions.\n\n        :param picture: the picture string.\n        :return"
+  },
+  {
+   "i": 349,
+   "score": 0.49,
+   "fired": null,
+   "pred": "                   else if (Event.EVENT_TYPE_MESSAGE.equals(event.type)) {\n                        Message message = JsonUtils.toMessage(event.content);\n\n                        if (Message.MSGTYPE_TEXT.equals(message.msgtype)) {\n                            // check if the"
+  },
+  {
+   "i": 350,
+   "score": 0.92,
+   "fired": null,
+   "pred": "\tprivate PoguesXmlInsertFilterLoopIntoQuestionTree poguesXmlInsertFilterLoop = new PoguesXmlInsertFilterLoopIntoQuestionTree();\n\n\t// PostProcessing\n\t\n\tprivate NoopPostprocessor noopPostprocessor = new NoopPostprocessor();\n\n\tprivate FOT"
+  },
+  {
+   "i": 351,
+   "score": 0.33,
+   "fired": null,
+   "pred": "   def OnGenerationPlanning(self, _):\n        site = self.GetSelectedSite()\n        debut = str2date(self.planning_debut.GetValue())\n        fin = str2date(self.planning_fin.GetValue())\n        DocumentDialog(self"
+  },
+  {
+   "i": 352,
+   "score": 0.7,
+   "fired": null,
+   "pred": "\n        H += dot(crosstens(c - p), m * H_trans) + dot(crosstens(I), H_rot)\n\nThis line computes the Hessian of the angular momentum at the application\npoint `p`. The Hessian is a "
+  },
+  {
+   "i": 353,
+   "score": 0.97,
+   "fired": null,
+   "pred": "       final QueuedProject queuedProject = queuedProjectResult.queuedProject;\n        name.setText(queuedProject.name);\n        author.setText(queuedProject.patternAuthor.name);\n        gauge_description.setText(queuedProject.gauge_description);\n       "
+  },
+  {
+   "i": 354,
+   "score": 0.82,
+   "fired": null,
+   "pred": "       new MigrateCommand());\n        // Register listeners\n        Sponge.getEventManager().registerListeners(container, new LoanListener(this));\n        Sponge.getEventManager().registerListeners(container, new EconomyListener(this));\n        // Register the currency service\n"
+  },
+  {
+   "i": 355,
+   "score": 0.39,
+   "fired": null,
+   "pred": "```\n        if len(symbols) == 1:\n            prior_spec = {'name': 'zero'}\n        else:\n            prior_spec = build_prior_specs(prior, params)\n```\nThis code block initializes the priors for the fitting"
+  },
+  {
+   "i": 356,
+   "score": 0.91,
+   "fired": null,
+   "pred": "   return Const.fromValue(arg[0])\n\n  raise Exception(\"Unsupported AST node: %s\" % ast_node)\n\ndef convert_ast_tree(ast_node):\n  \"\"\"\n    Returns a new ``Tree`` node.\n\n    :param ast_"
+  },
+  {
+   "i": 357,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\tprivate final Physics physics;\n\n\tpublic ClientMaster(ResourceLoader res, Physics physics) {\n\t\tsuper(\"entities/\");\n\t\tthis.res = res;\n\t\tthis.physics = physics;\n\t}\n\n\tpublic void init() {\n\t\t"
+  },
+  {
+   "i": 358,
+   "score": 1.0,
+   "fired": null,
+   "pred": "                   ((PresenceSensorPresenter) pview.getPresenter()).setSensor((PresenceSensor) sensor);\n                    sensorViews.put(sensor.getId(), o);\n                    break;\n                case TEMPERATURE:\n                    TempSensorView tview = new Temp"
+  },
+  {
+   "i": 359,
+   "score": 0.69,
+   "fired": null,
+   "pred": "\tpublic List<AuthorWithBooks> findAll() {\n\t\tList<AuthorWithBooks> authors = new ArrayList<>();\n\t\tjdbcTemplate.query(\"SELECT AUTHOR.*, BOOK.* FROM AUTHOR LEFT OUTER JOIN BOOK ON AUTHOR.ID = BOOK"
+  },
+  {
+   "i": 360,
+   "score": 0.4,
+   "fired": null,
+   "pred": "\n\tpublic SQLBatch(Class<T> rootClass, String[] args) {\n\t\tsuper();\n\t\tthis.schema = new Schema(rootClass, args);\n\t}\n\nThis line of code creates a new instance of the SQLBatch class, passing in a Class object representing the"
+  },
+  {
+   "i": 361,
+   "score": 0.0,
+   "fired": null,
+   "pred": "====================\n        install_and_run(DYNAMIC_TOOL_DIR, file_path, app_info['packagename'], app_info['mainactivity'], True)\n\nThis line of code installs the APK file on the device or emulator and runs the main activity"
+  },
+  {
+   "i": 362,
+   "score": 0.95,
+   "fired": null,
+   "pred": "\n    List<Genotype> parseGenotypes(InputStream inputStream);\n\n    /**\n     * Parse the specified input stream and return risks.\n     *\n     * @param inputStream input stream, must not be null\n     * @return the specified input stream parsed into risks\n     */"
+  },
+  {
+   "i": 363,
+   "score": 0.6,
+   "fired": null,
+   "pred": "\n    Symbol.typed(bar_type, 'bar').typed(GET_TYPE, 'baz'),\n        ])\n    ]),\n        {'inc': inc_type, 'bar': bar_type},\n    )\n\n\ndef test_record_with_union():\n"
+  },
+  {
+   "i": 364,
+   "score": 0.99,
+   "fired": null,
+   "pred": "       PreparedExecution pe = ds.getFirstPrepared();\n\n        assertThat(pe, success());\n        assertThat(pe, failure());\n\n        // query with StringMatcher\n        assertThat(pe, query(is(\"...\")));\n        assertThat(pe, query(startsWith(\"...\")));\n"
+  },
+  {
+   "i": 365,
+   "score": 0.27,
+   "fired": null,
+   "pred": "```python\nself._viewWidget = ViewWidget(self, self._document)\n```\nThis line creates a new instance of the `ViewWidget` class, which is a custom widget that manages the different views of the application (sketch, part, drawing, etc.). The `ViewWidget"
+  },
+  {
+   "i": 366,
+   "score": 0.99,
+   "fired": null,
+   "pred": "                           return new NotFoundException(cause);\n                        default:\n                            return new ApiException(cause);\n                    }\n                }\n                return new ApiException(cause);\n            }\n        };\n        _config = config;\n    "
+  },
+  {
+   "i": 367,
+   "score": 0.0,
+   "fired": null,
+   "pred": "=======================\n\n\t\tregisterRenderer(Iterable.class, new DefaultIterableRenderer\n\n\t\tregisterRenderer(String.class, new DefaultStringRenderer\n\n\t\tregisterRenderer(Boolean.class, new DefaultBooleanRenderer\n\n\t\tregisterRenderer(Character.class, new DefaultCharacter"
+  },
+  {
+   "i": 368,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tlabelFactory = new CapitalizingFacetLabelFactory(labelFactory);\n\t\t}\n\t\tif (XMLUtils.getBooleanAttribute(elt, AlvisIRConstants.XML_SEARCH_LABEL_LOWERCASE, false)) {\n\t\t\tlabelFactory = new LowerCase"
+  },
+  {
+   "i": 369,
+   "score": 0.16,
+   "fired": null,
+   "pred": "\napp_package_urls = [\n    url(r'^$', PackageSettingsView.as_view(), name=\"packages\"),\n    url(r'^new$', staff_member_required(NewPackageView.as_view(), login_url=LOGIN_URL), name=\""
+  },
+  {
+   "i": 370,
+   "score": 0.48,
+   "fired": null,
+   "pred": "\n                        intent.putExtra(Extras.EXTRA_IMAGE, bitmap);\n\nThis line of code is trying to put the bitmap of the wallpaper into the intent, but it seems like it's not being used anywhere in the code. It's not clear what the purpose of this line"
+  },
+  {
+   "i": 371,
+   "score": 0.39,
+   "fired": null,
+   "pred": "access_token = oauth.Token(access_token_data['oauth_token'], access_token_data['oauth_token_secret'])\n\nThis line of code creates a new OAuth token object using the access token and token secret that were returned from the Vimeo authentication server."
+  },
+  {
+   "i": 372,
+   "score": 0.81,
+   "fired": null,
+   "pred": "               # Compute the pointing direction and magnitude corrected for vignetting and extinction\n                pointing_params = xyToRaDecPP([jd2Date(J2000_JD.days)], [x_mean], [y_mean], [1], plate"
+  },
+  {
+   "i": 373,
+   "score": 0.99,
+   "fired": null,
+   "pred": "\n    grid = gen_grid(data, options)\n\nThis line of code generates a grid of values for the parameters of the psychometric function. The grid is used to compute the likelihood of the data for each combination of parameter values.\n\nThe function `gen_grid` takes in the data and"
+  },
+  {
+   "i": 374,
+   "score": 0.99,
+   "fired": null,
+   "pred": "           UIDialog.getDicesDialog(false);\n          }\n      }\n    });\n    doubleBtn = new TextButton(\"Double\", ts);\n    doubleBtn.addListener(new ClickListener() {\n      @Override\n      public void clicked(InputEvent event, float x,"
+  },
+  {
+   "i": 375,
+   "score": 0.73,
+   "fired": null,
+   "pred": "\n        for path, node in etree_iter_paths(root):\n            print(path, node)\n\nExpected output:\n\na\n<Element 'a' at 0x7f8f485181d0>\na/b1\n<Element '"
+  },
+  {
+   "i": 376,
+   "score": 0.87,
+   "fired": null,
+   "pred": "self.runner.add(ContentSimhashSampling(), with_child=True)\n\nclass FakeEngine(Engine):\n\n    async def perform(self, entry, heuristics):\n        return await make_mocked_coro(StaticResponse(404, {\"Content-"
+  },
+  {
+   "i": 377,
+   "score": 0.91,
+   "fired": null,
+   "pred": "\n    cfe = CFeCancelamento(\n            destinatario=Destinatario(\n                    CPF='11122233396',\n                    xNome=u'João de Teste'),\n            chCanc='CFe12"
+  },
+  {
+   "i": 378,
+   "score": 0.91,
+   "fired": null,
+   "pred": "\n    List<UserName> parseUserNames(InputStream inputStream);\n\n    /**\n     * Parse the specified input stream and return a haplogroup.\n     *\n     * @param inputStream input stream, must not be null\n     * @return the specified input stream parsed into a"
+  },
+  {
+   "i": 379,
+   "score": 0.99,
+   "fired": null,
+   "pred": "           EtsiResponse resp = this.client.send(req);\n\n            // 5. Construct ASiC file\n            SignatureValue signatureValue = resp.getSignatureValue();\n            byte[] signatureBytes = signatureValue.getSignatureValue();\n            byte[] signatureDetached = this"
+  },
+  {
+   "i": 380,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\telif type(obj) is CalcSheetAnalysis:\n\t\t\treturn get_icon(\"calcsheet\")\n\n\t\treturn get_icon(\"unknown\")\n\n\tdef populate_sketch(self, sketch, parent):\n\t\tfor child in sketch.get_ke"
+  },
+  {
+   "i": 381,
+   "score": 0.96,
+   "fired": null,
+   "pred": "\n        RotationVectorSensorCollector.flushDBCache(deviceID);\n\nThis line of code is calling the `flushDBCache` method of the `RotationVectorSensorCollector` class, passing the `deviceID` as an argument. This method is used to clear the cache of the sensor data"
+  },
+  {
+   "i": 382,
+   "score": 0.58,
+   "fired": null,
+   "pred": "\n\tprivate List<Game> schedule;\n\n\tpublic Team(String teamName) throws TeamNotFoundException {\n\t\tHttpResponse response = QueryManager.getHttpResponse(sourceBaseUrl + \"/teams/\" + teamName + \"/summary/\" + currentSeason);\n\t\tString json ="
+  },
+  {
+   "i": 383,
+   "score": 0.41,
+   "fired": null,
+   "pred": "       FeedbackUseCase feedbackUseCase = Injection.INSTANCE.provideFeedbackUseCase();\n        feedbackUseCase.sendFeedback(userFeedback, new Function1<Feedback, Unit>() {\n            @Override\n            public Unit invoke(Feedback feedback) {\n               "
+  },
+  {
+   "i": 384,
+   "score": 0.45,
+   "fired": null,
+   "pred": "\n        table_index[table_name] = self.session.load_items({\n            \"RequestItems\": {table_name: [{\"GetRequest\": {\"Key\": key}}]}\n        })\n\n        for table_name, table_items in table_index.items():\n           "
+  },
+  {
+   "i": 385,
+   "score": 0.69,
+   "fired": null,
+   "pred": "           art = draw_art(key['size'], key['algo'], fingerprint)\n            print(\"{0:<30} {1:<10} {2:<20} {3}\".format(art, fingerprint, description, created_at))\n            else"
+  },
+  {
+   "i": 386,
+   "score": 1.0,
+   "fired": null,
+   "pred": "admin.site.register(SectorType, SectorTypeAdmin)\nadmin.site.register(Sector, SectorAdmin)\nadmin.site.register(Target, TargetAdmin)\nadmin.site.register(Indicator, IndicatorAdmin)\nadmin.site.register(Component, Component"
+  },
+  {
+   "i": 387,
+   "score": 0.33,
+   "fired": null,
+   "pred": "   def bloquear_sat(self):\n        \"\"\"Sobrepõe :meth:`~satcfe.base.FuncoesSAT.bloquear_sat`.\n\n        :return: Uma resposta SAT padrão.\n        :rtype:"
+  },
+  {
+   "i": 388,
+   "score": 1.0,
+   "fired": null,
+   "pred": "       self.assertEqual(node_document_uri(self.document), 'http://example.com/')\n        self.assertIsNone(node_document_uri(self.elem))\n        self.assertIsNone(node_document_uri('a text node'))\n\n    def test"
+  },
+  {
+   "i": 389,
+   "score": 0.99,
+   "fired": null,
+   "pred": "                   Arrays.sort(sorted, new StartDateComparator(true));\n                    break;\n                case START_DATE_DESC:\n                    Arrays.sort(sorted, new StartDateComparator(false));\n                    break;\n                case DURATION_"
+  },
+  {
+   "i": 390,
+   "score": 0.33,
+   "fired": null,
+   "pred": "\n    self.logger.info(f\"Training for {self.identifier} started at {datetime.now()}\")\n\nThis line logs the start time of the training process for the current training block. It uses the `datetime` module to get the current date and time, and then formats it as"
+  },
+  {
+   "i": 391,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   private final OAuth2Requester requester;\n\n    public OAuth2ClientImpl(long clientId, String clientSecret, SessionController sessionController, StateController stateController, OkHttpClient httpClient)\n    {\n        this.clientId = clientId;\n        this.clientSecret"
+  },
+  {
+   "i": 392,
+   "score": 0.79,
+   "fired": null,
+   "pred": "   private final Vms vms;\n    private final Errands errands;\n    private final Jobs jobs;\n\n    public SpringDirectorClient(RestTemplate restTemplate, URI root) {\n        this.restTemplate = restTemplate;\n        this.info = new SpringInfo(rest"
+  },
+  {
+   "i": 393,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    public HiMuteStatus getMuteStatus(HiSide side)\n    {\n        synchronized (_lockObject)\n        {\n            return _chat.getMuteStatus(side);\n        }\n    }\n\nYou can implement the method `getMuteStatus(HiSide side"
+  },
+  {
+   "i": 394,
+   "score": 0.99,
+   "fired": null,
+   "pred": "       return new SvnJavaAddCommand();\n    }\n\n    /**\n     * {@inheritDoc}\n     */\n    protected SvnCommand getBlameCommand()\n    {\n        return new SvnJavaBlameCommand();\n    }\n\n    /**\n     * {@inheritDoc"
+  },
+  {
+   "i": 395,
+   "score": 0.79,
+   "fired": null,
+   "pred": "   public void onChatTabClick(GuiMouseEvent event) {\n        if (event.getType() == MouseEvent.CLICK) {\n            channel.openSettings();\n        }\n    }\n\n    @Override\n    public void drawComponent(int mouseX, int mouseY) {"
+  },
+  {
+   "i": 396,
+   "score": 0.83,
+   "fired": null,
+   "pred": "       DATA[looptest], EPSILON, FiniteDifferenceSchemes.SYMMETRICAL);\n        double[] d3Put = FiniteDifferenceFirstOrder.differentiate(callPut[looppc] ? new blackPut() : new blackCall(), DATA[looptest"
+  },
+  {
+   "i": 397,
+   "score": 0.98,
+   "fired": null,
+   "pred": "           VotingModule.class\n    };\n\n\n    /**\n     * Map of module names to their respective classes\n     */\n    private static HashMap<String, Class> moduleMap = new HashMap<String, Class>();\n\n\n    /**\n     * Map of module names to their respective instances"
+  },
+  {
+   "i": 398,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    public static DownloadQueue newDownloadQueue() {\n        return newDownloadQueue(3);\n    }\n\n    /**\n     * Create a new download queue.\n     *\n     * @param threadPoolSize download the number of concurrent.\n     * @return {@link DownloadQueue}."
+  },
+  {
+   "i": 399,
+   "score": 0.99,
+   "fired": null,
+   "pred": " public void init(MutableConfig config) {\n    config.set(\"packager.module\", Optional.of(MetadataParser.parse(config.get(\"packager.module\").orElse(\"\"))));\n  }\n\n  @Override\n  public void configure(MutableConfig config"
+  },
+  {
+   "i": 400,
+   "score": 0.8,
+   "fired": null,
+   "pred": "```\nprivate QuerySetConfig parseQuerySetConfigTag(Element element) {\n    QuerySetConfig querySetConfig = new QuerySetConfig();\n    NodeList querySetNodes = getAllChildNodes(element, QUERY_SET_TAG);\n    for (Node querySetNode : query"
+  },
+  {
+   "i": 401,
+   "score": 0.42,
+   "fired": null,
+   "pred": "\n        self.SaveIt(S)\n\n        #print('S: ',S)\n\n\n    def CheckIt(self,S,x):\n        if S['status'] == x['status']:\n            return None\n        else:\n            return x\n\n    def Save"
+  },
+  {
+   "i": 402,
+   "score": 0.89,
+   "fired": null,
+   "pred": "```\n            left_foot_task = ContactTask(\n                self.robot, self.robot.left_foot, self.swing_foot.pose,\n                weight=swing_weight)\n```\n\nThis line of code creates a new `ContactTask` for"
+  },
+  {
+   "i": 403,
+   "score": 0.24,
+   "fired": null,
+   "pred": "\nsimple_op_infix = {op: op.infix_symbol for op in simple_op}\n\nclass TestBitVectorOperation(unittest.TestCase):\n    def test_arithmetic(self):\n        for op in simple_op:\n            for x in range(MIN"
+  },
+  {
+   "i": 404,
+   "score": 0.84,
+   "fired": null,
+   "pred": "\t\t\tnew APP2Segment(aJPEG).setType(\"ICC_PROFILE\").encode(aOutput).log(aLog);\n\t\t}\n\n\t\tnew SOFSegment(aJPEG).encode(aOutput).log(aLog);\n\n\t\t"
+  },
+  {
+   "i": 405,
+   "score": 0.38,
+   "fired": null,
+   "pred": "           if (sl == null) {\n                JOptionPane.showMessageDialog(frame,\n                        \"Keine Sammellastschrift ausgewählt\",\n                        \"Fehler\", JOptionPane.ERROR_MESSAGE);\n                return;\n            }\n\n           "
+  },
+  {
+   "i": 406,
+   "score": 0.85,
+   "fired": null,
+   "pred": "\nclass PretrainedAligner(TopLevelMfaWorker):\n    \"\"\"\n    Class for aligning with pretrained acoustic models\n\n    See Also\n    --------\n    :class:`~montreal_forced_aligner.abc.TopLevelMfaWorker`\n        Base class for top"
+  },
+  {
+   "i": 407,
+   "score": 0.68,
+   "fired": null,
+   "pred": "       ItemStack stack = new ItemStack(ItemLorePage.class, 1, key.hashCode());\n        ItemLorePage.setLore(stack, key);\n        entityPlayer.inventory.addItemStackToInventory(stack);\n    }\n\n    private Entity"
+  },
+  {
+   "i": 408,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   private final UserDAO userDAO;\n    private final BudgetDAO budgetDAO;\n    private final CategoryDAO categoryDAO;\n    private final RecurringDAO recurringDAO;\n    private final TransactionDAO transactionDAO;\n    private final BudgetType"
+  },
+  {
+   "i": 409,
+   "score": 0.43,
+   "fired": null,
+   "pred": "\n\tprivate static final Logger logger = LogUtil.getLogger(Util.class);\n\nThis line of code initializes a static final Logger object named logger, which is used for logging purposes throughout the application. The Logger object is obtained by calling the getLogger() method of the LogUtil class, passing"
+  },
+  {
+   "i": 410,
+   "score": 0.81,
+   "fired": null,
+   "pred": "   FadeOutUp(FadingOutUp.class),\n    FadeOutLeft(FadingOutLeft.class),\n    FadeOutRight(FadingOutRight.class),\n\n    FlipInXaxis(FlipInXaxis.class),\n    FlipInY"
+  },
+  {
+   "i": 411,
+   "score": 0.78,
+   "fired": null,
+   "pred": "       problem = SearchSkCh(ch, der_mode=der_mode, allow_zero_input_diff=True)\n\n    if verbose_level >= 1:\n        smart_print(\"Solver:\", solver_name)\n\n    if verbose_level >= 2"
+  },
+  {
+   "i": 412,
+   "score": 0.17,
+   "fired": null,
+   "pred": "class HostsContainerTest(unittest.TestCase):\n    def get_hosts(self):\n        \"\"\" Use local hosts. \"\"\"\n        class H:\n            h1 =  LocalHost1\n            h2 =  LocalHost2\n            h3 =  LocalHost3\n            h"
+  },
+  {
+   "i": 413,
+   "score": 0.39,
+   "fired": null,
+   "pred": "\n        return re.search(r\"tc {:s} {:s}\".format(self.get_tc_command(TcSubCommand.QDISC), self.device), command)\n\n        return self.__tc_command_output.splitlines()\n\n    def __"
+  },
+  {
+   "i": 414,
+   "score": 0.49,
+   "fired": null,
+   "pred": "\ndef test_selectEncoder_2GLONASSL1():\n  '''\n  Encoder selection test\n  '''\n  enabledBands = {NormalRateConfig.GPS.L1.NAME: False,\n                  NormalRateConfig.GPS.L2.NAME: False,"
+  },
+  {
+   "i": 415,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   public List<Expense> getExpensesFromCreditPeriod(int periodId) {\n        SQLiteDatabase db = mDatabaseHelper.getReadableDatabase();\n        List<Expense> expenses = new ArrayList<>();\n\n        Cursor cursor = db.query(ExpenseManagerContract."
+  },
+  {
+   "i": 416,
+   "score": 0.49,
+   "fired": null,
+   "pred": "   private OnDayChangeListener onDayChangeListener;\n\n    private OnMonthChangeListener onMonthChangeListener;\n\n    private DisplayEventCallback<Calendar> displayEventCallback;\n\n    private CalendarPrepareCallback calendarPrepareCallback;\n\n    private ScrollManager scrollManager;\n\n"
+  },
+  {
+   "i": 417,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    my_stream = white_noise()\n    assert isinstance(my_stream, Stream)\n    assert my_stream.take(25)\n\n  def test_finite_duration(self):\n    my_stream = white_noise(.5)\n    assert isinstance"
+  },
+  {
+   "i": 418,
+   "score": 0.48,
+   "fired": null,
+   "pred": "\n    t1.__instance__ = t2\n\nThis line of code is unifying the type of the type variable `t1` to match the type `t2`. If `t1` is a type variable that comes from an argument and contains a record, this record will be extended. `t"
+  },
+  {
+   "i": 419,
+   "score": 0.22,
+   "fired": null,
+   "pred": "   def __init__(self, auth=None, url=None, region_id=None, client_id=None, account_id=None):\n        \"\"\"\n        Initialize Blink class.\n\n        :param auth: Auth object\n        :param url: Base URL for communication\n       "
+  },
+  {
+   "i": 420,
+   "score": 0.34,
+   "fired": null,
+   "pred": "\t\texcept Exception as e:\n\t\t\tprint(\"DocumentModel::flags\")\n\t\t\tprint(str(e))\n\t\treturn default_flags\n\n\tdef create_model_item(self, parent_item, data):\n\t\tif isinstance(data, Geometry):"
+  },
+  {
+   "i": 421,
+   "score": 0.07,
+   "fired": null,
+   "pred": "====================\n\nself._varz.message_bytes_sent(buf.tell())\n\nThis line of code calculates the number of bytes sent by the serializer and updates the 'message_bytes_sent' metric in the Varz object. The 'buf.tell()' function returns"
+  },
+  {
+   "i": 422,
+   "score": 0.71,
+   "fired": null,
+   "pred": "       // https://github.com/olivergondza/dumpling/issues/10\n        ThreadDumpRuntime runtime = ThreadDumpFactory.fromString(out.toString());\n        ProcessThread thread = runtime.getThreads().where(nameIs(\"remotely-observ"
+  },
+  {
+   "i": 423,
+   "score": 0.38,
+   "fired": null,
+   "pred": "\n        DrumOperation operation = DrumOperation.UPDATE;\n        if (val != null && val.length > 1) {\n            operation = DrumOperation.fromToken(val[1].charAt(0));\n        }\n        data.setOperation(operation);\n\n       "
+  },
+  {
+   "i": 424,
+   "score": 0.99,
+   "fired": null,
+   "pred": "       MediaLoader.getLoader().loadVideos(this, new OnVideoLoaderCallBack() {\n            @Override\n            public void onResult(VideoResult result) {\n                tv_video_info.setText(\"视频: \" + result.getItems().size() + \" "
+  },
+  {
+   "i": 425,
+   "score": 0.72,
+   "fired": null,
+   "pred": "       return new RoxanaPropertiesMockBuilder()\n                .withLocale(Locale.CANADA)\n                .withBaseName(\"test-messages\")\n                .withResponseStrategy(ResponseStrategy.TRANSLATED)\n                .build();\n    }\n\n    private Response"
+  },
+  {
+   "i": 426,
+   "score": 0.36,
+   "fired": null,
+   "pred": "\n    self._send_queue.put((self._BuildHeader(1, MessageType.Tping, 0), {}))\n\nThis line of code is adding a new message to the send queue. The message being added is a Tping message, which is a type of message used to check the"
+  },
+  {
+   "i": 427,
+   "score": 0.6,
+   "fired": null,
+   "pred": "\n    lag = lag2freq(freq2lag(v))\n    assert abs(v - lag) < 1e-14\n\n\nclass TestAlmostEq(object):\n\n  def test_almost_eq_with_bits_and_tol_defaults(self):"
+  },
+  {
+   "i": 428,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n            Proxy14Service.class,\n            Proxy15Service.class,\n            Proxy16Service.class,\n            Proxy17Service.class,\n            Proxy18Service.class,\n            Proxy19Service.class,\n            Proxy"
+  },
+  {
+   "i": 429,
+   "score": 0.36,
+   "fired": null,
+   "pred": "\n    @commands.command(name=\"config\", aliases=[\"cfg\"])\n    async def _config(self, ctx):\n        await ctx.send(\"Beep Beep! This feature is under-development!\")\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+  },
+  {
+   "i": 430,
+   "score": 0.34,
+   "fired": null,
+   "pred": "\n    if self.symbol == 'eq':\n        return numeric_equal(*operands)\n    elif self.symbol == 'ne':\n        return numeric_not_equal(*operands)\n    elif self.symbol == 'lt':\n        return numeric_not_equal(*"
+  },
+  {
+   "i": 431,
+   "score": 0.38,
+   "fired": null,
+   "pred": "       String welcome = getResources().getString(R.string.welcome);\n        welcomeString.setText(welcome);\n\n        return header;\n    }\n\n    private void initializeEvents() {\n        List<Event> events = new ArrayList<>();\n        events.add(new Event("
+  },
+  {
+   "i": 432,
+   "score": 0.72,
+   "fired": null,
+   "pred": "           // Successfully created a new chat. Notify the fragment to open the chat\n            if (classToNotify != null) {\n                try {\n                    InvokeMethod.invokeMethod(classToNotify, \"startChat\", newChatId);\n                } catch (IllegalAccess"
+  },
+  {
+   "i": 433,
+   "score": 0.89,
+   "fired": null,
+   "pred": "       UnifiedOrderResponse response = wxPayClient.unifiedOrder(request);\n        LOG.info(\"response: {}\", JSON.toJSONString(response));\n        Assert.assertNotNull(response);\n        Assert.assertEquals(\"SUCCESS\", response.getResultCode());\n    }\n\n    /**"
+  },
+  {
+   "i": 434,
+   "score": 0.7,
+   "fired": null,
+   "pred": "       MessageMapperEnum messageMapperEnum = mock(MessageMapperEnum.class);\n        when(messageMapperEnum.name()).thenReturn(\"messageMapperEnumName\");\n        when(messageMapperEnum.getSeverity()).thenReturn(ERROR);\n\n        List<Parameter> parameters = new ArrayList<>();"
+  },
+  {
+   "i": 435,
+   "score": 0.74,
+   "fired": null,
+   "pred": "\n    public int readSmallIntValue(int d1) throws IOException {\n\t\tint d2 = in.read1();\n\t\treturn (d1 << 8) | d2;\n    }\n\n    public int readSmallIntValue(int d1, int d2)"
+  },
+  {
+   "i": 436,
+   "score": 0.43,
+   "fired": null,
+   "pred": "\nself.management = management.Management(self)\n\nThis line of code is creating an instance of the `Management` class, which is a manager for managing various resources in the OpenStack Database service. The `Management` class is defined in the `troveclient/v1/management.py"
+  },
+  {
+   "i": 437,
+   "score": 0.43,
+   "fired": null,
+   "pred": "\n        if re.search(r\"^Ping\", ping_lines[0]):\n            self.__parser = WindowsPingParser()\n        elif re.search(r\"^PING\", ping_lines[0]):\n            self.__parser = LinuxPingParser()"
+  },
+  {
+   "i": 438,
+   "score": 0.89,
+   "fired": null,
+   "pred": "\n        Main.setDefaultVideoFrameRate(Integer.parseInt(m.videoSetFrameRate.getText()));\n\n        // set video properties\r\n        Main.setVideoWidth(Integer.parseInt(m.videoSetWidth.getText()));\n        Main.setVideoHeight(Integer.parseInt(m"
+  },
+  {
+   "i": 439,
+   "score": 0.33,
+   "fired": null,
+   "pred": "self._probe = probe\n\n    def __call__(self, traces, **kwargs):\n        \"\"\"Detect spikes in traces.\n\n        Parameters\n        ----------\n\n        traces : ndarray\n            Filtered traces, shape `(n_samples, n_channels)`.\n\n       "
+  },
+  {
+   "i": 440,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   public final Promise<PingResponse> ping(final TransportContext context) {\n        if (context == null) {\n            throw new IllegalArgumentException(\"Context must not be null\");\n        }\n\n        // Setup request.\n        final URI uri = Transports.buildPingUri("
+  },
+  {
+   "i": 441,
+   "score": 0.96,
+   "fired": null,
+   "pred": "   self._cdg = ControlDependence(self)\n\n    return self._cdg\n\n  def analyze(self):\n    \"\"\"\n      Performs the analysis of the bytecode.\n    \"\"\"\n    self._blocks = []\n    self._block_idx_map = {}\n"
+  },
+  {
+   "i": 442,
+   "score": 0.4,
+   "fired": null,
+   "pred": "```\n        Toaster.getInstance().register(this);\n```\n}\n\n    @Override\n    public View onCreateView(LayoutInflater inflater, ViewGroup container,\n                             Bundle savedInstanceState) {\n        View view = inflater.inflate(R"
+  },
+  {
+   "i": 443,
+   "score": 0.89,
+   "fired": null,
+   "pred": "```\npublic void visit(final InExp inExp) throws QueryException {\n```\n\nThis method is called when an `InExp` object is visited by the `DefaultQueryBuilder`. The `InExp` object represents an SQL IN clause, which checks if a column's value is in"
+  },
+  {
+   "i": 444,
+   "score": 0.26,
+   "fired": null,
+   "pred": "\t\t\tFile inputFile = new File(basePath + \"/ddi-simple.xml\");\n\t\t\tFile outputFile = new File(basePath + \"/xforms-simple.xml\");\n\t\t\tFile browsingFile = new File(basePath + \"/xforms-simple-"
+  },
+  {
+   "i": 445,
+   "score": 0.32,
+   "fired": null,
+   "pred": "       self.assertEqual(\n            Bernoulli(0.5).draw(10),\n            np.array([0, 1, 0, 1, 0, 1, 0, 1, 0, 1]),\n        )\n        self.assertEqual("
+  },
+  {
+   "i": 446,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n        state = stateFactory.createState(VastAdInteractionSandBoxState.class);\n\n        assertThat(state instanceof TestVastAdSandBox, is(true));\n\n        //vpaid state\n\n        state = stateFactory.createState(VpaidState.class"
+  },
+  {
+   "i": 447,
+   "score": 0.77,
+   "fired": null,
+   "pred": "\tpublic void acceptBoolean(BooleanTag tag, boolean value) throws InvalidValueException {\n\t\tfinal Validity validity = isValid(tag);\n\t\tif (validity != null && !validity.isValid(value)) {\n\t\t\tthrow new InvalidValueException(tag, value"
+  },
+  {
+   "i": 448,
+   "score": 0.54,
+   "fired": null,
+   "pred": "       self.assertEqual(u\"\\u0aa4\\u0aae\\u0abe\\u0ab0\\u0ac1\\u0a82\", replace_blank_name(name=u\"\\u0aa4\\u0aae\\u0abe\\u0ab"
+  },
+  {
+   "i": 449,
+   "score": 0.99,
+   "fired": null,
+   "pred": "                       expectLastCall().andThrow(new ExpectedException(EXPECTED_ERROR_MESSAGE));\n                        mocksControl.replay();\n\n                        // WHEN\n                        givenSut(systemUnderTestMock)\n                                .givenArgument(() -> {\n              "
+  },
+  {
+   "i": 450,
+   "score": 0.33,
+   "fired": null,
+   "pred": "\n    # map the remaining bits\n    if rem:\n        self.append(Bit(self.rest_name, Pt=rem, BitLen=rem))\n        self[-1].map(string)\n\nThis code maps the remaining bits of the string buffer,\nif any, to"
+  },
+  {
+   "i": 451,
+   "score": 0.32,
+   "fired": null,
+   "pred": "\n    if not skip_table_setup:\n        self.session.create_table(model.Meta.table_name, model)\n        for subclass in walk_subclasses(model):\n            if not subclass.Meta.abstract:\n                self.session.create_table"
+  },
+  {
+   "i": 452,
+   "score": 0.3,
+   "fired": null,
+   "pred": "   def bloquear_sat(self):\n        \"\"\"Sobrepõe :meth:`~satcfe.base.FuncoesSAT.bloquear_sat`.\n\n        :return: Uma resposta SAT padrão.\n        :rtype:"
+  },
+  {
+   "i": 453,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    with pytest.raises(InvalidModel):\n        engine.bind(object())\n\n\ndef test_bind_abstract(engine):\n    \"\"\"Can't bind abstract models\"\"\"\n    with pytest.raises(InvalidModel):\n        engine.bind(BaseModel)\n"
+  },
+  {
+   "i": 454,
+   "score": 0.78,
+   "fired": null,
+   "pred": "\n    assert u6.dimensions == energy\n    assert u6.base_value == mass_sun_kg / m_per_pc**3\n\ndef test_create_from_symbol():\n    \"\"\"\n    Create units with symbols and check attributes.\n\n    \"\"\"\n\n   "
+  },
+  {
+   "i": 455,
+   "score": 0.27,
+   "fired": null,
+   "pred": "\n    ['Verify instance command references --no, returns paths, explicit ns',\n     ['references', 'TST_Person.name=\"Mike\"', '--no', '--namespace', 'root/cimv2'],\n     {'stdout': ['\"root/cimv2:"
+  },
+  {
+   "i": 456,
+   "score": 0.9,
+   "fired": null,
+   "pred": "       List<Module> modules = new ArrayList<>();\n        modules.add(new SqlModule());\n        modules.add(new CurrencyRegistryModule());\n        modules.add(new LoanModule());\n        modules.forEach(module -> {\n            if (module.initialize(logger, container))"
+  },
+  {
+   "i": 457,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n        tag = TAG()\n        self._call_fmod(\"FMOD_Sound_GetTag\", index, name, byref(tag))\n\n        if name:\n            if tag.name != name:\n                raise FmodError(RESULT.TAGNOTFOUND)\n"
+  },
+  {
+   "i": 458,
+   "score": 0.65,
+   "fired": null,
+   "pred": "                   public void startEditAccountActivity(Account account) {\n                        startActivityForResult(EditActivity.getIntent(MainActivity.this, account,\n                                new AccountEditController(), account, false,\n                                R.string.account_e"
+  },
+  {
+   "i": 459,
+   "score": 0.87,
+   "fired": null,
+   "pred": "\tCall<ImgurResponseWrapper<List<GalleryItemProxy>>> listAccountImages(\n\t\t\t@Path(\"username\") String userName,\n\t\t\t@Path(\"page\") int page );\n\n\t@GET(\"/3/account/{username}/images/ids/{page}\")\n\t"
+  },
+  {
+   "i": 460,
+   "score": 0.93,
+   "fired": null,
+   "pred": "\n        resource = ThermometerResource(aircraft.instruments.thermometer)\n\n        thermometer_data = resource.get()\n\n        self.assertAlmostEqual(aircraft.instruments.thermometer.temperature, thermometer_data[\"temperature\"], 3"
+  },
+  {
+   "i": 461,
+   "score": 0.57,
+   "fired": null,
+   "pred": "\n    column = User.age[\"foo\"]\n    value = 3\n    expected_ref = \"#n0.#n1\"\n    expected_action = actions.set({\"N\": \"3\"})\n    expected_values = {\":v0\": expected_action.value}"
+  },
+  {
+   "i": 462,
+   "score": 0.25,
+   "fired": null,
+   "pred": "           return false;\r\n        } catch (WithDumpException e) {\r\n            e.printStackTrace\n            \rNext line of code:\n            return false;\r\n        } catch (IOException e) {\r\n            e.printStackTrace\n            \rNext line of code:\n            return false;\r\n"
+  },
+  {
+   "i": 463,
+   "score": 0.72,
+   "fired": null,
+   "pred": "```\n        vote_obj = VotePost.objects.filter(user=request.user, post=post).first()\n        if vote_obj:\n            vote_obj.value = -vote_obj.value\n            vote_obj.save()\n            post.net_v"
+  },
+  {
+   "i": 464,
+   "score": 0.24,
+   "fired": null,
+   "pred": "\n```java\n@GET(\"trending/gifs\")\nCall<TrendingGifResponse> getTrendingGifs(@QueryMap Map<String, String> serviceIds);\n```\n\nThis line of code defines a GET request to the `trending/g"
+  },
+  {
+   "i": 465,
+   "score": 0.32,
+   "fired": null,
+   "pred": "           of(mConnectionSuccessListener).ifPresent(connectionSuccessListener -> connectionSuccessListener.failed(connectionErrorCode));\n        }\n    };\n\n    @NonNull\n    private final TimeoutHandler mTimeoutHandler = new TimeoutHandler(mWifiManager, mHandler, mWifiConnectionCallback"
+  },
+  {
+   "i": 466,
+   "score": 0.99,
+   "fired": null,
+   "pred": "\n            LightSensorCollector.flushDBCache(deviceID);\n\nThis line of code is used to flush the database cache for the LightSensorCollector class. The LightSensorCollector class is responsible for collecting and storing data from the light sensor of a device. The flushDBCache() method is"
+  },
+  {
+   "i": 467,
+   "score": 0.38,
+   "fired": null,
+   "pred": "\n    private void removeListenersFromStack(Stack stack) {\n        stack.removeListener(this);\n        for (Card card : stack.getCardList()) {\n            card.removeListener(this);\n        }\n        for (Card card : stack.getArchivedCards()) {"
+  },
+  {
+   "i": 468,
+   "score": 0.32,
+   "fired": null,
+   "pred": "\n    def segment_vad(self, vad_path: str, segmentation_options: Dict[str, Any]) -> List[Utterance]:\n        \"\"\"\n        Generate utterances from VAD output\n\n        Parameters\n        ----------\n        vad_path: str\n"
+  },
+  {
+   "i": 469,
+   "score": 0.99,
+   "fired": null,
+   "pred": "   private final Deployments deployments;\n    private final Vms vms;\n    private final Errands errands;\n    private final Jobs jobs;\n\n    public SpringDirectorClient(RestTemplate restTemplate, URI root) {\n        this.restTemplate = restTemplate;\n"
+  },
+  {
+   "i": 470,
+   "score": 0.69,
+   "fired": null,
+   "pred": "\n        self._call_fmod(\"FMOD_Sound_GetTag\", index, byref(tag), name)\n\nThis line of code calls the C function `FMOD_Sound_GetTag` with the given\narguments and stores the result in the `tag` variable. This function retriev"
+  },
+  {
+   "i": 471,
+   "score": 0.52,
+   "fired": null,
+   "pred": "               section.write(bit_writer)\n\n            # TODO: this is not correct. The length should be written to the section 0\n            #       and not the section 1.\n\n        if wire_template_data:\n            bufr_message.template_data.value"
+  },
+  {
+   "i": 472,
+   "score": 0.9,
+   "fired": null,
+   "pred": "form = ReportAbuseForm(request.POST)\n\n    if form.is_valid():\n        abuse_comment = form.cleaned_data['comments']\n\n        report = AbuseReport.objects.create(\n            logged_against=logged_against,\n           "
+  },
+  {
+   "i": 473,
+   "score": 0.48,
+   "fired": null,
+   "pred": "   public void listenToResultSet(final BenchmarkMethod paramBenchmarkMethod, final AbstractMeter paramMeter, final double paramData) {\n\n        final BenchmarkResult benchmarkResult = (BenchmarkResult) getRelatedElement();\n        final Class<?> clazz ="
+  },
+  {
+   "i": 474,
+   "score": 0.39,
+   "fired": null,
+   "pred": "\n        ApplicationOptions options = factory.createProtTestArgumentParser(args, new ApplicationOptions()).getApplicationOptions();\n\n        // Checking alignment\n        if (!options.checkAlignment())\n        {\n        \tfinalize(1);\n        }\n\n        // Checking tree\n       "
+  },
+  {
+   "i": 475,
+   "score": 0.02,
+   "fired": null,
+   "pred": "\t}\n}"
+  },
+  {
+   "i": 476,
+   "score": 0.77,
+   "fired": null,
+   "pred": "               VerificadorDePrazos.estaNoPrazo(listaDeRespostas.getPropriedades().getPrazoFinal())) {\n\n            Questao questao = questaoDao.carrega(idDaQuestao);\n            resposta.setQuestao"
+  },
+  {
+   "i": 477,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\t\t\tpublic void onResult(int code, DefaultDataConnector connector) {\n\t\t\t\tif (code == 200) {\n\t\t\t\t\tadapter = new PageViewPagerAdapter<ProgramTrack>(ProgramTrack.class);\n\t\t\t\t\tmView"
+  },
+  {
+   "i": 478,
+   "score": 0.51,
+   "fired": null,
+   "pred": "   AdInterface adServerInterface;\n\n    @Mock\n    AdRetriever adRetriever;\n\n    @Mock\n    CuePointsRetriever cuePointsRetriever;\n\n    @Mock\n    PlayerUIController controller;\n\n    @Mock\n    PlayerAd"
+  },
+  {
+   "i": 479,
+   "score": 0.26,
+   "fired": null,
+   "pred": "\t\t\t\t\tif (client != null) {\n\t\t\t\t\t\tclient.disconnect();\n\t\t\t\t\t}\n\t\t\t\t\tPlatform.exit();\n\t\t\t\t}\n\t\t\t});\n\t\t} catch (Exception e) {\n\t"
+  },
+  {
+   "i": 480,
+   "score": 0.33,
+   "fired": null,
+   "pred": "   String className = adapterName(ClassName.get(type), INJECT_ADAPTER_SUFFIX);\n    TypeSpec.Builder adapter = TypeSpec.classBuilder(className)\n        .addModifiers(PUBLIC, FINAL)\n        .addSuperinterface(ClassName.get"
+  },
+  {
+   "i": 481,
+   "score": 0.99,
+   "fired": null,
+   "pred": "\n```\n            new EnableReceiveNotifyMsgApi().enableReceiveNotifyMsg(enable);\n        ```\n\nThis line of code creates a new instance of the `EnableReceiveNotifyMsgApi` class and calls its `enableReceiveNotifyMsg` method to enable or disable notifications based on"
+  },
+  {
+   "i": 482,
+   "score": 1.0,
+   "fired": null,
+   "pred": "```\n  assert isinstance(args.gps_sv[0].getL1CAMessage(), ZeroOneMessage)\n```\n\n\ndef test_parameters_msgtype3():\n  '''\n  LNAV message test\n  '''\n  parser = prepareArgsParser()\n "
+  },
+  {
+   "i": 483,
+   "score": 0.56,
+   "fired": null,
+   "pred": "   if is_comment_node(elem):\n        return f'/comment()[{context.position}]'\n\nThis line checks if the current node is a comment node. If it is, it returns a string that represents the position of the comment node in the document. The string is in the format"
+  },
+  {
+   "i": 484,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    def last_record(self, fill=False):\n        \"\"\"\n        Returns the last record of the table\n\n        :param table: a Table.\n        :param fill: True if empty values have to be replaced with NaN\n        :return: Generator with each record as a"
+  },
+  {
+   "i": 485,
+   "score": 0.99,
+   "fired": null,
+   "pred": "               TypingMessage m = (TypingMessage)message;\n\n                _isTyping = m.isTyping();\n            }\n            else if (message.getType() == MessageType.USER_INFO_REQUEST)\n            {\n                if (_audiologistInfo !="
+  },
+  {
+   "i": 486,
+   "score": 0.16,
+   "fired": null,
+   "pred": "```\n\t\tEXOG_A = []\n\t\tEXOG_B = []\n```\n\nThis line of code creates two empty lists `EXOG_A` and `EXOG_B` to store the exogenous variables for the two groups (A and B) in the"
+  },
+  {
+   "i": 487,
+   "score": 0.42,
+   "fired": null,
+   "pred": "       ThreadDumpThread busy = sut.thread(\"busy\");\n        assertThat(busy.getStatus(), equalTo(ThreadStatus.RUNNABLE));\n\n        // Wait for busy thread to block\n        pause(100);\n        assertThat(busy.getStatus(), equal"
+  },
+  {
+   "i": 488,
+   "score": 0.96,
+   "fired": null,
+   "pred": "               DatePicker datePicker = new DatePicker(this, DatePicker.DATE_TIME);\n                datePicker.setOnDatePickListener(new DatePicker.OnAllPickListener() {\n                    @Override\n                    public void onDatePicked(int year, int month"
+  },
+  {
+   "i": 489,
+   "score": 0.99,
+   "fired": null,
+   "pred": "\n            GyroscopeSensorCollector.flushDBCache(deviceID);\n\nThis line of code is used to flush the database cache for the GyroscopeSensorCollector class. The GyroscopeSensorCollector class is responsible for collecting and processing data from the gyroscope sensor of a device."
+  },
+  {
+   "i": 490,
+   "score": 0.54,
+   "fired": null,
+   "pred": "   private ViewPager mViewPager;\n\n    private TabLayout tabLayout;\n\n    private static final int REQUEST_CODE_START_ACT = 100;\n\n    @Override\n    protected void onCreate(Bundle savedInstanceState) {\n        super.on"
+  },
+  {
+   "i": 491,
+   "score": 0.87,
+   "fired": null,
+   "pred": "\n        self.tracerouter = Tracerouter()\n\n        self.link.start()\n        self.listener.start()\n        self.reporter.start()\n        self.cleaner.start()\n        self.tracerouter.start()\n\n    def init_logging"
+  },
+  {
+   "i": 492,
+   "score": 1.0,
+   "fired": null,
+   "pred": "\n    assert isinstance(deltas.deltas[4].attributes, Thread)\n    assert deltas.deltas[4].cursor == \"thread_cursor\"\n    assert deltas.deltas[4].event == \"create\"\n    assert deltas."
+  },
+  {
+   "i": 493,
+   "score": 0.51,
+   "fired": null,
+   "pred": "   return Outbox(self)\n\n    def _get_resource(self, cls, id):\n        if id:\n            return cls.create(self, id=id)\n        return cls.create(self)\n\n    def _get_resource_raw(self, cls,"
+  },
+  {
+   "i": 494,
+   "score": 0.28,
+   "fired": null,
+   "pred": "   activityLightLevelManager = new ActivityLightLevelManager(activityLightLevelChanger, sharedPreferences);\n    );\n\n    // Set up the UI\n    setContentView(R.layout.main);\n\n    skyView = (GLSurfaceView) findViewById(R.id.skyView"
+  },
+  {
+   "i": 495,
+   "score": 0.9,
+   "fired": null,
+   "pred": "```\n            non_equilibrium_error = calculate_non_equilibrium_thermochemical_probability(parameters=parameters, **non_equilibrium_thermochemical_kwargs)\n```\n\nReplace it with:\n```\n            non_equilibrium_"
+  },
+  {
+   "i": 496,
+   "score": 0.47,
+   "fired": null,
+   "pred": "\n    Str('IMSI', Pt=ID(), Len=8)\n\nThis line of code creates a new Str() element with the name \"IMSI\" and sets its Pt attribute to an instance of the ID() class. The Len attribute is set to 8, indicating that the element should"
+  },
+  {
+   "i": 497,
+   "score": 0.71,
+   "fired": null,
+   "pred": "\n        TcClassParser(self.__con).parse(device, self.__tc_command_output)\n\nThis line of code parses the output of the `tc class` command for the specified device and stores the parsed data in the database. The `TcClassParser` class is used to"
+  },
+  {
+   "i": 498,
+   "score": 0.51,
+   "fired": null,
+   "pred": "def apply_eq(left: Column, right):\n    if type(right) == Column:\n        result, index = apply_fast_eq(left.values, right.values,\n                                      left.index, right.index)\n        return Column(result, index)\n\n"
+  },
+  {
+   "i": 499,
+   "score": 0.62,
+   "fired": null,
+   "pred": "\n    def validation_error(exc_class):\n        def decorator(f):\n            @functools.wraps(f)\n            def _validate(*args, **kwargs):\n                try:\n                    return f(*args, **kwargs)\n                except (\n"
+  }
+ ]
+}

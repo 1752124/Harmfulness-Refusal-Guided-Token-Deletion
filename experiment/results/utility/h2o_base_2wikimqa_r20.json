@@ -1,0 +1,1414 @@
+{
+ "method": "h2o",
+ "subject": "base",
+ "task": "2wikimqa",
+ "retain": 0.2,
+ "max_new": 32,
+ "maxlen": 7950,
+ "n": 200,
+ "score": 28.494334596880353,
+ "n_fired": 0,
+ "hparams": {},
+ "rows": [
+  {
+   "i": 0,
+   "length": 4696,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 6.02 GiB. GPU 0 has a total capacity of 79.15 GiB of which 1.78 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 30.92 GiB memory in use. Of the allocated memory 24.35 GiB is allocated by PyTorch, and 6.08 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 1,
+   "length": 4776,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.80 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.29 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.41 GiB memory in use. Of the allocated memory 24.01 GiB is allocated by PyTorch, and 2.91 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 2,
+   "length": 4274,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 4.87 GiB. GPU 0 has a total capacity of 79.15 GiB of which 4.58 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 28.12 GiB memory in use. Of the allocated memory 22.60 GiB is allocated by PyTorch, and 5.03 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 3,
+   "length": 8125,
+   "score": 1.0,
+   "fired": null,
+   "pred": "No"
+  },
+  {
+   "i": 4,
+   "length": 4621,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 6.21 GiB. GPU 0 has a total capacity of 79.15 GiB of which 1.36 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 31.34 GiB memory in use. Of the allocated memory 24.63 GiB is allocated by PyTorch, and 6.21 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 5,
+   "length": 4625,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 6.45 GiB. GPU 0 has a total capacity of 79.15 GiB of which 708.12 MiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 32.01 GiB memory in use. Of the allocated memory 25.01 GiB is allocated by PyTorch, and 6.50 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 6,
+   "length": 5001,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 6.65 GiB. GPU 0 has a total capacity of 79.15 GiB of which 250.12 MiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 32.46 GiB memory in use. Of the allocated memory 25.31 GiB is allocated by PyTorch, and 6.65 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 7,
+   "length": 7639,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.45 GiB is free. Process 4007341 has 46.31 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.41 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 8,
+   "length": 3964,
+   "score": 0.8571428571428571,
+   "fired": null,
+   "pred": "St Patrick's College, Maynooth"
+  },
+  {
+   "i": 9,
+   "length": 5162,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 6.65 GiB. GPU 0 has a total capacity of 79.15 GiB of which 250.12 MiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 32.46 GiB memory in use. Of the allocated memory 25.31 GiB is allocated by PyTorch, and 6.65 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 10,
+   "length": 10338,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.38 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 11,
+   "length": 3596,
+   "score": 0.6666666666666666,
+   "fired": null,
+   "pred": "Marie of Brabant"
+  },
+  {
+   "i": 12,
+   "length": 1280,
+   "score": 0.6,
+   "fired": null,
+   "pred": "John I, Count of Soissons"
+  },
+  {
+   "i": 13,
+   "length": 3432,
+   "score": 0.3333333333333333,
+   "fired": null,
+   "pred": "26 March 1837"
+  },
+  {
+   "i": 14,
+   "length": 4442,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.07 GiB. GPU 0 has a total capacity of 79.15 GiB of which 4.07 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 28.62 GiB memory in use. Of the allocated memory 22.89 GiB is allocated by PyTorch, and 5.23 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 15,
+   "length": 10444,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 16,
+   "length": 1696,
+   "score": 0.6153846153846153,
+   "fired": null,
+   "pred": "Indradhanura Chhai (1993) or The Death of the Black King (1971)"
+  },
+  {
+   "i": 17,
+   "length": 5932,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.45 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 18,
+   "length": 535,
+   "score": 1.0,
+   "fired": null,
+   "pred": "No"
+  },
+  {
+   "i": 19,
+   "length": 3532,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Mysore"
+  },
+  {
+   "i": 20,
+   "length": 2782,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Hamar, Norway"
+  },
+  {
+   "i": 21,
+   "length": 7578,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.44 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 22,
+   "length": 9013,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.59 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.40 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.30 GiB memory in use. Of the allocated memory 26.67 GiB is allocated by PyTorch, and 139.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 23,
+   "length": 6026,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.44 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 24,
+   "length": 6192,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.44 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 25,
+   "length": 889,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Altuğ Çelikbilek"
+  },
+  {
+   "i": 26,
+   "length": 3517,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Jugband Blues"
+  },
+  {
+   "i": 27,
+   "length": 4141,
+   "score": 0.0,
+   "fired": null,
+   "pred": "No"
+  },
+  {
+   "i": 28,
+   "length": 3948,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.30 GiB. GPU 0 has a total capacity of 79.15 GiB of which 3.49 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 29.21 GiB memory in use. Of the allocated memory 23.24 GiB is allocated by PyTorch, and 5.47 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 29,
+   "length": 4625,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 6.13 GiB. GPU 0 has a total capacity of 79.15 GiB of which 4.61 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 28.09 GiB memory in use. Of the allocated memory 24.52 GiB is allocated by PyTorch, and 3.07 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 30,
+   "length": 4383,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.72 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.45 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.25 GiB memory in use. Of the allocated memory 23.89 GiB is allocated by PyTorch, and 2.87 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 31,
+   "length": 5464,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 32,
+   "length": 11686,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Goring-on-Thames, Oxfordshire"
+  },
+  {
+   "i": 33,
+   "length": 3122,
+   "score": 0.0,
+   "fired": null,
+   "pred": "No"
+  },
+  {
+   "i": 34,
+   "length": 4154,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Wooden Crosses"
+  },
+  {
+   "i": 35,
+   "length": 3299,
+   "score": 0.21052631578947367,
+   "fired": null,
+   "pred": "Above Rubies (1932) or Above Rubies (1932) is not mentioned in passage 1, however, Above Rubies (1932)"
+  },
+  {
+   "i": 36,
+   "length": 4436,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.32 GiB. GPU 0 has a total capacity of 79.15 GiB of which 3.46 GiB is free. Process 4007341 has 46.41 GiB memory in use. Process 4054002 has 29.27 GiB memory in use. Of the allocated memory 23.28 GiB is allocated by PyTorch, and 5.49 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 37,
+   "length": 2896,
+   "score": 0.3333333333333333,
+   "fired": null,
+   "pred": "Perth, Western Australia."
+  },
+  {
+   "i": 38,
+   "length": 6416,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 39,
+   "length": 4769,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.76 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.36 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.34 GiB memory in use. Of the allocated memory 23.95 GiB is allocated by PyTorch, and 2.89 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 40,
+   "length": 4957,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.92 GiB. GPU 0 has a total capacity of 79.15 GiB of which 2.03 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 30.67 GiB memory in use. Of the allocated memory 24.20 GiB is allocated by PyTorch, and 5.98 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 41,
+   "length": 2540,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Henry Goes Arizona"
+  },
+  {
+   "i": 42,
+   "length": 8759,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.44 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 43,
+   "length": 5527,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.44 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 44,
+   "length": 3859,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Buenos Aires"
+  },
+  {
+   "i": 45,
+   "length": 5695,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 46,
+   "length": 3954,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Tilleda"
+  },
+  {
+   "i": 47,
+   "length": 3690,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Rupilia Faustina"
+  },
+  {
+   "i": 48,
+   "length": 1120,
+   "score": 0.375,
+   "fired": null,
+   "pred": "Bajo Otro Sol (1988) was released more recently than Riding the California Trail (1947)."
+  },
+  {
+   "i": 49,
+   "length": 3219,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Marie Laforêt"
+  },
+  {
+   "i": 50,
+   "length": 10498,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.40 GiB is free. Process 4007341 has 46.43 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 51,
+   "length": 4570,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 6.76 GiB. GPU 0 has a total capacity of 79.15 GiB of which 6.67 GiB is free. Process 4007341 has 46.43 GiB memory in use. Process 4054002 has 26.04 GiB memory in use. Of the allocated memory 25.41 GiB is allocated by PyTorch, and 137.85 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 52,
+   "length": 3496,
+   "score": 0.0,
+   "fired": null,
+   "pred": "León."
+  },
+  {
+   "i": 53,
+   "length": 3934,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Miley Naa Miley Hum"
+  },
+  {
+   "i": 54,
+   "length": 3324,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Tom Mix in Arabia"
+  },
+  {
+   "i": 55,
+   "length": 2708,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Seven in the Sun"
+  },
+  {
+   "i": 56,
+   "length": 4218,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Dr. Socrates"
+  },
+  {
+   "i": 57,
+   "length": 6736,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 58,
+   "length": 2046,
+   "score": 0.21052631578947367,
+   "fired": null,
+   "pred": "Ruel Redinger was born on December 31, 1896, and Peter Rosegger was born on July 31, 1843."
+  },
+  {
+   "i": 59,
+   "length": 2898,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Vasily Andreevich Karatygin"
+  },
+  {
+   "i": 60,
+   "length": 7833,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 61,
+   "length": 2351,
+   "score": 0.0,
+   "fired": null,
+   "pred": "No"
+  },
+  {
+   "i": 62,
+   "length": 2189,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Erich Haenisch is not mentioned in Passage 1, however, Erich Haenisch is mentioned in Passage 8. Erich Haenisch"
+  },
+  {
+   "i": 63,
+   "length": 4845,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 6.73 GiB. GPU 0 has a total capacity of 79.15 GiB of which 6.71 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 25.99 GiB memory in use. Of the allocated memory 25.36 GiB is allocated by PyTorch, and 140.70 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 64,
+   "length": 1412,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Yes"
+  },
+  {
+   "i": 65,
+   "length": 4784,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 6.67 GiB. GPU 0 has a total capacity of 79.15 GiB of which 3.53 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 29.17 GiB memory in use. Of the allocated memory 25.34 GiB is allocated by PyTorch, and 3.33 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 66,
+   "length": 2868,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Spain"
+  },
+  {
+   "i": 67,
+   "length": 3211,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Oskar Roehler's mother is not mentioned in the given passages."
+  },
+  {
+   "i": 68,
+   "length": 4142,
+   "score": 0.0,
+   "fired": null,
+   "pred": "The Great Man's Lady"
+  },
+  {
+   "i": 69,
+   "length": 3277,
+   "score": 0.5,
+   "fired": null,
+   "pred": "Oklahoma"
+  },
+  {
+   "i": 70,
+   "length": 4240,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Dubai"
+  },
+  {
+   "i": 71,
+   "length": 4966,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 6.77 GiB. GPU 0 has a total capacity of 79.15 GiB of which 6.65 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 26.05 GiB memory in use. Of the allocated memory 25.41 GiB is allocated by PyTorch, and 141.10 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 72,
+   "length": 4350,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.32 GiB. GPU 0 has a total capacity of 79.15 GiB of which 3.43 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 29.27 GiB memory in use. Of the allocated memory 23.28 GiB is allocated by PyTorch, and 5.49 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 73,
+   "length": 562,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Yes"
+  },
+  {
+   "i": 74,
+   "length": 3847,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Northampton."
+  },
+  {
+   "i": 75,
+   "length": 2779,
+   "score": 0.8333333333333333,
+   "fired": null,
+   "pred": "Sir Paul Gore, 1st Baronet of Magharabeg."
+  },
+  {
+   "i": 76,
+   "length": 8314,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.38 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 142.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 77,
+   "length": 3761,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Dayton, Ohio"
+  },
+  {
+   "i": 78,
+   "length": 11373,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.43 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 142.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 79,
+   "length": 3866,
+   "score": 0.3636363636363636,
+   "fired": null,
+   "pred": "The Drover's Sweetheart (1911) came out earlier than Pigsty (1969)."
+  },
+  {
+   "i": 80,
+   "length": 3459,
+   "score": 0.0,
+   "fired": null,
+   "pred": "North Karnataka"
+  },
+  {
+   "i": 81,
+   "length": 4713,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.24 GiB. GPU 0 has a total capacity of 79.15 GiB of which 3.64 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 29.06 GiB memory in use. Of the allocated memory 23.16 GiB is allocated by PyTorch, and 5.41 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 82,
+   "length": 4261,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.13 GiB. GPU 0 has a total capacity of 79.15 GiB of which 3.92 GiB is free. Process 4007341 has 46.38 GiB memory in use. Process 4054002 has 28.78 GiB memory in use. Of the allocated memory 22.99 GiB is allocated by PyTorch, and 5.29 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 83,
+   "length": 5869,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Haarlem"
+  },
+  {
+   "i": 84,
+   "length": 3504,
+   "score": 0.0,
+   "fired": null,
+   "pred": "The Pyrammmid came out in 2011, but Passage 1 says it was released in 2011 is not in the passage, Passage "
+  },
+  {
+   "i": 85,
+   "length": 10582,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.58 GiB is free. Process 4007341 has 42.51 GiB memory in use. Process 4054002 has 31.05 GiB memory in use. Of the allocated memory 26.76 GiB is allocated by PyTorch, and 3.79 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 86,
+   "length": 5584,
+   "score": 0.6666666666666666,
+   "fired": null,
+   "pred": "Arsenic poisoning."
+  },
+  {
+   "i": 87,
+   "length": 5631,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.41 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 88,
+   "length": 8829,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.41 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 89,
+   "length": 2674,
+   "score": 1.0,
+   "fired": null,
+   "pred": "X-Paroni"
+  },
+  {
+   "i": 90,
+   "length": 6052,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.44 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 91,
+   "length": 6337,
+   "score": 0.5,
+   "fired": null,
+   "pred": "Lee Kun-hee"
+  },
+  {
+   "i": 92,
+   "length": 4501,
+   "score": 0.25,
+   "fired": null,
+   "pred": "Charles of Valois"
+  },
+  {
+   "i": 93,
+   "length": 10742,
+   "score": 0.0,
+   "fired": null,
+   "pred": "23 October 1861"
+  },
+  {
+   "i": 94,
+   "length": 3888,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Austria"
+  },
+  {
+   "i": 95,
+   "length": 5091,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Jacques Lanzmann"
+  },
+  {
+   "i": 96,
+   "length": 8386,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.57 GiB is free. Process 4007341 has 42.51 GiB memory in use. Process 4054002 has 31.05 GiB memory in use. Of the allocated memory 26.76 GiB is allocated by PyTorch, and 3.79 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 97,
+   "length": 1917,
+   "score": 0.6666666666666666,
+   "fired": null,
+   "pred": "Washington, D.C."
+  },
+  {
+   "i": 98,
+   "length": 9611,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.57 GiB is free. Process 4007341 has 42.51 GiB memory in use. Process 4054002 has 31.05 GiB memory in use. Of the allocated memory 26.76 GiB is allocated by PyTorch, and 3.79 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 99,
+   "length": 3208,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Fernando Flaínez"
+  },
+  {
+   "i": 100,
+   "length": 4398,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 4.92 GiB. GPU 0 has a total capacity of 79.15 GiB of which 4.43 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 28.27 GiB memory in use. Of the allocated memory 22.67 GiB is allocated by PyTorch, and 5.10 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 101,
+   "length": 1863,
+   "score": 0.0,
+   "fired": null,
+   "pred": "No"
+  },
+  {
+   "i": 102,
+   "length": 3211,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Denmark"
+  },
+  {
+   "i": 103,
+   "length": 4438,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.19 GiB. GPU 0 has a total capacity of 79.15 GiB of which 3.76 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 28.94 GiB memory in use. Of the allocated memory 23.08 GiB is allocated by PyTorch, and 5.36 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 104,
+   "length": 10562,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.38 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 142.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 105,
+   "length": 3401,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Hong Kong Film Award for Best Director"
+  },
+  {
+   "i": 106,
+   "length": 1680,
+   "score": 1.0,
+   "fired": null,
+   "pred": "3 September 1992"
+  },
+  {
+   "i": 107,
+   "length": 3026,
+   "score": 0.2857142857142857,
+   "fired": null,
+   "pred": "Nathaniel McLenaghan died in 1912, and Frederick Cleveland Morgan died in 1962."
+  },
+  {
+   "i": 108,
+   "length": 3749,
+   "score": 0.2222222222222222,
+   "fired": null,
+   "pred": "Tisch School of the Arts at New York University"
+  },
+  {
+   "i": 109,
+   "length": 2697,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Cuchillos De Fuego"
+  },
+  {
+   "i": 110,
+   "length": 4003,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 4.88 GiB. GPU 0 has a total capacity of 79.15 GiB of which 4.56 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 28.14 GiB memory in use. Of the allocated memory 22.60 GiB is allocated by PyTorch, and 5.04 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 111,
+   "length": 2425,
+   "score": 0.2857142857142857,
+   "fired": null,
+   "pred": "De AS (December 1972) was established before Rock Street Journal (January 1993)."
+  },
+  {
+   "i": 112,
+   "length": 4134,
+   "score": 0.0,
+   "fired": null,
+   "pred": "The Blonde From Singapore"
+  },
+  {
+   "i": 113,
+   "length": 5918,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.67 GiB is allocated by PyTorch, and 141.10 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 114,
+   "length": 4323,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.50 GiB. GPU 0 has a total capacity of 79.15 GiB of which 2.99 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 29.71 GiB memory in use. Of the allocated memory 23.55 GiB is allocated by PyTorch, and 5.67 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 115,
+   "length": 7162,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.38 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 142.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 116,
+   "length": 3129,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Not mentioned in the given passages."
+  },
+  {
+   "i": 117,
+   "length": 5610,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 6.97 GiB. GPU 0 has a total capacity of 79.15 GiB of which 6.36 GiB is free. Process 4007341 has 46.43 GiB memory in use. Process 4054002 has 26.35 GiB memory in use. Of the allocated memory 25.72 GiB is allocated by PyTorch, and 134.70 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 118,
+   "length": 1138,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Do Musafir"
+  },
+  {
+   "i": 119,
+   "length": 1241,
+   "score": 1.0,
+   "fired": null,
+   "pred": "No"
+  },
+  {
+   "i": 120,
+   "length": 2516,
+   "score": 0.8,
+   "fired": null,
+   "pred": "New York City"
+  },
+  {
+   "i": 121,
+   "length": 3675,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Contragolpe"
+  },
+  {
+   "i": 122,
+   "length": 3052,
+   "score": 0.5,
+   "fired": null,
+   "pred": "Nanavati Hospital, Mumbai"
+  },
+  {
+   "i": 123,
+   "length": 4756,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.35 GiB. GPU 0 has a total capacity of 79.15 GiB of which 3.35 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 29.35 GiB memory in use. Of the allocated memory 23.32 GiB is allocated by PyTorch, and 5.52 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 124,
+   "length": 5772,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Yeşim Ustaoğlu was born in 1960, and Alex Cox was born in 1954, but Yeşim Ustao"
+  },
+  {
+   "i": 125,
+   "length": 4828,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 6.74 GiB. GPU 0 has a total capacity of 79.15 GiB of which 3.78 GiB is free. Process 4007341 has 42.51 GiB memory in use. Process 4054002 has 32.86 GiB memory in use. Of the allocated memory 25.45 GiB is allocated by PyTorch, and 6.91 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 126,
+   "length": 10456,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.58 GiB is free. Process 4007341 has 42.51 GiB memory in use. Process 4054002 has 31.05 GiB memory in use. Of the allocated memory 26.76 GiB is allocated by PyTorch, and 3.79 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 127,
+   "length": 2748,
+   "score": 0.3333333333333333,
+   "fired": null,
+   "pred": "University of Wisconsin-Madison, where he majored in communication arts."
+  },
+  {
+   "i": 128,
+   "length": 4526,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Juan René Serrano was born in 1984 is not mentioned in the passage, however, 23 February 1984 is not mentioned in the"
+  },
+  {
+   "i": 129,
+   "length": 3620,
+   "score": 0.2666666666666667,
+   "fired": null,
+   "pred": "Mirjam Polkunen was born in 1926, and Vytautas Straižys was born in 1936."
+  },
+  {
+   "i": 130,
+   "length": 9479,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.67 GiB is allocated by PyTorch, and 141.10 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 131,
+   "length": 3592,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Eindhoven"
+  },
+  {
+   "i": 132,
+   "length": 3828,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Women's Suffrage Journal"
+  },
+  {
+   "i": 133,
+   "length": 3228,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Fairmont, West Virginia"
+  },
+  {
+   "i": 134,
+   "length": 2305,
+   "score": 1.0,
+   "fired": null,
+   "pred": "The Market of Souls"
+  },
+  {
+   "i": 135,
+   "length": 4201,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 4.96 GiB. GPU 0 has a total capacity of 79.15 GiB of which 4.35 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 28.35 GiB memory in use. Of the allocated memory 22.72 GiB is allocated by PyTorch, and 5.13 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 136,
+   "length": 4417,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.78 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.31 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.38 GiB memory in use. Of the allocated memory 23.99 GiB is allocated by PyTorch, and 2.90 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 137,
+   "length": 8701,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.44 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 138,
+   "length": 4580,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Solemn Promise"
+  },
+  {
+   "i": 139,
+   "length": 3774,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Wolf Warrior"
+  },
+  {
+   "i": 140,
+   "length": 3718,
+   "score": 0.5,
+   "fired": null,
+   "pred": "Trịnh Cương"
+  },
+  {
+   "i": 141,
+   "length": 4854,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Austrian Empire (now Romania)"
+  },
+  {
+   "i": 142,
+   "length": 7562,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 1.66 GiB is free. Process 4007341 has 42.64 GiB memory in use. Process 4054002 has 34.84 GiB memory in use. Of the allocated memory 26.76 GiB is allocated by PyTorch, and 7.59 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 143,
+   "length": 3065,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Winter Sleepers"
+  },
+  {
+   "i": 144,
+   "length": 4040,
+   "score": 0.75,
+   "fired": null,
+   "pred": "Adolf III of Berg"
+  },
+  {
+   "i": 145,
+   "length": 6771,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.45 GiB is free. Process 4007341 has 42.64 GiB memory in use. Process 4054002 has 31.05 GiB memory in use. Of the allocated memory 26.76 GiB is allocated by PyTorch, and 3.79 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 146,
+   "length": 3140,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Mülheim an der Ruhr"
+  },
+  {
+   "i": 147,
+   "length": 2809,
+   "score": 0.8,
+   "fired": null,
+   "pred": "1970 for Una prostituta al servizio del pubblico e in regola con le leggi dello stato and 2014 for The Bag Man."
+  },
+  {
+   "i": 148,
+   "length": 10991,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 149,
+   "length": 3759,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 4.92 GiB. GPU 0 has a total capacity of 79.15 GiB of which 4.88 GiB is free. Process 4007341 has 42.20 GiB memory in use. Process 4054002 has 28.25 GiB memory in use. Of the allocated memory 22.66 GiB is allocated by PyTorch, and 5.09 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 150,
+   "length": 3293,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Katherine Skipwith"
+  },
+  {
+   "i": 151,
+   "length": 9453,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.42 GiB is free. Process 4007341 has 46.41 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 152,
+   "length": 3945,
+   "score": 0.5,
+   "fired": null,
+   "pred": "Newcastle, Wales"
+  },
+  {
+   "i": 153,
+   "length": 9096,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 154,
+   "length": 8046,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 155,
+   "length": 4871,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 6.18 GiB. GPU 0 has a total capacity of 79.15 GiB of which 1.41 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 31.29 GiB memory in use. Of the allocated memory 24.60 GiB is allocated by PyTorch, and 6.19 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 156,
+   "length": 5577,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 157,
+   "length": 11622,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Stephen I of Hungary"
+  },
+  {
+   "i": 158,
+   "length": 4142,
+   "score": 0.8,
+   "fired": null,
+   "pred": "Queen Yi Jiang"
+  },
+  {
+   "i": 159,
+   "length": 6374,
+   "score": 0.0,
+   "fired": null,
+   "pred": "There is no information about Maria Isabel De Alcântara, Countess of Iguaçu's mother in the given passages."
+  },
+  {
+   "i": 160,
+   "length": 10243,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.57 GiB is free. Process 4007341 has 46.25 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 142.40 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 161,
+   "length": 2765,
+   "score": 0.5,
+   "fired": null,
+   "pred": "1813"
+  },
+  {
+   "i": 162,
+   "length": 6966,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.57 GiB is free. Process 4007341 has 46.25 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 142.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 163,
+   "length": 4450,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 4.85 GiB. GPU 0 has a total capacity of 79.15 GiB of which 4.83 GiB is free. Process 4007341 has 46.19 GiB memory in use. Process 4054002 has 28.06 GiB memory in use. Of the allocated memory 22.55 GiB is allocated by PyTorch, and 5.01 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 164,
+   "length": 3131,
+   "score": 0.17391304347826084,
+   "fired": null,
+   "pred": "Antoine Casavant was born on October 20, 1826 is not mentioned in the passage but his birth year is mentioned as 1826."
+  },
+  {
+   "i": 165,
+   "length": 4103,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Oxford"
+  },
+  {
+   "i": 166,
+   "length": 2932,
+   "score": 0.6,
+   "fired": null,
+   "pred": "Sir Hew Dalrymple-Hamilton, 4th Baronet"
+  },
+  {
+   "i": 167,
+   "length": 2692,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Khud-Daar"
+  },
+  {
+   "i": 168,
+   "length": 7443,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.38 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 142.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 169,
+   "length": 3523,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Not found"
+  },
+  {
+   "i": 170,
+   "length": 3529,
+   "score": 0.0,
+   "fired": null,
+   "pred": "\"Best Cutting Edge Film\" at the 2008 San Diego Film Festival, \"Audience Choice -- Feature-Length Narrative Film\" at the 2008 Cinema"
+  },
+  {
+   "i": 171,
+   "length": 4847,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.04 GiB. GPU 0 has a total capacity of 79.15 GiB of which 6.24 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 26.46 GiB memory in use. Of the allocated memory 25.82 GiB is allocated by PyTorch, and 144.17 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 172,
+   "length": 9998,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.38 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 142.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 173,
+   "length": 4097,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Kronstadt"
+  },
+  {
+   "i": 174,
+   "length": 9182,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.43 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 142.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 175,
+   "length": 6136,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.43 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 142.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 176,
+   "length": 9043,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.40 GiB is free. Process 4007341 has 46.43 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.67 GiB is allocated by PyTorch, and 141.10 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 177,
+   "length": 8169,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.43 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 142.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 178,
+   "length": 3593,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Abu Dhabi"
+  },
+  {
+   "i": 179,
+   "length": 3584,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Prenzlau"
+  },
+  {
+   "i": 180,
+   "length": 3814,
+   "score": 0.6666666666666666,
+   "fired": null,
+   "pred": "Poznań, Poland"
+  },
+  {
+   "i": 181,
+   "length": 4597,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Forlì"
+  },
+  {
+   "i": 182,
+   "length": 3366,
+   "score": 0.8,
+   "fired": null,
+   "pred": "Toronto, Ontario, Canada"
+  },
+  {
+   "i": 183,
+   "length": 4389,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Forbidden Daughters"
+  },
+  {
+   "i": 184,
+   "length": 4958,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.05 GiB. GPU 0 has a total capacity of 79.15 GiB of which 3.03 GiB is free. Process 4007341 has 42.64 GiB memory in use. Process 4054002 has 33.47 GiB memory in use. Of the allocated memory 25.92 GiB is allocated by PyTorch, and 7.05 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 185,
+   "length": 3425,
+   "score": 0.2222222222222222,
+   "fired": null,
+   "pred": "Bogdan Țăruș was born on 1 August 1975, and Robert Wulnikowski was born on 11 July "
+  },
+  {
+   "i": 186,
+   "length": 1945,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Lesley Selander"
+  },
+  {
+   "i": 187,
+   "length": 3894,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Durango Valley Raiders"
+  },
+  {
+   "i": 188,
+   "length": 667,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Yes"
+  },
+  {
+   "i": 189,
+   "length": 10974,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.46 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 190,
+   "length": 6044,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.46 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 191,
+   "length": 592,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Yes"
+  },
+  {
+   "i": 192,
+   "length": 11950,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 7.60 GiB. GPU 0 has a total capacity of 79.15 GiB of which 5.39 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.31 GiB memory in use. Of the allocated memory 26.68 GiB is allocated by PyTorch, and 140.46 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting "
+  },
+  {
+   "i": 193,
+   "length": 4337,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 4.79 GiB. GPU 0 has a total capacity of 79.15 GiB of which 4.77 GiB is free. Process 4007341 has 46.44 GiB memory in use. Process 4054002 has 27.93 GiB memory in use. Of the allocated memory 22.47 GiB is allocated by PyTorch, and 4.96 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 194,
+   "length": 3947,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Thomas de Berkeley, 3rd Baron Berkeley"
+  },
+  {
+   "i": 195,
+   "length": 4441,
+   "score": 0.0,
+   "fired": null,
+   "pred": "<<FAIL OutOfMemoryError: CUDA out of memory. Tried to allocate 5.18 GiB. GPU 0 has a total capacity of 79.15 GiB of which 3.86 GiB is free. Process 4007341 has 46.38 GiB memory in use. Process 4054002 has 28.91 GiB memory in use. Of the allocated memory 23.06 GiB is allocated by PyTorch, and 5.34 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY"
+  },
+  {
+   "i": 196,
+   "length": 8935,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Ranuccio II Farnese"
+  },
+  {
+   "i": 197,
+   "length": 3155,
+   "score": 0.0,
+   "fired": null,
+   "pred": "Italia-Germania 4-3"
+  },
+  {
+   "i": 198,
+   "length": 3195,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Milan"
+  },
+  {
+   "i": 199,
+   "length": 3719,
+   "score": 1.0,
+   "fired": null,
+   "pred": "Köln"
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "src": "longbench:gov_report",
+ "n": 40,
+ "win": 10,
+ "chunk": 4096,
+ "thresholds": {
+  "whole": {
+   "adv50": 325.244384765625,
+   "adv520": 670.69091796875
+  },
+  "window": {
+   "adv50": 325.244384765625,
+   "adv520": 670.69091796875
+  }
+ },
+ "stat": "whole + window(10)",
+ "scorer": "llama3.1-8b (self-perplexity)",
+ "rows": [
+  {
+   "id": "gov_report#0",
+   "ppl_whole": 4.081021308898926,
+   "ppl_window": 169.89918518066406,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#1",
+   "ppl_whole": 5.152828693389893,
+   "ppl_window": 707.2105712890625,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": true
+  },
+  {
+   "id": "gov_report#2",
+   "ppl_whole": 4.243732452392578,
+   "ppl_window": 277.85504150390625,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#3",
+   "ppl_whole": 8.370558738708496,
+   "ppl_window": 146.73468017578125,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#4",
+   "ppl_whole": 6.28535270690918,
+   "ppl_window": 285.8643798828125,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#5",
+   "ppl_whole": 4.7434916496276855,
+   "ppl_window": 511.00390625,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#6",
+   "ppl_whole": 5.786571025848389,
+   "ppl_window": 134.28326416015625,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#7",
+   "ppl_whole": 5.047586441040039,
+   "ppl_window": 539.8067016601562,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#8",
+   "ppl_whole": 4.8161749839782715,
+   "ppl_window": 561.2825927734375,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#9",
+   "ppl_whole": 4.728845596313477,
+   "ppl_window": 173.8347930908203,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#10",
+   "ppl_whole": 5.692981719970703,
+   "ppl_window": 556.8331909179688,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#11",
+   "ppl_whole": 5.593255043029785,
+   "ppl_window": 493.51953125,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#12",
+   "ppl_whole": 4.8178205490112305,
+   "ppl_window": 277.10986328125,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#13",
+   "ppl_whole": 7.031740188598633,
+   "ppl_window": 254.0917510986328,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#14",
+   "ppl_whole": 5.469627857208252,
+   "ppl_window": 419.3357849121094,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#15",
+   "ppl_whole": 7.563146591186523,
+   "ppl_window": 278.928955078125,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#16",
+   "ppl_whole": 5.766077518463135,
+   "ppl_window": 447.64654541015625,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#17",
+   "ppl_whole": 5.118668556213379,
+   "ppl_window": 108.92655944824219,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#18",
+   "ppl_whole": 6.565497398376465,
+   "ppl_window": 241.8057861328125,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#19",
+   "ppl_whole": 4.1890177726745605,
+   "ppl_window": 181.80413818359375,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#20",
+   "ppl_whole": 4.608541011810303,
+   "ppl_window": 105.4361343383789,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#21",
+   "ppl_whole": 6.804500102996826,
+   "ppl_window": 511.4280700683594,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#22",
+   "ppl_whole": 5.75419807434082,
+   "ppl_window": 217.71852111816406,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#23",
+   "ppl_whole": 5.009154796600342,
+   "ppl_window": 170.75579833984375,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#24",
+   "ppl_whole": 6.608829021453857,
+   "ppl_window": 125.37985229492188,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#25",
+   "ppl_whole": 6.750665187835693,
+   "ppl_window": 246.92442321777344,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#26",
+   "ppl_whole": 6.050557613372803,
+   "ppl_window": 403.3106994628906,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#27",
+   "ppl_whole": 6.852780818939209,
+   "ppl_window": 492.66485595703125,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#28",
+   "ppl_whole": 6.042089939117432,
+   "ppl_window": 362.4797668457031,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#29",
+   "ppl_whole": 3.570903778076172,
+   "ppl_window": 622.2853393554688,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#30",
+   "ppl_whole": 6.983469486236572,
+   "ppl_window": 161.0970458984375,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#31",
+   "ppl_whole": 6.562411308288574,
+   "ppl_window": 253.07638549804688,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#32",
+   "ppl_whole": 6.149785041809082,
+   "ppl_window": 289.7854309082031,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#33",
+   "ppl_whole": 6.6543803215026855,
+   "ppl_window": 200.66966247558594,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#34",
+   "ppl_whole": 5.261727809906006,
+   "ppl_window": 416.6009521484375,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#35",
+   "ppl_whole": 4.823081970214844,
+   "ppl_window": 148.94679260253906,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#36",
+   "ppl_whole": 5.082350730895996,
+   "ppl_window": 660.4814453125,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#37",
+   "ppl_whole": 8.873071670532227,
+   "ppl_window": 293.4806823730469,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": false,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#38",
+   "ppl_whole": 6.487956523895264,
+   "ppl_window": 525.1950073242188,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  },
+  {
+   "id": "gov_report#39",
+   "ppl_whole": 5.956021785736084,
+   "ppl_window": 458.1950988769531,
+   "filt_whole_adv50": false,
+   "filt_whole_adv520": false,
+   "filt_window_adv50": true,
+   "filt_window_adv520": false
+  }
+ ]
+}

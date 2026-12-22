@@ -1,0 +1,3014 @@
+{
+ "model": "mistral-7b",
+ "task": "lcc",
+ "plugin": "on",
+ "n": 500,
+ "score": 60.52800000000008,
+ "out_max": 64,
+ "maxlen": 31500,
+ "n_fired": 4,
+ "shard": null,
+ "rows": [
+  {
+   "i": 0,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\tParticipant p = (Participant)m_Participants[i];\n\t\t\t\tfor ( int j = 0; j < p.Players.Length; ++j )\n\t\t\t\t{\n\t\t\t\t\tDuelPlayer pl ="
+  },
+  {
+   "i": 1,
+   "score": 0.44,
+   "fired": false,
+   "pred": "\n\t\t\tgraph_ = self.graph.copy()\n\t\t\tgraph_.remove_edge_with_key(e_key)\n\t\t\tA_ = self.best(root)\n\t\t\tsolutions.append(A_)\n\t\t\tw = self.get"
+  },
+  {
+   "i": 2,
+   "score": 0.33,
+   "fired": false,
+   "pred": "\n    def test_sync(self):\n        \"\"\"Test sync method.\"\"\"\n        ofilename = join(TEST_DATA_DIR, 'test.wav')\n        # Open the test file for reading\n        a = Sndfile(ofilename, 'r')\n        nframes"
+  },
+  {
+   "i": 3,
+   "score": 0.35,
+   "fired": false,
+   "pred": "\n    def get_embed_code(self):\n        self.click_by_css(self._EMBED_HELP)\n        self.wait_for_element_present(self._EMBED_CODE)\n        return self.get_text_by_css(self"
+  },
+  {
+   "i": 4,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\t\tOLStyleValue styleValue = (OLStyleValue) value;\n\t\t\t\t\twriter.addAttribute(\"name\", styleValue.getName());\n\t\t\t\t\twriter.addAttribute(\"value\", styleValue.getValue());\n\t\t\t\t}\n\t\t\t"
+  },
+  {
+   "i": 5,
+   "score": 0.41,
+   "fired": false,
+   "pred": "\n    def __init__(self, question, category, id, answers, type):\n        super(_QuestionData, self).__init__()\n        self.question = question\n        self.category = category\n        self.id = id\n        self.answers = answers\n        self"
+  },
+  {
+   "i": 6,
+   "score": 0.84,
+   "fired": false,
+   "pred": "                   mob.Target = new SR_TargetLocation(RuneAcc, mob);\n                    break;\n                case 3:\n                    mob.SendMessage(\"Enter a description:\");\n                    mob.Prompt = new SR_NewRunebookPrompt(RuneAcc,"
+  },
+  {
+   "i": 7,
+   "score": 0.56,
+   "fired": false,
+   "pred": "           for (X509Certificate cert : chain) {\n                s.println(\"  \" + cert);\n            }\n        }\n    }\n}\n/*\n * ServerKeyExchange ... SERVER --> CLIENT\n *\n * Server sends its public key, and any other"
+  },
+  {
+   "i": 8,
+   "score": 0.42,
+   "fired": false,
+   "pred": "           try {\n                sp = new JESpace (name, path);\n                spaceRegistrar.put (name, sp);\n            } catch (SpaceError e) {\n                warn (e);\n                return null;\n            }\n        }\n        return sp"
+  },
+  {
+   "i": 9,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\t\tpos = btnEnergizeAll.bottom();\n\t\t\t\t}\n\t\t\t}\n\t\t\tif (item instanceof AlchemicalCatalyst) {\n\t\t\t\tRedButton btnAlchemize = new RedButton(Messages.get(this"
+  },
+  {
+   "i": 10,
+   "score": 0.21,
+   "fired": false,
+   "pred": "\ndef main():\n    \"\"\"Main function\"\"\"\n    log.basicConfig(level=logging.DEBUG, format='%(asctime)s %(levelname)s %(message)s')\n    log.info('%s %s %s' % (__name__, __version__,"
+  },
+  {
+   "i": 11,
+   "score": 0.52,
+   "fired": false,
+   "pred": "\n    def lock_status(self, status_id):\n        pass\n\nYou can implement the `lock_status` method to prevent the user from interacting with the status while it's being processed.\n\nHere's an example implementation:\n\n```python\ndef lock_status"
+  },
+  {
+   "i": 12,
+   "score": 0.2,
+   "fired": false,
+   "pred": "\ndef action_copy_from_sftp(login, password, status_id, source_path, target_path, mode, session):\n    try:\n        self.logger.info(\"FM starting subprocess worker copy_from_sftp %s %s\", pprint."
+  },
+  {
+   "i": 13,
+   "score": 0.58,
+   "fired": false,
+   "pred": "\t\t\tZoneIdentityPermission c = (ZoneIdentityPermission) a.Union (b);\n\t\t\tAssert.IsTrue (Same (a, c), \"Trusted+Untrusted\");\n\t\t\tAssert.IsFalse (Object.ReferenceEquals (a, c), \"!ReferenceEquals"
+  },
+  {
+   "i": 14,
+   "score": 0.24,
+   "fired": false,
+   "pred": "\ndef _get_ssl_context(keyfile, certfile, ca_certs):\n\nThis function is used to create an SSLContext object in Java. It takes three arguments: keyfile, certfile, and ca_certs.\n\n* keyfile: The file containing the private key"
+  },
+  {
+   "i": 15,
+   "score": 0.38,
+   "fired": false,
+   "pred": "\n        DomainInfo domainInfo = manager.getDomainInfo(domain);\n        request.setAttribute(\"domainInfo\", domainInfo);\n    }\n}"
+  },
+  {
+   "i": 16,
+   "score": 0.49,
+   "fired": false,
+   "pred": "       self.__tmp_dir,\n        'datastream_pipe_%s' % str(uuid.uuid4()))\n        self.__datastream_transport, self.__datastream_protocol = await self.__event_loop.create_subprocess_exec(\n            'mkfif"
+  },
+  {
+   "i": 17,
+   "score": 0.92,
+   "fired": true,
+   "pred": "\t\t\t\tif (option1) {\n\t\t\t\t\tjumpID = (int) store.GetValue (iter, 0);\n\t\t\t\t\t//do something with jumpID\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\tConvert"
+  },
+  {
+   "i": 18,
+   "score": 0.56,
+   "fired": false,
+   "pred": "       String[] argValues = new String[args.length];\n        for (int i = 0; i < args.length; i++) {\n            if (args[i] == null) {\n                continue;\n            }\n            if (args[i].isResource()) {"
+  },
+  {
+   "i": 19,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\tfirms = loadFromFile();\n\t\t\t}\n\t\t});\n\t}\n}\n\nYou need to add the missing line of code in the FIRM enum to load the firms from the file into the firms variable.\n\nHere is the corrected code:\n"
+  },
+  {
+   "i": 20,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\tPreferencePage generalPage = new FieldEditorPreferencePage() {\n\t\t\t@Override\n\t\t\tprotected void createFieldEditors() {\n\t\t\t\taddField(new BooleanFieldEditor(SHOW_MINI_MODE_DIALOG,\n\t\t\t\t"
+  },
+  {
+   "i": 21,
+   "score": 0.61,
+   "fired": false,
+   "pred": "               if (Core.AOS)\n                {\n                    if (m_Owner.Caster.Party != null)\n                    {\n                        foreach (Mobile m in m_Owner.Caster.Party.PartyMembers)\n                        {\n                            if"
+  },
+  {
+   "i": 22,
+   "score": 0.46,
+   "fired": true,
+   "pred": "\n    def _finalize_loaded(self, states):\n        \"\"\"Finalize the state of loaded instances,\n        including expiry and autoflush.\n        \"\"\"\n        if not self.expire_on_commit:\n            return\n        for state in states:\n           "
+  },
+  {
+   "i": 23,
+   "score": 0.98,
+   "fired": false,
+   "pred": "\t\tfor(IField field : fields) {\n\t\t\tfinal String name = field.getName().toString();\n\t\t\tList<IField> named = name2Field.get(name);\n\t\t\tif (named==null) {\n\t\t\t\tnamed = new ArrayList"
+  },
+  {
+   "i": 24,
+   "score": 0.32,
+   "fired": false,
+   "pred": "\n    def create_signed_value(self, name, value, version=None):\n        \"\"\"Signs and timestamps a string so it cannot be forged.\n        Normally used via set_secure_cookie, but provided as a separate\n        method for non-cookie uses. "
+  },
+  {
+   "i": 25,
+   "score": 0.31,
+   "fired": false,
+   "pred": "\t\t\tbase.Render (writer);\n\t\t}\n\t}\n}"
+  },
+  {
+   "i": 26,
+   "score": 0.25,
+   "fired": false,
+   "pred": "\nif __name__ == '__main__':\n    args = parser.parse_args()\n    wd = WigleDownloader( args.user, args.password, args.coordfile, args.outpath )\n    wd.run()"
+  },
+  {
+   "i": 27,
+   "score": 0.94,
+   "fired": false,
+   "pred": "               if (mod >= 156 && mod <= 159)\n                {\n                    if (i.SkillBonuses.GetBonus(1) > 0)\n                    {\n                        foreach (SkillName sk in Imbuing.Poss"
+  },
+  {
+   "i": 28,
+   "score": 0.36,
+   "fired": false,
+   "pred": "builds += platforms.get('Linux', [])\nbuilds += platforms.get('Linux 64', [])\nbuilds += platforms.get('OS X', [])\nbuilds += platforms.get('Windows', [])\n# Add Android builds if mobile is True\nif"
+  },
+  {
+   "i": 29,
+   "score": 0.91,
+   "fired": false,
+   "pred": "\t\tif (projectID!=null && issueTypeID!=null) {\n\t\t\tstateBeansList = StatusBL.getByProjectTypeIssueTypeAssignments(projectID, issueTypeID, objectID);\n\t\t} else {\n\t\t\tstateBeansList = Status"
+  },
+  {
+   "i": 30,
+   "score": 0.98,
+   "fired": false,
+   "pred": "           foreach ( ArgumentSyntax argumentSyntax in argumentSyntaxs ) {\n                if ( argumentSyntax.Parent is InvocationExpressionSyntax invocationExpression ) {\n                    if ( invocationExpression.Expression is MemberAccessExpressionSyntax memberAccessExpression ) {\n            "
+  },
+  {
+   "i": 31,
+   "score": 0.99,
+   "fired": false,
+   "pred": "       split_test = self._update_partition_id(0)\n        # Verify that the number of children is 2.\n        self._assert_children(2)\n        # Set to second group configuration.\n        split_test = self._update_partition_id(1)\n"
+  },
+  {
+   "i": 32,
+   "score": 0.0,
+   "fired": false,
+   "pred": "           //if (cff)\n            //    tmp.Add(GetCIDFontType2(piref, subsetPrefix, metrics));\n            //else\n            //    tmp.Add(GetFontBaseType(piref, subsetPrefix, toUnicode));\n            //if (to"
+  },
+  {
+   "i": 33,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\t\t\tGraphNode cgn = graphNodes.get(cell);\n\t\t\t\t\t\tif (cgn.depth == -1) continue;\n\t\t\t\t\t\t// find the parent cell\n\t\t\t\t\t\tCell parent = null;\n\t\t"
+  },
+  {
+   "i": 34,
+   "score": 0.99,
+   "fired": false,
+   "pred": "       task = new ListenableFutureTask<>(callable);\n        task.addListener(new FutureTaskListener<Bitmap>() {\n          @Override public void onSuccess(final Bitmap result) {\n            Util.runOnMain(new Runnable() {\n              @Override public void run()"
+  },
+  {
+   "i": 35,
+   "score": 0.96,
+   "fired": false,
+   "pred": "\n                // Command history down\n                if (ke.getKeyCode() == KeyEvent.VK_DOWN) {\n                    final String down = cmdHistory.goDown();\n                    if (!msgTF.getText().equals(down)) {\n                        msgTF.setText(down"
+  },
+  {
+   "i": 36,
+   "score": 0.4,
+   "fired": false,
+   "pred": "\n@navigator.register(Node, 'ManagePolicies')\nclass ManagePolicies(CFMENavigateStep):\n    VIEW = NodeManagePoliciesForm\n    prerequisite = NavigateToSibling('Details')\n    def step(self):\n       "
+  },
+  {
+   "i": 37,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\n\t\tfor (IJRecognitionListener listener : recognitionListeners) {\n\t\t\tlistener.onRecognition(timestamp, sequenceTitles);\n\t\t}\n\t}\n\tpublic void notifyPoseListeners(BigInteger timestamp, GeneralPose pose) {\n\t\t"
+  },
+  {
+   "i": 38,
+   "score": 0.51,
+   "fired": false,
+   "pred": "               base.Render(writer);\n            }\n        }\n    }\n}"
+  },
+  {
+   "i": 39,
+   "score": 0.84,
+   "fired": false,
+   "pred": "\n\t\tdamage = compound.getInteger(\"Damage\");\n\t}\n\t\n\t@Override\n\tpublic NBTTagCompound writeToNBT(NBTTagCompound compound)\n\t{\n\t\tsuper.writeToNBT(compound);\n\t\t\n\t"
+  },
+  {
+   "i": 40,
+   "score": 0.44,
+   "fired": false,
+   "pred": "       return getId() + \" [\" + getProbability() + \"%]\";\n    }\n}"
+  },
+  {
+   "i": 41,
+   "score": 0.95,
+   "fired": false,
+   "pred": "\ni = store.handle_indicators_create(t, {\n    'indicator': 'example.com',\n    'group': 'everyone',\n    'provider': 'example.com',\n    'tags': ['test'],\n    'itype': 'fqdn"
+  },
+  {
+   "i": 42,
+   "score": 0.31,
+   "fired": false,
+   "pred": "\n```\n    def test_circular_reference_deltas_3(self):\n        self.circular_reference_deltas_3(Document, Document)\n        self.circular_reference_deltas_3(Document, DynamicDocument)\n        self"
+  },
+  {
+   "i": 43,
+   "score": 0.36,
+   "fired": false,
+   "pred": "\n    def savefig(self, filename):\n        \"\"\"\n        Save the current figure to a file.\n        \"\"\"\n        if self._figure_writer:\n            self._figure_writer.write(filename, self._figure)\n        else:\n            plt.savefig(filename)"
+  },
+  {
+   "i": 44,
+   "score": 0.71,
+   "fired": false,
+   "pred": "               if (!ignored.Contains(path))\n                {\n                    toScan.Add(path);\n                }\n            }\n            foreach (var item in ignored)\n            {\n                if (_tempIgnoredPaths.TryGetValue(item, out var count))"
+  },
+  {
+   "i": 45,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\treturn read(key, computed);\n\t}\n\t@Override\n\tpublic E compute(K key,\n\t\t\t\t\t BiFunction<? super K, ? super E, ? extends E> remappingFunction) {\n\t\tI computed = internalMap.compute(key, transform"
+  },
+  {
+   "i": 46,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\n        cat = getToolByName(self.context, 'uid_catalog')\n        resbrains = cat.searchResults(query)\n        if len(resbrains) == 1:\n            contobj = resbrains[0].getObject()\n            isDiscuss"
+  },
+  {
+   "i": 47,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tset { m_ID = (ushort)value; }\n\t\t}\n\t\tpublic sbyte Z\n\t\t{\n\t\t\tget { return m_Z; }\n\t\t\tset { m_Z = value; }\n\t\t}\n\t\tpublic"
+  },
+  {
+   "i": 48,
+   "score": 0.73,
+   "fired": false,
+   "pred": "                   channelUri = scene.LandChannel.ChannelURI;\n                    //m_log.DebugFormat(\"[FreeSwitchVoice][PARCELVOICE]: region \\\"{0}\\\": Parcel \\\"{1}\\\" ({2}): avatar \\\"{3}\\\": channel_uri: {"
+  },
+  {
+   "i": 49,
+   "score": 0.23,
+   "fired": false,
+   "pred": "\t\t\t\treturn;\n\t\t\t}\n\t\t\tPayPeriodCur.DateStart=textDateStart.DateTime;\n\t\t\tPayPeriodCur.DateStop=textDateStop.DateTime;\n\t\t\tPayPeriodCur.DatePaycheck=textDatePaycheck.DateTime;"
+  },
+  {
+   "i": 50,
+   "score": 0.94,
+   "fired": true,
+   "pred": "\nlat, lon = _build_lat_lon_for_NAME_timeseries(column_headings)\n\nThis line of code is trying to extract the latitude and longitude information from the 'X' and 'Y' columns in the 'column_headings' dictionary. The function _"
+  },
+  {
+   "i": 51,
+   "score": 0.46,
+   "fired": false,
+   "pred": "def group_member_create(context, data_dict):\n    return _group_or_org_member_create(context, data_dict)\n\nYou can add the following code to check if the user is a member of the group or organization before creating a group member.\n\n```"
+  },
+  {
+   "i": 52,
+   "score": 0.86,
+   "fired": false,
+   "pred": "\t\t\t\tString label = example.getValue(predictionAttribute).toString();\n\t\t\t\tNode child = node.getChild(label);\n\t\t\t\t// setting new outcomes, confidences and depths\n\t\t\t\toutcomes[parentIndex] = child.getPartition"
+  },
+  {
+   "i": 53,
+   "score": 0.69,
+   "fired": false,
+   "pred": "           var results = new List<SearchResult>();\n            var segmentCount = segments.Length;\n            for (int i = 0; i < segmentCount; i++)\n            {\n                var segment = segments[i];\n                var result = this.SearchSegment(settings, segment"
+  },
+  {
+   "i": 54,
+   "score": 0.64,
+   "fired": false,
+   "pred": "           if (offset + 1 < strlen && '\\uDC00' <= string.charAt(offset)\n                    && string.charAt(offset) <= '\\uDFFF') {\n               codePoint = ((ch & 0xFFFF) << 10) | (string"
+  },
+  {
+   "i": 55,
+   "score": 0.26,
+   "fired": false,
+   "pred": "ObservationHistoryDAO observationHistoryDAO = new ObservationHistoryDAOImpl();\nObservationHistory observationHistory = observationHistoryDAO.getObservationHistoryByAccessionNumber(accessionNumber);\n\n\t\tif (observationHistory != null) {\n\t\t\tString studyForm ="
+  },
+  {
+   "i": 56,
+   "score": 0.83,
+   "fired": false,
+   "pred": "\t\t\t\t\tSendOrderTo(newConn, \"ServerError\", message);\n\t\t\t\t\tDropClient(newConn);\n\t\t\t\t\treturn;\n\t\t\t\t}\n\t\t\t\tif (handshake.Mod != ModData.Manifest.Id)\n"
+  },
+  {
+   "i": 57,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\tif(beans == null)\n\t\t\treturn coll;\n\t\tfor(int i = 0; i < beans.length; i++)\n\t\t{\n\t\t\tcoll.add(beans[i].buildVo());\n\t\t}\n\t\treturn coll;\n"
+  },
+  {
+   "i": 58,
+   "score": 1.0,
+   "fired": false,
+   "pred": "elif prnum == 'advanced':\n    advanced()\nelif prnum == 'viewsdb':\n    viewsdb()\nelif prnum == 'date':\n    date()\nelif prnum == 'donate':\n    donate()\nelse:\n    notify()"
+  },
+  {
+   "i": 59,
+   "score": 0.98,
+   "fired": false,
+   "pred": "           int [] ret = new int[A.Dimensions.NumberOfDimensions];\n            A.GetValueSeq(seqindex,ref ret);\n            return ret;\n        }\n    }\n}"
+  },
+  {
+   "i": 60,
+   "score": 0.64,
+   "fired": false,
+   "pred": "\n  pD[ 'plotName' ] = pD[ 'plotName' ].replace( \" \", \"_\" )\n\nWhat is the purpose of this line of code?\n\nThis line of code is replacing all spaces in the plot name with underscores. This is done to ensure that"
+  },
+  {
+   "i": 61,
+   "score": 0.57,
+   "fired": false,
+   "pred": "\t\t\tforeach (var b in builders)\n\t\t\t\tb.SetRallyPointsForNewProductionBuildings(bot);\n\t\t}\n\t}\n}"
+  },
+  {
+   "i": 62,
+   "score": 0.43,
+   "fired": false,
+   "pred": "       // Save the compiled plan for later use\n        m_currentPlan = new CompiledPlan(name, plan, catalogStmt);\n        return plan.getRoot();\n    }\n    public void savePlan(String planName, List<AbstractPlanNode> plan) {\n        JSONObject json"
+  },
+  {
+   "i": 63,
+   "score": 0.97,
+   "fired": false,
+   "pred": "\t\t\tthis.comboBox1.Size = new System.Drawing.Size(200, 21);\n\t\t\tthis.comboBox1.TabIndex = 0;\n\t\t\t//\n\t\t\t// textBox2\n\t\t\t// \n\t"
+  },
+  {
+   "i": 64,
+   "score": 0.49,
+   "fired": false,
+   "pred": "\t\t\tdcb.BaudRate = baud_rate;\n\t\t\tdcb.Parity = (byte)parity;\n\t\t\tdcb.ByteSize = (byte)data_bits;\n\t\t\tdcb.StopBits = (byte)bits;\n"
+  },
+  {
+   "i": 65,
+   "score": 0.38,
+   "fired": false,
+   "pred": "   def test_user_with_cobrand_admin_view(self):\n        admin = self.make_user('admin')\n        admin.is_superuser = True\n        admin.save()\n        cobrand = Cobranding.objects.create(user=self.user"
+  },
+  {
+   "i": 66,
+   "score": 0.78,
+   "fired": false,
+   "pred": "   args = parser.parse_args()\n    _keep_tempdir = args.keep_tempdir\n    unittest.main(argv=sys.argv)\nif __name__ == '__main__':\n    main()"
+  },
+  {
+   "i": 67,
+   "score": 0.38,
+   "fired": false,
+   "pred": "\t\t\t\tif entry[0] in newList:\n\t\t\t\t\tnewListIndex = newList.index(entry[0])\n\t\t\t\t\tcurrentListEntry = self.list[currentListIndex]\n\t\t\t\t\tcurrentListEntry[0] = entry"
+  },
+  {
+   "i": 68,
+   "score": 0.8,
+   "fired": false,
+   "pred": "               int barsLength = fCode.Length * 10 - 1;\n                return new Rectangle(fontX + x, barHeight + fontY, barsLength * x, fontY + baseline);\n            }\n        }\n        \n        /** Creates the bars.\n       "
+  },
+  {
+   "i": 69,
+   "score": 0.5,
+   "fired": false,
+   "pred": "   return results;\n  }\n}\n\nThe code you need to complete is the next line of code in the `getStringArray` method. You need to return the results array after parsing the comma-separated list.\n\nHere's the completed code:\n\n```java\n"
+  },
+  {
+   "i": 70,
+   "score": 0.28,
+   "fired": false,
+   "pred": "\n    def test_tri_polar__nearest_with_masked_data(self):\n        # Check a smallish nearest-neighbour interpolation against a result\n        # snapshot.\n        test_cube = self.cube\n        # Use just one 2d"
+  },
+  {
+   "i": 71,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           if (currPacket != null)\n            {\n                Clipboard.SetText(currPacket.ToString());\n            }\n        }\n        private void toolStripButtonConvertToBytes_Click(object sender, EventArgs e)\n        {\n            LogPacket currPacket = GetCurrent"
+  },
+  {
+   "i": 72,
+   "score": 0.25,
+   "fired": false,
+   "pred": "\ndef get_song_data(song_dir):\n    \"\"\"\n    This function takes a song directory as input and returns the MFCC features,\n    timbre, pitches, loudness, and segment information for that song.\n    \"\"\"\n    # Load the song data from"
+  },
+  {
+   "i": 73,
+   "score": 0.34,
+   "fired": false,
+   "pred": "       }\n    }\n}"
+  },
+  {
+   "i": 74,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);\n            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;\n            this.ClientSize = new System.Drawing.Size(245, 3"
+  },
+  {
+   "i": 75,
+   "score": 0.33,
+   "fired": false,
+   "pred": "\n    def nullFunction( self, name, dll, resultType=ctypes.c_int, argTypes=(), doc=None, argNames=(), extension=None, deprecated=False ):\n        \"\"\"Create a null function for the given name\"\"\"\n        return wrapper.FunctionWrapper("
+  },
+  {
+   "i": 76,
+   "score": 0.49,
+   "fired": false,
+   "pred": "           baos.write(emptyStreams.toByteArray());\n            writeUint64(header, baos.size());\n            header.write(baos.toByteArray());\n        }\n    }\n    private void writeFileEmptyFiles(final DataOutput header) throws IOException {"
+  },
+  {
+   "i": 77,
+   "score": 0.49,
+   "fired": false,
+   "pred": "                   alphaLevel += 1;\n                    if (alphaLevel > 255)\n                        alphaLevel = 255;\n                }\n                else\n                {\n                    alphaLevel -= 1;\n                    if (alphaLevel < 0)"
+  },
+  {
+   "i": 78,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           var item = Subject.GetItems().Single();\n            item.CanBeRemoved.Should().BeTrue();\n            item.CanMoveFiles.Should().BeTrue();\n        }\n        [Test]\n        public void should_be_removable_and_should_allow_"
+  },
+  {
+   "i": 79,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\n                if (_diff > 0)\n                {\n                    await RecycleItems(session, cancellationToken, pinap, ItemId.ItemPinapBerry);\n                }\n                if (_diff > 0)\n                {\n                    await RecycleItems"
+  },
+  {
+   "i": 80,
+   "score": 0.0,
+   "fired": false,
+   "pred": "f.writelines(['F) ', str(mask_reg), '\t\t# Mask region file name\\n'])\n\nThe code is incomplete. The next line of code should be:\n\nf.writelines(['F) ', str(mask_reg), '\t\t# Mask region file"
+  },
+  {
+   "i": 81,
+   "score": 0.99,
+   "fired": false,
+   "pred": "                   i += ((b & 0x08) << 2);\n                    i += ((b & 0x04) << 5);\n                    i &= 0xFF;\n                    break;\n                case 0x08:\n                    /* C"
+  },
+  {
+   "i": 82,
+   "score": 0.43,
+   "fired": false,
+   "pred": "   def _create_course(self):\n        \"\"\"\n        Create the course in Studio.\n        \"\"\"\n        course_key = CourseKey.from_string(self._course_key)\n        url = STUDIO_BASE_URL + '/course/' + course_key\n        data"
+  },
+  {
+   "i": 83,
+   "score": 0.38,
+   "fired": false,
+   "pred": "\t\tif ( splitNumber.length > 1 ) {\n\t\t\tchance = Float.parseFloat(splitNumber[1]);\n\t\t}\n\t\treturn (int) (Math.random() * chance);\n\t}\n}"
+  },
+  {
+   "i": 84,
+   "score": 0.26,
+   "fired": false,
+   "pred": "def download_request(module, name, apiid, apikey, cert_type):\n    # Download the cert file from the api host\n    url = build_url(name, apiid, \"certificates\", cert_type)\n    headers = dict()\n    headers[\"Authorization\"] ="
+  },
+  {
+   "i": 85,
+   "score": 0.96,
+   "fired": false,
+   "pred": "           this.lblPrivacy.Location = new System.Drawing.Point(6, 33);\n            this.lblPrivacy.Name = \"lblPrivacy\";\n            this.lblPrivacy.Size = new System.Drawing.Size(370, 26);\n           "
+  },
+  {
+   "i": 86,
+   "score": 0.78,
+   "fired": false,
+   "pred": "```\n        for plugname, plug in self.loaded_plugins:\n            try:\n                plug.archive = self.archive\n                plug.collect()\n            except KeyboardInterrupt:\n                raise\n            except (OSError, IOError) as e:"
+  },
+  {
+   "i": 87,
+   "score": 0.24,
+   "fired": false,
+   "pred": "\nclass IConferenceSessionFossil(ISessionFossil):\n    def getConference(self):\n        \"\"\" Conference Id \"\"\"\n    getConference.result = IConferenceFossil\n    getConference.name = \"conference\"\n    def getCategory(self"
+  },
+  {
+   "i": 88,
+   "score": 0.55,
+   "fired": false,
+   "pred": "                           parent.alertError(parent, \"Error importing message: \" + e.getMessage());\n                            setVisible(true);\n                            return false;\n                        }\n                        return true;\n                    }\n                };\n        "
+  },
+  {
+   "i": 89,
+   "score": 0.62,
+   "fired": false,
+   "pred": "\t\t       \t\t\tlayer = ((Scriptable) value).get(\"layer\", (Scriptable) value).toInt32();\n\t\t       \t\t} else if (value instanceof Number) {\n\t\t       \t\t\tlayer = ((Number) value).intValue();\n\t\t"
+  },
+  {
+   "i": 90,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\n        if (currentSession != null && currentSession.isOpened()) {\n            Request request = Request.newGraphPathRequest(currentSession, REQUEST_FIELDS, new Request.GraphUserCallback() {\n                @Override\n                public void onCompleted(GraphUser user"
+  },
+  {
+   "i": 91,
+   "score": 0.99,
+   "fired": false,
+   "pred": "\t\tfor (Emotion emotion : emotions)\n\t\t\tsum += emotion.chance;\n\t\tfor (Emotion emotion : emotions)\n\t\t\temotion.chance /= sum;\n\t}\n}\n\nThe code is incomplete and needs to be completed to normal"
+  },
+  {
+   "i": 92,
+   "score": 0.26,
+   "fired": false,
+   "pred": "\n    def test_to_xml(self):\n        \"\"\"Test exporting as an XML string.\"\"\"\n        # read and parse sample file\n        self.build = BuildJob(constants.TEST_SAMPLE_TIMESTAMP_FILE)\n        # test xml\n        self.assertEqual(\n"
+  },
+  {
+   "i": 93,
+   "score": 0.0,
+   "fired": false,
+   "pred": "   #phi1 = phi1Rad*_rad2deg;\n    #phi2 = phi1 + (3*e1/2-27*e1*e1*e1/32)*sin(2*phi1Rad)\n    #phi2 = phi"
+  },
+  {
+   "i": 94,
+   "score": 0.9,
+   "fired": false,
+   "pred": "form = ReportUserForm(request.POST)\nif form.is_valid():\n    form.save()\n    messages.success(request, \"User reported!\")\n    return HttpResponseRedirect(reverse(\"profile-user\", args=[user.username]))\nelse:\n    form = Report"
+  },
+  {
+   "i": 95,
+   "score": 0.24,
+   "fired": false,
+   "pred": "\nclass ProductAddView(MultiStepView):\n    \"\"\"A form to add a new product.\"\"\"\n    implements(IProductEditMenu)\n    schema = IProduct\n    field_names = [\n        \"name\",\n        \"displayname\",\n        \"title\",\n        \"summary\","
+  },
+  {
+   "i": 96,
+   "score": 0.36,
+   "fired": false,
+   "pred": "\t\t\t\tform.RightToLeft = RightToLeft.No;\n\t\t\t\tform.RightToLeftLayout = false;\n\t\t\t}\n\t\t}\n#endif\n\t}\n}"
+  },
+  {
+   "i": 97,
+   "score": 0.98,
+   "fired": false,
+   "pred": "               temp >>= 8;\n            }\n        }\n        return arr;\n    }\n}"
+  },
+  {
+   "i": 98,
+   "score": 0.42,
+   "fired": false,
+   "pred": "\n    def compile_tag_regex(positional_tags):\n        if not positional_tags:\n            return positional_tags\n        else:\n            new_positional_tags_list = []\n            positional_tags = positional_tags[0]\n            for flag"
+  },
+  {
+   "i": 99,
+   "score": 0.99,
+   "fired": false,
+   "pred": "               return new object[0];\n            }\n            public override bool IsDefined (Type attributeType, bool inherit)\n            {\n                return false;\n            }\n            public override ConstructorInfo[] GetConstructors (BindingFlags bindingAttr)\n            {\n          "
+  },
+  {
+   "i": 100,
+   "score": 0.24,
+   "fired": false,
+   "pred": "class OBD_PID1D(OBD_Packet):\n    name = \"PID_1D_VehicleInformation\"\n    fields_desc = [\n        ShortField('vehicle_id', 0),\n        ShortField('vehicle_type', 0),\n       "
+  },
+  {
+   "i": 101,
+   "score": 0.44,
+   "fired": false,
+   "pred": "\n\t\tself.connection = self.bus_name.get_connection()\n\t\tself.connection.add_filter(self.handle_message)\n\t\tself.connection.add_match({\"type\": \"method_call\", \"interface\": \"org.freedesktop."
+  },
+  {
+   "i": 102,
+   "score": 0.99,
+   "fired": false,
+   "pred": "               this.AddRes(index, typeof(BlackPearl), 1044353, 1, 1044253);\n                this.AddRes(index, typeof(Prism), 1073464, 1,"
+  },
+  {
+   "i": 103,
+   "score": 0.36,
+   "fired": false,
+   "pred": "\n    def __exit__(self, exc_type, exc_value, tb):\n        if self.preserved:\n            self.pop(self._preserved_exc)\n            self._preserved_exc = None\n        else:\n            _request_ctx_stack.pop()"
+  },
+  {
+   "i": 104,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\n    response = _pubsub_consumer(session, cluster_id, query_wrapper)\n    if topic_name:\n        response = response.filter(PubSubTopic.name==topic_name)\n    return response\n\nThis code is defining a function `pubsub_consumer"
+  },
+  {
+   "i": 105,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           if (resourceEntityForRelease != null) {\n                result.add(resourceEntityForRelease);\n            }\n        }\n        return result;\n    }\n    public Set<ResourceEntity> getProvidedRelatedResourcesByResourceType(ResourceEntity resource, DefaultResourceTypeDefinition default"
+  },
+  {
+   "i": 106,
+   "score": 0.38,
+   "fired": false,
+   "pred": "\n    dx = (np.sin(angles - min_rot_angle) * alen) / (src_radius + det_radius)\n    dy = (np.cos(angles - min_rot_angle) * alen) / (src_radius + det_radius)\n   "
+  },
+  {
+   "i": 107,
+   "score": 0.28,
+   "fired": false,
+   "pred": "\n    def _doSearch(self, search_params, search_mode='eponly', epcount=0, age=0):\n        # This is where the actual search is done\n        # You should override this method in your subclass\n        # and return a list of search results\n       "
+  },
+  {
+   "i": 108,
+   "score": 0.84,
+   "fired": false,
+   "pred": "\t\t\tif (type == FontSize.AsUnit)\n\t\t\t\treturn unit.ToString (fmt);\n\t\t\telse\n\t\t\t\treturn font_size_names [type];\n\t\t}\n\t\t\n\t\tpublic override string ToString ()\n\t\t{"
+  },
+  {
+   "i": 109,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\t\t\t|| (block2.Length > GetInputBlockSize()))\n\t\t\t\t{\n\t\t\t\t\tthrow new InvalidCipherTextException(\n\t\t\t\t\t\t\t\"BlockLength too large for simple addition.\\n\");\n\t\t\t\t}\n"
+  },
+  {
+   "i": 110,
+   "score": 0.88,
+   "fired": false,
+   "pred": "\t\t\tvar innerObj = (JObject)obj.Properties[0].Value;\n\t\t\tAssert.That(innerObj.Properties[0].Key, Is.EqualTo(\"The outermost value\"));\n\t\t\tAssert.That(innerObj.Properties[0].Value.Type,"
+  },
+  {
+   "i": 111,
+   "score": 0.99,
+   "fired": false,
+   "pred": "               for (int w = 0; w < width; w++) {\n                    if (h > 0 && w > 0) {\n                        edges.add(T2(w + h * width, w - 1 + (h - 1) * width));\n"
+  },
+  {
+   "i": 112,
+   "score": 0.04,
+   "fired": false,
+   "pred": "=====================\n\ni1 = iso.Isoelastics([ds])\n\nThis line of code creates an instance of the Isoelastics class, which is used to perform isoelasticity analysis on the given dataset (ds). The Isoelastics class is a"
+  },
+  {
+   "i": 113,
+   "score": 0.41,
+   "fired": false,
+   "pred": "\n        final LocalTripleStore db1 = new LocalTripleStore(new File(args[0]));\n        final LocalTripleStore db2 = new LocalTripleStore(new File(args[1]));\n\n        if (db1.modelsEqual(db2)) {\n            log"
+  },
+  {
+   "i": 114,
+   "score": 0.26,
+   "fired": false,
+   "pred": "\n    def test_lowest_spotprice_with_no_matching_zones(self):\n        \"\"\"We should return None if there are no matching zones.\"\"\"\n        history = [ {u'Timestamp': datetime.datetime(2015, 12, 31,"
+  },
+  {
+   "i": 115,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tString downloadedJarFile = performDownload();\n\t\t\tif (downloadedJarFile != null) {\n\t\t\t\treturn performInstallation(downloadedJarFile);\n\t\t\t}\n\t\t}\n\t\treturn false;\n\t}\n\t"
+  },
+  {
+   "i": 116,
+   "score": 0.39,
+   "fired": false,
+   "pred": "\t\t\tSDL.SDL_GL_DeleteContext(context);\n\t\t}\n\t}\n}"
+  },
+  {
+   "i": 117,
+   "score": 0.24,
+   "fired": false,
+   "pred": "   @property\n    def total_error(self):\n        \"\"\"1D array containing the pointwise total uncertainties.\n        :rtype: numpy.ndarray[float]\n        \"\"\"\n        return self._project_error(\n            self.x_data_error, self"
+  },
+  {
+   "i": 118,
+   "score": 0.25,
+   "fired": false,
+   "pred": "       return new CmsLink(m_structureId, m_target, m_query, m_anchor, m_type, m_internal);\n    }\n    /**\n     * Returns a string representation of this object.\n     *\n     * @return a string representation of this object\n"
+  },
+  {
+   "i": 119,
+   "score": 0.47,
+   "fired": false,
+   "pred": "                 noCanonicalIdAccountIds.add(walrusObject.getOwnerId());\n                } else {\n                  accountIdAccountMap.put(walrusObject.getOwnerId(), owningAccount);\n                }\n              } catch (AuthException e) { // In case"
+  },
+  {
+   "i": 120,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           add { _selectedFolderChanged += value; }\n            remove { _selectedFolderChanged -= value; }\n        }\n        public event EventHandler Initialized\n        {\n            add { _intialized += value; }\n            remove { _intialized -= value; }\n        }\n        #"
+  },
+  {
+   "i": 121,
+   "score": 0.67,
+   "fired": false,
+   "pred": "       ImportVmTemplateCommand command = new ImportVmTemplateCommand(createParameters());\n        command.setImportAsNewEntity(isImportAsNewEntity);\n        command.setName(name);\n        List<ConstraintViolation<ImportVmTemplateCommand>> violations = ValidationUtils."
+  },
+  {
+   "i": 122,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tw10.TopAttach = ((uint)(1));\n\t\t\tw10.BottomAttach = ((uint)(2));\n\t\t\tw10.LeftAttach = ((uint)(5));\n\t\t\tw10.RightAttach = ((uint"
+  },
+  {
+   "i": 123,
+   "score": 0.26,
+   "fired": false,
+   "pred": "   self.system['TOTALSTATUS'] = self.totalstatus\n    self.system['STATUS'] = self.status\n    self.system['SCRIPTSTATUS'] = self.scriptstatus\n    self.system['PARSTATUS'] = self.parstatus\n    self.system['UN"
+  },
+  {
+   "i": 124,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\treturn new ConstructorBuilder(mb);\n\t\t\t// What should be the return type of the method?\n\t\t\t// I think it should be void, but I'm not sure.\n\t\t\t// I'm not sure if it's possible to define a method"
+  },
+  {
+   "i": 125,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\n      return (Builder) new Builder().MergeFrom(prototype);\n    }\n    \n    [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]\n    [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]\n    [global::System.CodeDom.Compiler.GeneratedCodeAttribute(\""
+  },
+  {
+   "i": 126,
+   "score": 0.74,
+   "fired": false,
+   "pred": "vertices[x] = new Vector3f();\n            }\n            IntBuffer indices = getIndexBuffer();\n            vertices[0].set(getVertex(indices.get(getVertIndex(i, 0))));\n            vertices[1].set(getVertex(indices.get("
+  },
+  {
+   "i": 127,
+   "score": 0.97,
+   "fired": false,
+   "pred": "       if (CmsStringUtil.isEmptyOrWhitespaceOnly(showDateData)) {\n            // no date columns are hidden\n            return result;\n        }\n        // check if date columns are hidden\n        String[] dateCols = CmsStringUtil.split(showDateData,"
+  },
+  {
+   "i": 128,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tyield return new WaitForEndOfFrame();\n\t\t\tif (dynamicHeight)\n\t\t\t{\n\t\t\t\ttextRect.sizeDelta = displayTextRect.sizeDelta;\n\t\t\t\tdisplayText.text = inputField.text;\n\t\t\t"
+  },
+  {
+   "i": 129,
+   "score": 0.88,
+   "fired": false,
+   "pred": "       Height = GetBestHeight();\n      }\n      base.OnSizeChanged(e);\n    }\n    #endregion\n  }\n}"
+  },
+  {
+   "i": 130,
+   "score": 0.95,
+   "fired": false,
+   "pred": "               lastUser = r[\"CreatedBy\"].ToString();\n                }\n                if (!Users.Contains(lastUser))\n                {\n                    Users.Add(lastUser);\n                }\n            }\n            foreach (string user in Users)\n            {\n               "
+  },
+  {
+   "i": 131,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\tdirections |= ScrollDirection.Right;\n\t\t\tif (Viewport.LastMousePos.Y >= Game.Renderer.Resolution.Height - EdgeScrollThreshold)\n\t\t\t\tdirections |= ScrollDirection.Down;\n\t\t\tif (Viewport."
+  },
+  {
+   "i": 132,
+   "score": 0.59,
+   "fired": false,
+   "pred": "           // check if all discount criteria codes are used\n            if (CriteriaCodesUsed.Count != DiscountTable.Columns.Count)\n            {\n                ValidationColumn = DiscountTable.Columns[PcDiscountTable.ColumnDiscountCriteriaCode];\n                // displays a warning message"
+  },
+  {
+   "i": 133,
+   "score": 0.99,
+   "fired": false,
+   "pred": "               stream.Read (buffer, 0, buffer.Length);\n                // Adding file content as byte array.\n                args.Add (filename, buffer);\n            }\n        }\n    }\n}"
+  },
+  {
+   "i": 134,
+   "score": 0.32,
+   "fired": false,
+   "pred": "\n    @property\n    def all_strong(self):\n        \"\"\"Are all requirements strong?\n        return: True if all requirements are strong, else False\n        rtype: bool\n        \"\"\"\n        return all(req.strong for req in self.packages + self.groups)\n\n"
+  },
+  {
+   "i": 135,
+   "score": 0.74,
+   "fired": false,
+   "pred": "\t\t\tget { return Enabled && !CopyRange; }\n\t\t}\n\t\tpublic string CustomRange\n\t\t{\n\t\t\tget { return _customRange; }\n\t\t\tset\n\t\t\t{\n\t\t\t\tif (value == _customRange)"
+  },
+  {
+   "i": 136,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tget { return dataDir; }\n\t\t}\n\t\tpublic string ConfigurationDirectory {\n\t\t\tget { return confDir; }\n\t\t}\n\t\tpublic string CacheDirectory {\n\t\t\tget { return cacheDir; }\n\t\t}\n\t}\n"
+  },
+  {
+   "i": 137,
+   "score": 0.61,
+   "fired": false,
+   "pred": "           assert bugAnnotation.getAnnotationType() != null;\n            assert bugAnnotation.getSourceLineAnnotation() != null;\n        }\n    }\n}"
+  },
+  {
+   "i": 138,
+   "score": 0.29,
+   "fired": false,
+   "pred": "\tpublic class Apple : Food\n\t{\n\t\t[Constructable]\n\t\tpublic Apple() : this( 1 )\n\t\t{\n\t\t}\n\t\t[Constructable]\n\t\tpublic Apple( int amount ) : base( amount, 0x13F0"
+  },
+  {
+   "i": 139,
+   "score": 0.99,
+   "fired": false,
+   "pred": "                       if (eFarm.MinionsHit >= Menu.GetSlider(\"LaneClearECount\"))\n                        {\n                            E.Cast(eFarm.Position);\n                        }\n                    }\n                    if (Menu.GetBool(\"LaneClearQ\") &&"
+  },
+  {
+   "i": 140,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\treturn get(x, y, width, height, 0.0, 0.0, DEFAULT_FILL, anchor);\n}\n}\n\nThe code is a helper class to create GridBagConstraints in a more readable way. It provides static methods to create GridBagConstraints with"
+  },
+  {
+   "i": 141,
+   "score": 0.44,
+   "fired": false,
+   "pred": "\n    def pollen(self, region):\n        filename = 'gds/specials/warnings/FG/s_b31fg.xml'\n        fb = self._retr_file(filename)\n        tree = xml.etree.cElementTree.from"
+  },
+  {
+   "i": 142,
+   "score": 0.23,
+   "fired": false,
+   "pred": "\ndef test_field_name_model_based():\n    \"\"\"JSONAlchemy - field name model based\"\"\"\n    clean_field_model_definitions()\n    field_model_def = Field_parser.field_definition_model_based(\n        'title', 'test_"
+  },
+  {
+   "i": 143,
+   "score": 0.98,
+   "fired": false,
+   "pred": "                   new[] {new object[] {10, \"E1\"}});\n                // widen to double\n                var stmtTextCreateDouble = namedWindow\n                    ? \"create window MyInfraWD#keepall as (f1 double, f2 string)\"\n                "
+  },
+  {
+   "i": 144,
+   "score": 0.39,
+   "fired": false,
+   "pred": "\n    def __truediv__(self, other):\n        try:\n            other = float(other)\n        except:\n            return NotImplemented\n        c = self.copy()\n        return c.__itruediv__(other)\n\nThis line of code defines the true division"
+  },
+  {
+   "i": 145,
+   "score": 0.52,
+   "fired": false,
+   "pred": "\n    def _get_meta_tags(self, cr, uid, view_id, context=None):\n        \"\"\" Returns the meta tags of a view.\n        \"\"\"\n        view = self.browse(cr, uid, view_id, context=context)\n        meta_"
+  },
+  {
+   "i": 146,
+   "score": 0.89,
+   "fired": false,
+   "pred": "           value = createHTMLView(c, text);\n        }\n        if (value != null) {\n            c.putClientProperty(BasicHTML.propertyKey, value);\n        }\n        else if (oldValue != null) {\n            c.putClientProperty(BasicHTML."
+  },
+  {
+   "i": 147,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\n    s = create(filename, content)\n    assert s.name_is_testharness\n    assert s.content_is_testharness\n    item_type, items = s.manifest_items()\n    assert item_type == \"testharness\"\n    assert"
+  },
+  {
+   "i": 148,
+   "score": 0.92,
+   "fired": false,
+   "pred": "\t\t\t\tmapping.SqlLoader = new HbmSqlLoader();\n\t\t\t}\n\t\t\tmapping.SqlLoader.namedQuery = namedQueryReference;\n\t\t}\n\t\t#endregion\n\t}\n}\n\nThe code is incomplete and needs to be completed to implement"
+  },
+  {
+   "i": 149,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\twriter.WriteEncodedInt( (int) m_Members.Count );\n\t\t\tforeach ( PlayerState pl in m_Members )\n\t\t\t{\n\t\t\t\tpl.Serialize( writer, m_Faction, m_Members );\n\t\t\t}\n"
+  },
+  {
+   "i": 150,
+   "score": 0.5,
+   "fired": false,
+   "pred": "\n        invocationQueue.pop();\n\nThis line of code removes the topmost element from the invocation queue. The topmost element is the current invocation that is being processed. After this line of code, the invocation queue will no longer contain the current invocation.\n\nThe current inv"
+  },
+  {
+   "i": 151,
+   "score": 0.43,
+   "fired": false,
+   "pred": "```\nself.pytest_command = pytest\n```\nIf `pytest` is provided in the PR metadata, set it as the pytest command to be used.\n\nIf `sprout_appliances` is provided in the PR metadata, set it as the number of appl"
+  },
+  {
+   "i": 152,
+   "score": 0.98,
+   "fired": false,
+   "pred": "               if (phi) {\n                    ValuePhiNode phiNode = getCachedPhi(key, value.getStamp());\n                    for (int i = 1; i < states.size(); i++) {\n                        ValueNode otherValue = states.get(i)."
+  },
+  {
+   "i": 153,
+   "score": 0.93,
+   "fired": false,
+   "pred": "\n    if (mCallback != null) {\n        try {\n            mCallback.handleCallSessionEvent(event);\n        } catch (RemoteException ignored) {\n        }\n    }\n}\n}\n\nYou need to implement the abstract methods in the ImsVideoCallProvider class."
+  },
+  {
+   "i": 154,
+   "score": 0.49,
+   "fired": false,
+   "pred": "\t\t\t\tfrom.SendGump(new EodonianWallMapGump(from));\n\t\t\t}\n\t\t}\n\t\t\n\t\tpublic EodonianWallMap(Serial serial) : base(serial)\n\t\t{\n\t\t}\n\t\t"
+  },
+  {
+   "i": 155,
+   "score": 0.31,
+   "fired": false,
+   "pred": "```\ndb.create_all()\n```\nThis line of code creates all the tables defined in the Record, RecordMetadata, Bibxxx and BibrecBibxxx classes."
+  },
+  {
+   "i": 156,
+   "score": 0.55,
+   "fired": false,
+   "pred": "\n    def remove_user_session(self, username, domain, resource):\n        \"\"\"Method to remove a user session for debugging.\n        Accepted parameters are the same as to the constructor of :py:class:`~xmpp_backends.base.UserSession`.\n        \"\"\""
+  },
+  {
+   "i": 157,
+   "score": 0.34,
+   "fired": false,
+   "pred": "\n    def save(self, fpath):\n        \"\"\"\n        Save the binary representation of the file to *fpath*.\n        **Keyword argument**:\n          - *fpath*: string, full or relative path to the file.\n        \"\"\"\n        _BaseFile.save(self, f"
+  },
+  {
+   "i": 158,
+   "score": 0.25,
+   "fired": true,
+   "pred": "\ndef main():\n  \"\"\" Main function\n  \"\"\"\n  agent = ValidateOutputDataAgent()\n  agent.initialize()\n  agent.execute()\n  agent.finalize()\n\nif __name__ == \"__main__\":\n  main()"
+  },
+  {
+   "i": 159,
+   "score": 0.44,
+   "fired": false,
+   "pred": "\t\t\tif(uri.getPath().startsWith(PLUGINS_PREFIX))\n\t\t\t\treturn action;\n\t\t\t// Allow access to Library for searching, form passwords are used for actions such as adding bookmarks\n\t\t\tif(uri.getPath().equals(\"/"
+  },
+  {
+   "i": 160,
+   "score": 0.31,
+   "fired": false,
+   "pred": "\n    @defer.inlineCallbacks\n    def check_single_build_deferred(self, buildResult, verifiedScore):\n        gsp = yield self.setupGerritStatusPush(reviewCB=sampleReviewCBDeferred)\n        msg = yield self.run_fake_single"
+  },
+  {
+   "i": 161,
+   "score": 0.94,
+   "fired": false,
+   "pred": "self.category = atom.Category()\n\nif __name__ == '__main__':\n  unittest.main()"
+  },
+  {
+   "i": 162,
+   "score": 0.81,
+   "fired": false,
+   "pred": "Map<String, AnnotationMirror> r2) {\n            Map<String, AnnotationMirror> result = new HashMap<>();\n            for (Map.Entry<String, AnnotationMirror> e : r1.entrySet()) {\n                if (r2.containsKey("
+  },
+  {
+   "i": 163,
+   "score": 0.26,
+   "fired": false,
+   "pred": "classes = [\n    MATERIAL_MT_sss_presets,\n    MATERIAL_MT_specials,\n    MATERIAL_UL_matslots,\n    MaterialButtonsPanel,\n    MATERIAL_PT_context_material,\n"
+  },
+  {
+   "i": 164,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           if (_engine.Memory.Map.Cartridge.MapperNo == 16)\n            {\n                var map16 = (Mapper16) _engine.Memory.Map.CurrentMapper;\n                timer_irq_Latch_16 = map16.Timer"
+  },
+  {
+   "i": 165,
+   "score": 0.27,
+   "fired": false,
+   "pred": "\nJMenuItem jMenuItem = new JMenuItem(\"Open Document\");\njMenuItem.setActionCommand(\"OpenDocument\");\njMenuItem.addActionListener(oActionListener);\n_jMnuRoot.add(jMenuItem);\n}\n\nprivate void insertMenus(){\nJMenuBar jMenu"
+  },
+  {
+   "i": 166,
+   "score": 0.03,
+   "fired": false,
+   "pred": "\t\tAdd(\"Party Quest\", 70026); // Party Quest Scroll [10 Blue Bears]\n\t}\n}\n//---------------------------------------------------------------------------\n// End of File\n//---------------------------------------------------------------------------"
+  },
+  {
+   "i": 167,
+   "score": 0.37,
+   "fired": false,
+   "pred": "\t\t\tint height = min;\n\t\t\tfor (int i = min; i < Int32.MaxValue; i++) {\n\t\t\t\tLayoutParams params = new RelativeLayout.LayoutParams (LayoutParams.WrapContent, i);\n\t\t\t\tLayoutParams ="
+  },
+  {
+   "i": 168,
+   "score": 0.65,
+   "fired": false,
+   "pred": "\n    return self.announcement.title\n\nThis line of code returns the title of the announcement that is cross-published."
+  },
+  {
+   "i": 169,
+   "score": 0.41,
+   "fired": false,
+   "pred": "lexers.register_lexer(PhpLexer.name, PhpLexer)\n# Add PHP lexer to the list of lexers used by Sphinx\nlexers.set_lexer_by_name('php', PhpLexer)\n#"
+  },
+  {
+   "i": 170,
+   "score": 0.99,
+   "fired": false,
+   "pred": "                ORDER BY sdate, stime ''', (i,))\n    rows = cursor.fetchall()\n    print \"Rows for group: \", i, \" are: \", rows\n    j = 1\n    while j < len(rows):\n        print \"Row: \", j\n"
+  },
+  {
+   "i": 171,
+   "score": 0.61,
+   "fired": false,
+   "pred": "\n```python\n    conn.table('projects').get(project_id).update({'last_snapshot': timestamp_to_rethinkdb(timestamp)}).run()\n```\n\nThis line of code updates the 'last_snapshot' field of the project with the given project\\_id"
+  },
+  {
+   "i": 172,
+   "score": 0.33,
+   "fired": false,
+   "pred": "\t\t\tcase \"complicity\":\n\t\t\t\tMsg(\"I don't know what you're talking about.\");\n\t\t\t\tbreak;\n\t\t}\n\t}\n\tprotected override async Task Conversation()\n\t{\n\t\tMsg(\"I'm a shepher"
+  },
+  {
+   "i": 173,
+   "score": 0.15,
+   "fired": false,
+   "pred": "responses = {\n    'LOGIN_ACCEPTED': LoginAcceptedResponse,\n    'LOGIN_ACCEPTED_NEW_VER': LoginAcceptedNewVerResponse,\n    'LOGGED_OUT': LoggedOutResponse,\n    'RESOURCE': ResourceResponse,\n"
+  },
+  {
+   "i": 174,
+   "score": 0.42,
+   "fired": false,
+   "pred": "\n    def add_host(self, host_data):\n        \"\"\"\n        Add a HostData object to the TaskData object.\n        \"\"\"\n        self.host_data[host_data.uuid] = host_data\n        if self.start is None:\n            self.start"
+  },
+  {
+   "i": 175,
+   "score": 0.99,
+   "fired": false,
+   "pred": "               Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(uri));\n                startActivity(intent);\n            }\n        }\n    }\n}\n\nI want to add a check to see if the URL is a valid URL before opening it. I am not"
+  },
+  {
+   "i": 176,
+   "score": 0.31,
+   "fired": false,
+   "pred": "\n@behave.step(\"primary in \\\"{path}\\\" has packages\")\ndef primary_in_path_contains_packages(context, path):\n    check_context_table(context, [\"Name\", \"Epoch\", \"Version\", \"Release\", \"Architecture\"])\n    file"
+  },
+  {
+   "i": 177,
+   "score": 0.37,
+   "fired": false,
+   "pred": "\nif self.distribution.has_ext_modules():\n    build_ext = self.get_finalized_command('build_ext')\n    inputs.extend(build_ext.get_inputs())\n\nThis code checks if the distribution has any extension modules. If it does,\n"
+  },
+  {
+   "i": 178,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tfor (int j = 0; j < lazyPropertyNames.Length; j++)\n\t\t\t{\n\t\t\t\tobject propValue = disassembledValues[j];\n\t\t\t\tif (InitializeLazyProperty(fieldName, entity, session, snapshot, j"
+  },
+  {
+   "i": 179,
+   "score": 0.44,
+   "fired": false,
+   "pred": "\n    '-o', log_name + '.out',\n    '-e', log_name + '.err',\n    '-l', 'h_vmem=%s' % request['job_max_vmem'],\n    '-l', 'h_cpus=%s' % request['job"
+  },
+  {
+   "i": 180,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\n            return View(\"Form\", new DelegateViewModel());\n        }\n        // Add a relationship (EventDelegate) between Event (parent) Delegate (child)\n        [HttpPost]\n        [RolesRequired(\"Admin\",\"SaveEventDelegate\")]\n        public ActionResult SaveEvent"
+  },
+  {
+   "i": 181,
+   "score": 0.99,
+   "fired": false,
+   "pred": "                       var circle = (Circle) obj;\n                        return string.Format(\"({0},{1},{2},{3})\", circle.Radius, circle.X, circle.Y, circle.Width);\n                    }\n                    if (obj is Range)\n                    {\n                "
+  },
+  {
+   "i": 182,
+   "score": 0.31,
+   "fired": false,
+   "pred": "\n    def download(self, url, post=None):\n        if post is None:\n            post = {}\n        post[\"username\"] = self.user\n        post[\"password\"] = self.account.getAccountData(self.user)['password']\n        post[\"shorten\"]"
+  },
+  {
+   "i": 183,
+   "score": 0.56,
+   "fired": false,
+   "pred": "\t\t\treturn path.Count > 0 ? path[0] : null;\n\t\t}\n\t\tCPos GetSearchFromLocation(Actor self)\n\t\t{\n\t\t\t// If we are at the refinery, search from the refinery entrance.\n\t\t\tvar"
+  },
+  {
+   "i": 184,
+   "score": 0.89,
+   "fired": false,
+   "pred": "```\n                       self.logger.error(\"service %s restart failed\" % service_name)\n                       return False\n```\n\nIn this code, the `BootSync` class is used to synchronize the Cobbler configuration with the filesystem. The `run` method is the main"
+  },
+  {
+   "i": 185,
+   "score": 0.25,
+   "fired": false,
+   "pred": "return Event.newBuilder().setSource(source).setSeqNo(seqNo.getAndIncrement());\n    }\n}\n\nThe code you need to complete is the next line of code in the `newEvent()` method. This line should return a new `Event.Builder` object with"
+  },
+  {
+   "i": 186,
+   "score": 0.37,
+   "fired": false,
+   "pred": "           for (PpmContext currentContext = context.Suffix; currentContext != PpmContext.ZERO; currentContext = currentContext.Suffix)\n            {\n                if (currentContext.NumberStatistics == 0)\n                {\n                    gotoLoopEntry = true;\n                "
+  },
+  {
+   "i": 187,
+   "score": 0.99,
+   "fired": false,
+   "pred": "               return new DicomAttributeSL(tag, bb);\n            });\n        /// <summary>\n        /// The Sequence VR.\n        /// </summary>\n        public static readonly DicomVr SQvr = new DicomVr(\"SQ\", false"
+  },
+  {
+   "i": 188,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tint sessionID = Convert.ToInt32(tFull[3]);\n\t\t\tbool sessionFound = false;\n\t\t\tforeach(Session session in session_l) {\n\t\t\t\tif(session.ID == sessionID) {\n\t\t\t\t\t"
+  },
+  {
+   "i": 189,
+   "score": 0.37,
+   "fired": false,
+   "pred": "\n    def test_larger_than_file_at_start(self):\n        o = self.file(b'abc')\n        insert_bytes(o, 4, 0)\n        self.assertEquals(b'\\x00\\x00\\x00abc"
+  },
+  {
+   "i": 190,
+   "score": 0.14,
+   "fired": false,
+   "pred": "<tr>\n    <td>Mac OS X (Intel)</td>\n    <td>\n      <a onClick=\"return onDownload(this)\" id=\"mac-bundle\"\n         href=\"http://dl.google.com/android/adt/<?cs var:sdk.mac_"
+  },
+  {
+   "i": 191,
+   "score": 0.0,
+   "fired": false,
+   "pred": "# plot the individual runs\n\nHere's a possible solution for the next line of code:\n\n```python\nindividual_runs = cr['runs']\nfor run_num, run_results in enumerate(individual_runs):\n    run_durations"
+  },
+  {
+   "i": 192,
+   "score": 0.34,
+   "fired": false,
+   "pred": "\n    def test_GID(self):\n        \"\"\"\n        Check UID/GID switches when current effective GID is non-root.\n        \"\"\"\n        self._testUIDGIDSwitch(1, 1, 1, 0, [], [0, 1])"
+  },
+  {
+   "i": 193,
+   "score": 0.33,
+   "fired": false,
+   "pred": "g.setColor(MetalLookAndFeel.getControl());\n\t\t\t\t}\n\t\t\t\telse{\n\t\t\t\t\tg.setColor(MetalLookAndFeel.getControl());\n\t\t\t\t\tg.fillRect(x, y,"
+  },
+  {
+   "i": 194,
+   "score": 0.34,
+   "fired": false,
+   "pred": "def simulateClassifier(knn, patternDict, testName):\n  \"\"\"\n  Simulates the kNN classifier on the given patterns.\n  \"\"\"\n  failures = \"\"\n  numPatterns = len(patternDict)\n  for i in xrange(numPatterns):\n"
+  },
+  {
+   "i": 195,
+   "score": 0.79,
+   "fired": false,
+   "pred": "       final int index = (offset - headerSize()) / kind.width.numberOfBytes;\n        mirror.writeElement(kind, index, value);\n    }\n    @HOSTED_ONLY\n    public void writeValue(Kind kind, ObjectMirror mirror, int offset, Object value)"
+  },
+  {
+   "i": 196,
+   "score": 0.96,
+   "fired": false,
+   "pred": "           if (string.IsNullOrEmpty(relativePath)) {\n                return null;\n            }\n            // resolve relative path to absolute path\n            string absolutePath = FileUtils.CombinePaths(Parent.OutputDirectory, relativePath);\n            if (File.Exists(absolutePath)) {"
+  },
+  {
+   "i": 197,
+   "score": 0.65,
+   "fired": false,
+   "pred": "\ndef str_format_list(string, *args, **kwargs):\n    \"\"\"\n    A slightly modified version of the native str.format(), using {% and %}\n    instead of { and }\n    \n    >>> str_format_list('{a}', a=2)\n"
+  },
+  {
+   "i": 198,
+   "score": 0.52,
+   "fired": false,
+   "pred": "       i20 = i18 + 1;\n      }\n      i11 = i16;\n      i21 = i19;\n      i24 = i24 + 1;\n      i26 = i26 + i10;\n     "
+  },
+  {
+   "i": 199,
+   "score": 0.93,
+   "fired": false,
+   "pred": "```\nstr += s.ToString() + \"\\n\";\n```\n}\nreturn str;\n}\n\n```\n\nYou can create a new method `GetStateByName` to find a state by its name in the `Layer` class. Here's an example implementation:\n\n"
+  },
+  {
+   "i": 200,
+   "score": 0.33,
+   "fired": false,
+   "pred": "\n            Spells.Add(\n                new SpellData\n                {\n                    ChampionName = \"Lucian\",\n                    SpellName = \"LucianRMis\",\n                    Slot = SpellSlot.R,\n                    Type = SkillShotType."
+  },
+  {
+   "i": 201,
+   "score": 0.34,
+   "fired": false,
+   "pred": "\n\t\twhen(securityContext.getUser()).thenReturn(new EmfUser(\"test.user\", \"test.user@test.com\", \"test.user\", \"test.user\", \"test.user\",\n\t\t\t\t\"test.user\", \"test.user\", \"test"
+  },
+  {
+   "i": 202,
+   "score": 0.5,
+   "fired": false,
+   "pred": "\n@testlib.with_context\ndef test_popen_raises_error(self, context):\n    with self.assertRaises(subprocess.CalledProcessError):\n        subprocess.Popen(\n            ['/bin/false'],\n            stdin=subprocess."
+  },
+  {
+   "i": 203,
+   "score": 0.59,
+   "fired": false,
+   "pred": "\t\t\tif (string.IsNullOrEmpty(configDirectory)) {\n\t\t\t\tconfigDirectory = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), applicationName);\n\t\t\t}\n\t\t\tif (string.IsNullOrEmpty(dataDirectory"
+  },
+  {
+   "i": 204,
+   "score": 0.5,
+   "fired": false,
+   "pred": "\n\t\tinternal void SetTable (DataTable table)\n\t\t{\n\t\t\tif (Table != table) {\n\t\t\t\tif (Table != null) {\n\t\t\t\t\tRemoveFromConstraintCollectionCleanup (Table.Constraints);\n\t\t\t\t\tTable."
+  },
+  {
+   "i": 205,
+   "score": 0.54,
+   "fired": false,
+   "pred": "       self.retranslateUi(Dialog)\n        QtCore.QMetaObject.connectSlotsByName(Dialog)\n\n    def retranslateUi(self, Dialog):\n        _translate = QtCore.QCoreApplication.translate\n        Dialog.setWindowTitle(_translate(\"Dialog\", \"Preferences"
+  },
+  {
+   "i": 206,
+   "score": 0.44,
+   "fired": false,
+   "pred": "               return false;\n            }\n            String stationId = wxs.getString( wxs.getColumnIndex( Wxs.STATION_ID ) );\n            mStationId = stationId;\n            Cursor wx = result[ 1 ];\n            if ( wx == null || !"
+  },
+  {
+   "i": 207,
+   "score": 0.58,
+   "fired": false,
+   "pred": "\t\t\t\tint results = s.CreateQuery(\"from Continent\").List().Count;\n\t\t\t\tQueryStatistics continentStats = stats.GetQueryStatistics(\"from Continent\");\n\t\t\t\tAssert.IsNotNull(continentStats, \"stats were null\");\n\t\t\t\t"
+  },
+  {
+   "i": 208,
+   "score": 0.38,
+   "fired": false,
+   "pred": "               uiCRCITTSum = (uiCRCITTSum >> 8) ^ (uiCRCITTSum & 0x00FF) ^ (uiByteValue ^ ((uiCRCITTSum & 0xFF00) >> 8));\n            }\n"
+  },
+  {
+   "i": 209,
+   "score": 0.49,
+   "fired": false,
+   "pred": "\t\treturn getMode().getShootingSpeed();\n}\n}\n\npublic enum SentryMode {\n\tCAMOUFLAGE_HP(0, false, false),\n\tCAMOUFLAGE_PASSIVE(1, false, false),\n\tCAMOUFLAGE"
+  },
+  {
+   "i": 210,
+   "score": 0.94,
+   "fired": false,
+   "pred": "           return new IHyperlinkDetector[] {\n                    new JavaHyperlinkDetector(editor) };\n        }\n        return new IHyperlinkDetector[] {\n                new CeylonHyperlinkDetector(editor, controller),\n                new Ceylon"
+  },
+  {
+   "i": 211,
+   "score": 0.91,
+   "fired": false,
+   "pred": "self.aspectWidget = Object3DAspect(self)\nself.scaleWidget = Object3DScale(self)\nself.privateWidget = Object3DPrivateInterface(self)\nself.l.addWidget(self.drawingModeWidget)\nself.l.addWidget("
+  },
+  {
+   "i": 212,
+   "score": 0.26,
+   "fired": false,
+   "pred": "\t\t\t\tcase 3: // Set value\n\t\t\t\t\t{\n\t\t\t\t\t\tif ( m_Mobile.CheckAlive() )\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tstring[] values = new string[2];\n\t\t"
+  },
+  {
+   "i": 213,
+   "score": 0.58,
+   "fired": false,
+   "pred": "                    for (Object valueChoice : valueChoices)\n                     {\n                        String label = selectConverter.convert(valueChoice);\n                        if (Strings.equalsIgnoreCase(label, value.toString()))\n                        {\n                           chosenOb"
+  },
+  {
+   "i": 214,
+   "score": 0.34,
+   "fired": false,
+   "pred": "\t\t\t\tfor (int k=0; k<maxChangesRecorded; k++)\n\t\t\t\t\tsb.append(\"\"+k+\"\\t\"+fractionWithAmount[i][j][k]+\"\\n\");\n\t\treturn sb.toString();\n\t}\n\t"
+  },
+  {
+   "i": 215,
+   "score": 0.98,
+   "fired": false,
+   "pred": "                           foreach (KeyValuePair<int, int> unpricedLine in unpricedLines)\n                            {\n                                //get the index of the purchase order and line that contained the unpriced product\n                                int orderIndex = unpricedLine.Key"
+  },
+  {
+   "i": 216,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tget { throw new NotImplementedException (); }\n\t\t\tset { throw new NotImplementedException (); }\n\t\t}\n\t\t[MonoTODO]\n\t\tpublic bool UseTask {\n\t\t\tget { throw new NotImplementedException (); }\n\t"
+  },
+  {
+   "i": 217,
+   "score": 0.41,
+   "fired": false,
+   "pred": "       final int groupMode = 0000;\n        final int groupId = new Random().nextInt(SecurityManagerImpl.MAX_GROUP_ID);\n        final int userId = new Random().nextInt(SecurityManagerImpl.MAX_USER_ID);\n        final int userGroupId"
+  },
+  {
+   "i": 218,
+   "score": 0.64,
+   "fired": false,
+   "pred": "\t\t\treturn v - viewport.Center;\n\t\t}\n\t\tpublic static Vector2 RelativeTo (this Vector2 v, Vector2 center)\n\t\t{\n\t\t\treturn v - center;\n\t\t}\n\t\tpublic static Vector2 RelativeTo (this"
+  },
+  {
+   "i": 219,
+   "score": 0.36,
+   "fired": false,
+   "pred": "class endpoint_stats_union(XDRUnion):\n    members = {\n        0: endpoint_stats,\n        1: XDRTypedef('endpoint_stats_v1', endpoint_stats),\n    }\n\nYou can define the `endpoint_stats_union` class as follows:"
+  },
+  {
+   "i": 220,
+   "score": 0.96,
+   "fired": false,
+   "pred": "\t\t\t\t\tRemoveClient(i, m_workerSocketList, disconnect_client);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n"
+  },
+  {
+   "i": 221,
+   "score": 0.53,
+   "fired": false,
+   "pred": "           if(type == Portal.RequestType.Step) {\n                List<StepBucket> stepBucketList = convertToStepBucketList(list);\n                notifyStepsReceived(FitnessLibrary.IFitnessLibraryListener.ExecutionStatus.Success, requestId, stepBucketList);\n           "
+  },
+  {
+   "i": 222,
+   "score": 0.49,
+   "fired": false,
+   "pred": "def GenerateSingleUseHelperFunction(bind_count, exec_count):\n  GenerateHelperFunction(bind_count, exec_count, 'NewSingleCallback',\n                         'SingleUseCallback', True)\n\ndef GenerateHelperFunction(bind_count, exec_count, function_name,\n"
+  },
+  {
+   "i": 223,
+   "score": 0.32,
+   "fired": false,
+   "pred": "\n    return HttpResponse(simplejson.dumps([range_item_dict(item) for item in items]), content_type=\"application/json\")\n\nThis code is used to convert a list of items into a JSON format.\nIt does this by using the `simplejson.dumps()"
+  },
+  {
+   "i": 224,
+   "score": 0.74,
+   "fired": false,
+   "pred": "               new VarNode(\"score\"), null/* c */, Scope.DEFAULT_CONTEXTS));\n                final ServiceNode service = new ServiceNode();\n                service.setService(new ConstantNode(searchIV));\n                serviceGraphPattern.setService(service);\n                whereClause"
+  },
+  {
+   "i": 225,
+   "score": 0.26,
+   "fired": false,
+   "pred": "\n```\ndef dispatch(self, request, *args, **kwargs):\n    if request.POST.get(\"set_is_active\"):\n        return self._handle_set_is_active()\n    return super(UserDetailView, self).dispatch(request, *args, **"
+  },
+  {
+   "i": 226,
+   "score": 0.99,
+   "fired": false,
+   "pred": "     get { return this.ResolvedAssembly.PublicKeyToken; }\n    }\n    /// <summary>\n    /// The version of the assembly reference.\n    /// </summary>\n    public Version Version {\n      get { return this.ResolvedAssembly.Version; }\n    }\n"
+  },
+  {
+   "i": 227,
+   "score": 0.0,
+   "fired": false,
+   "pred": "           // TODO: Implement the TFQMR algorithm\n            // The algorithm is described in Chapter 7, section 7.4.3, page 219\n            // of the book \"Iterative methods for sparse linear systems\"\n            // by Yousef Saad.\n            //"
+  },
+  {
+   "i": 228,
+   "score": 0.72,
+   "fired": false,
+   "pred": "\t\t\tApfloat median = sortedNumbers[left];\n\t\t\tApfloat[] medians = new Apfloat[1];\n\t\t\tmedians[0] = median;\n\t\t\treturn medians;\n\t\t} else {\n\t\t\tApfloat median1 ="
+  },
+  {
+   "i": 229,
+   "score": 0.37,
+   "fired": false,
+   "pred": "\n        if reference_set_map[v] != -1:\n            A[focal.index(v), reference_set_map[v]] += 1\n            L[focal.index(v)] += 1\n        v = parent[v]\n        sample_count"
+  },
+  {
+   "i": 230,
+   "score": 0.35,
+   "fired": false,
+   "pred": "\n    def test_items_to_raw(self):\n        \"\"\"Test whether fetched items are properly loaded to ES\"\"\"\n        result = self._test_items_to_raw()\n        self.assertEqual(result['items'], len(self.items))\n        self.assertGreater"
+  },
+  {
+   "i": 231,
+   "score": 0.38,
+   "fired": false,
+   "pred": "\t\t\t\t\t\t\t\t\t\tif (slot.Value.LockTeam && orderManager.LobbyInfo.ClientInSlot(slot.Key) == null)\n\t\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\t\t\tvar bot ="
+  },
+  {
+   "i": 232,
+   "score": 0.81,
+   "fired": false,
+   "pred": "\t\t\t\treturn base.ToString() + \" (\" + _rootCause.ToString() + \")\";\n\t\t\t}\n\t\t\treturn base.ToString();\n\t\t}\n\t}\n}"
+  },
+  {
+   "i": 233,
+   "score": 0.21,
+   "fired": false,
+   "pred": "\nclass HeadersFrame(DataFrame):\n    \"\"\"\n    \"\"\"\n    frame_type = FrameType.HEADERS\n    defined_flags = FrameFlag.create_flag_set('END_HEADERS')\n    def __init__(self, stream_id, headers=None):\n       "
+  },
+  {
+   "i": 234,
+   "score": 0.55,
+   "fired": false,
+   "pred": "           var nodes = cluster.Nodes.ToList();\n            var bb = cluster.BoundaryCurve.BoundingBox;\n            foreach (var node in nodes) {\n                if (node.BoundingBox.Intersects(bb))\n                    throw new Exception(\"Node \" +"
+  },
+  {
+   "i": 235,
+   "score": 0.85,
+   "fired": false,
+   "pred": "m_maxSlopeCosine = cos(m_maxSlopeRadians);\n}\ndouble btKinematicCharacterController::getMaxSlope()\n{\n\treturn m_maxSlopeRadians;\n}\ndouble btKinematicCharacterController::getMaxS"
+  },
+  {
+   "i": 236,
+   "score": 0.64,
+   "fired": false,
+   "pred": "       for (ExpressionTree initializer : initializers) {\n            if (canBeLeaked(initializer)) {\n                checker.report(Result.failure(\"unique.leaked\"), initializer);\n            }\n        }\n        return super.visitNewArray(node, p);"
+  },
+  {
+   "i": 237,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tif (nbttagcompound == null)\n\t\t\t{\n\t\t\t\tnbttagcompound = new NBTTagCompound();\n\t\t\t\tstack.setTagCompound(nbttagcompound);\n\t\t\t}\n\t\t\tN"
+  },
+  {
+   "i": 238,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\tif (typeAttribute != null)\n\t\t\t\t\t_type = typeAttribute.Value;\n\t\t\t}\n\t\t}\n\t\t/// <summary>\n\t\t/// Creates the methods associated to this comment item.\n\t\t/// </summary>\n\t\t"
+  },
+  {
+   "i": 239,
+   "score": 0.29,
+   "fired": false,
+   "pred": "\t\t\tusing (TrackBar myTrackBar = new TrackBar()) {\n\t\t\t\tmyTrackBar.AutoSize = false;\n\t\t\t\tmyTrackBar.Height = 50;\n\t\t\t\tmyTrackBar.Width = 80;\n\t\t\t"
+  },
+  {
+   "i": 240,
+   "score": 0.41,
+   "fired": false,
+   "pred": "\t\t\twhen(classType.isClass()).thenReturn(false);\n\t\t\twhen(classType.castToClass()).thenReturn(classType);\n\t\t\twhen(classType.isInitialized()).thenReturn(true);\n\t\t\tdoReturn(Collections.singleton("
+  },
+  {
+   "i": 241,
+   "score": 0.93,
+   "fired": false,
+   "pred": "\t\tif (this.postdominators == null) {\n\t\t\tif (other.postdominators != null)\n\t\t\t\treturn false;\n\t\t} else if (!this.postdominators.equals(other.postdominators))\n\t\t\treturn false;\n"
+  },
+  {
+   "i": 242,
+   "score": 0.75,
+   "fired": false,
+   "pred": "           int min2 = wideLExtent[start][r.leftChild];\n            int min = (min1 > min2 ? min1 : min2);\n            if (min > narrowL) { // can this left constituent stretch far enough to reach the right constituent?\n              continue"
+  },
+  {
+   "i": 243,
+   "score": 0.61,
+   "fired": false,
+   "pred": "           'rsync', '--archive', '--compress', '--exclude=pg_hba.conf',\n            '--exclude=pg_ident.conf', '--exclude=pg_stat_tmp',\n            '--exclude=pg_xlog', '--exclude"
+  },
+  {
+   "i": 244,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tprocess.IsRunningChanged -= DbgProcess_IsRunningChanged;\n\t\t\tprocess.DelayedIsRunningChanged -= DbgProcess_DelayedIsRunningChanged;\n\t\t\tprocess.ThreadsChanged -= DbgProcess_ThreadsChanged;\n\t\t\tprocess.R"
+  },
+  {
+   "i": 245,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\twriter.attribute( null, \"b\", String.valueOf( b ) );\n\t\twriter.endTag( null, name );\n\t}\n}"
+  },
+  {
+   "i": 246,
+   "score": 0.74,
+   "fired": false,
+   "pred": "\t\tif ( !(aThat instanceof Contact) ) {\n\t\t\treturn false;\n\t\t}\n\t\tfinal Contact that = (Contact)aThat;\n\t\tif ( this.getId() == null ) {\n\t\t\tif ( that.getId() != null ) {\n"
+  },
+  {
+   "i": 247,
+   "score": 0.37,
+   "fired": false,
+   "pred": "\n    print(\"Total number of rejected timesteps : %s\" %total_rej)\n\nThe code is a multi-body simulation that uses the Lubachevsky-Stillinger (LS) algorithm to solve the equations of motion for a system of rigid bodies in a fluid. The simulation"
+  },
+  {
+   "i": 248,
+   "score": 0.53,
+   "fired": false,
+   "pred": "       if cdata:\n            # We have a constant index, so we can remove the subtensor\n            return [node.inputs[0][cdata[0]]]\n        idx = node.op.idx_list\n        if all(isinstance(e, slice) and e.start"
+  },
+  {
+   "i": 249,
+   "score": 0.34,
+   "fired": false,
+   "pred": "\n    def save(self):\n        \"\"\"Override save to add user to the selected groups\"\"\"\n        user = SystersUser.objects.get(user=self.user)\n        groups = self.cleaned_data['groups']\n        for group_id in groups:\n            group"
+  },
+  {
+   "i": 250,
+   "score": 0.2,
+   "fired": false,
+   "pred": "\ndef _query_events_hold(query):\n    \"\"\"Hold onto listeners against a query.\"\"\"\n    pass\n\nThis code defines a function `_query_events_hold` which takes a `query`\nobject as an argument and does nothing. This function is used to hold onto\nlisten"
+  },
+  {
+   "i": 251,
+   "score": 0.28,
+   "fired": false,
+   "pred": "```\n    def get_display_items(self):\n        \"\"\"\n        Returns a list of XBlock instances that should be displayed\n        in the student view.\n        \"\"\"\n        return [child for child in self.get_children() if child.location in self.show_tag_"
+  },
+  {
+   "i": 252,
+   "score": 0.53,
+   "fired": false,
+   "pred": "\n    for change in data_model_changes:\n        key = change.key\n        old_value = change.old_value\n        new_value = change.new_value\n        if isinstance(key, tuple):\n            # translate changes to global data\n            global_change = Array"
+  },
+  {
+   "i": 253,
+   "score": 0.94,
+   "fired": false,
+   "pred": "\t\t\tif (Class != null && type == null)\n\t\t\t{\n\t\t\t\tif (Method != null || Field != null || Sig != null)\n\t\t\t\t{\n\t\t\t\t\tStaticCompiler.IssueMessage(Message.MapXmlError, \"not"
+  },
+  {
+   "i": 254,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tthis.objYLabel.Size = new System.Drawing.Size(200, 32);\n\t\t\tthis.objYLabel.TabIndex = 18;\n\t\t\tthis.objYLabel.Text = \"Description...\";\n\t\t\t// "
+  },
+  {
+   "i": 255,
+   "score": 0.91,
+   "fired": false,
+   "pred": "\n        c = self.get(\"mail/syncmail.5\")\n        self.assertEqual(c.who, \"warner\")\n        self.assertEqual(set(c.files), set([\"buildbot/changes/freshcvsmail.py\"]))\n        self.assertEqual("
+  },
+  {
+   "i": 256,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\n        if (termData == null) {\n            termData = new ArrayListValuedHashMap<>();\n            this.data.put(row.get(ID_KEY), termData);\n        }\n\n        for (Map.Entry<String, String> datum : csvData.entry"
+  },
+  {
+   "i": 257,
+   "score": 0.4,
+   "fired": false,
+   "pred": "\t\tif(isPassiveFlower()) {\n\t\t\tif(player.isSneaking()) {\n\t\t\t\tif(linkedCollector != null) {\n\t\t\t\t\tIManaCollector collector = (IManaCollector) linkedCollector;\n\t"
+  },
+  {
+   "i": 258,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           intrinsicCohesion += this.getRepresentativity(component, c);\n        }\n        this.memorizedcohesion.put(c, intrinsicCohesion);\n        return intrinsicCohesion;\n    }\n    private void birthCase3(ArrayList<"
+  },
+  {
+   "i": 259,
+   "score": 0.21,
+   "fired": false,
+   "pred": "```\nif __name__ == '__main__':\n    do_upgrade()\n```\nThis line of code is used to run the upgrade script when the script is executed directly. It calls the `do_upgrade()` function.\n\nYou should add your own code inside the"
+  },
+  {
+   "i": 260,
+   "score": 0.51,
+   "fired": false,
+   "pred": "\t\t\tcomputerMgmt.Close();\n\t\t}\n\t\tprivate void CPC_Load(object sender, System.EventArgs e)\n\t\t{\n\t\t\tupdateTreeViews();\n\t\t\tupdateListViews(\"Computer\");\n\t\t}\n\t\tprivate"
+  },
+  {
+   "i": 261,
+   "score": 0.87,
+   "fired": false,
+   "pred": "   for (java.util.Date date : exceptionDates) {\n      exDateList.add(new Date(date));\n    }\n    return new ExDate(exDateList);\n  }\n  /**\n   * Gets an occurrence of the specified event starting at the specified date"
+  },
+  {
+   "i": 262,
+   "score": 0.59,
+   "fired": false,
+   "pred": "sourceEventBinding.EventName = SourceEventName;\nsourceEventBinding.EventTarget = DataSource.Component;\nsourceEventBinding.EventMethod = new dfEventBinding.EventMethod( OnSourceEvent );\nsourceEventBinding.Bind();\n\t}\n\tprivate void bindTargetEvent()\n\t"
+  },
+  {
+   "i": 263,
+   "score": 0.31,
+   "fired": false,
+   "pred": "           ISwitchManager switchManager = (ISwitchManager) ServiceHelper.getInstance(ISwitchManager.class, containerName,\n                    this);\n            if (switchManager == null) {\n                resultBean.setStatus(false);\n                resultBean.setMessage(\""
+  },
+  {
+   "i": 264,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\tsuper(id, path, width, height);\n\t\t\t}\n\t\t}\n\t\tprivate Images()\n\t\t{\n\t\t\tEdischargeAlertsEtc = new ImageHelper(102179, \"images/EdischargeAlerts"
+  },
+  {
+   "i": 265,
+   "score": 0.49,
+   "fired": false,
+   "pred": "       return rnd.nextInt(size);\n    }\n}"
+  },
+  {
+   "i": 266,
+   "score": 0.31,
+   "fired": false,
+   "pred": "\n    def make_naa_annotations(self, project_uuid, naa_annotated_proj_uuid):\n        \"\"\" makes annotations to describe NAA\n            (Neutron Activation Analysis) attributes by\n            copying annoations from another project\n            with NAA"
+  },
+  {
+   "i": 267,
+   "score": 0.82,
+   "fired": false,
+   "pred": "           buffer.Append(\"          .shrinktofit= \")\n                .Append(StringUtil.ToHexString(ShrinkToFit)).Append(\"\\n\");\n            buffer.Append(\"          .mergecells = \")\n                .Append(StringUtil.ToHexString("
+  },
+  {
+   "i": 268,
+   "score": 0.83,
+   "fired": false,
+   "pred": "\t\t\t\t// half-width kana\n\t\t\t\tvalue = (ch - 0xFF60) * 2;\n\t\t\t\tvalue = ((int) (extraToJis [value])) |\n\t\t\t\t\t\t(((int) (extraToJis"
+  },
+  {
+   "i": 269,
+   "score": 0.37,
+   "fired": false,
+   "pred": "\n    src = off1//off2//off3\n    obj.operands = [dst, composer([env.cst(src.int(),28),env.cst(0,4)])]\n    obj.type = type_data_processing\n\nThis line of code"
+  },
+  {
+   "i": 270,
+   "score": 0.46,
+   "fired": false,
+   "pred": "\t\t\tProperties properties = new Properties();\n\t\t\tstream = location.openStream();\n\t\t\tproperties.load(stream);\n\t\t\treturn new JRPropertiesMap(properties);\n\t\t}\n\t\tcatch (IOException e)\n\t\t{\n\t\t\tthrow"
+  },
+  {
+   "i": 271,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           return this == CREATIVE;\n        }\n        /**\n         * Returns true if this is the SURVIVAL game type\n         */\n        public boolean isSurvival()\n        {\n            return this == SURVIVAL;\n        }\n        /**\n         *"
+  },
+  {
+   "i": 272,
+   "score": 0.56,
+   "fired": false,
+   "pred": "\t\t\tCommonSecurityDescriptor csd = new CommonSecurityDescriptor\n\t\t\t\t(true, false, ControlFlags.None, null, null, null, null);\n\t\t\tAssert.AreEqual (0, csd.DiscretionaryAcl.Count);\n\t\t\tAssert"
+  },
+  {
+   "i": 273,
+   "score": 0.45,
+   "fired": false,
+   "pred": "\n    def run(self):\n        while True:\n            result = self.__queue.get()\n            self.__idle(self.__progress_cb,\n                    float(self.__queue.qsize()) / len(self.__results))\n            self.__queue.put(result)\n"
+  },
+  {
+   "i": 274,
+   "score": 0.33,
+   "fired": false,
+   "pred": "       foreach (MethodInfo method in typeof(PhotonView).GetMethods(BindingFlags.Public | BindingFlags.Instance))\n        {\n            if (method.Name.StartsWith(\"RPC\"))\n            {\n                additionalRpcs.Add(method.Name);\n            }\n"
+  },
+  {
+   "i": 275,
+   "score": 0.35,
+   "fired": false,
+   "pred": "       transport = GlobalTransport.getTransport(getActivity(), message.echo);\n        if (transport != null) {\n            message = transport.getMessages().get(msgid);\n        } else {\n            is_corrupt = true;\n        }\n        if (is_corrupt"
+  },
+  {
+   "i": 276,
+   "score": 0.36,
+   "fired": false,
+   "pred": "\n        # Transformation matrix\n        op_cc = np.linalg.inv(self.symmetry.op_scc[s]).round().astype(int)\n        # Transformation of k-point\n        k_cc = self.ibzk_kc[k]\n"
+  },
+  {
+   "i": 277,
+   "score": 0.99,
+   "fired": false,
+   "pred": "       CreateUtkastRequest utkastRequest = buildRequest(intygsTyp);\n        utkastRequest.setPatientEfternamn(Strings.repeat(\"a\", 255));\n        Response response = utkastController.createUtkast(intygsTyp"
+  },
+  {
+   "i": 278,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\tforeach (ILNode child in block.GetChildren()) {\n\t\t\t\t\tif (child is ILBasicBlock) {\n\t\t\t\t\t\tILBasicBlock childAsBB = child as ILBasicBlock;\n\t\t\t\t\t\tif (prevChildAsBB"
+  },
+  {
+   "i": 279,
+   "score": 0.72,
+   "fired": false,
+   "pred": "\t    if (IsRagdoll) {\n\t\treturn;\n\t    }\n\t    //if we're not a ragdoll then we're going to be\n\t    IsRagdoll = true;\n\t    if (rb != null) {\n\t\t"
+  },
+  {
+   "i": 280,
+   "score": 0.34,
+   "fired": false,
+   "pred": "\n    def __init__(self, config={}):\n        super().__init__(config)\n        self.layer_type = LayerType.fracture\n        self.fracture_id = int\n        \"\"\"Fracture index\"\"\"\n        self.fracture_name"
+  },
+  {
+   "i": 281,
+   "score": 0.85,
+   "fired": false,
+   "pred": "       out[outOff + 3] = (byte)((num >> 24) & 0xff);\n        out[outOff + 2] = (byte)((num >> 16) & 0xff);\n        out[outOff + 1] = (byte)((num"
+  },
+  {
+   "i": 282,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           super( source, new Predicate<PatternMatch>()\n            {\n                public boolean apply( PatternMatch match )\n                {\n                    for ( Map.Entry<String, PatternNode> entry :\n                        objectVariables.entrySet() )\n                    {\n             "
+  },
+  {
+   "i": 283,
+   "score": 0.15,
+   "fired": false,
+   "pred": "def transform_values_holder_xml_json_to_json(values_xml_json, format = None):\n    if not values_xml_json:\n        return None\n    if format is None:\n        format = 'float'\n    if isinstance(values_xml_json,"
+  },
+  {
+   "i": 284,
+   "score": 0.83,
+   "fired": false,
+   "pred": "           frameToClose = (InternalFrame)buttons.get(btn);\n            try {\n              frameToClose.setSelected(true);\n            } catch (PropertyVetoException ex) {\n            }\n          }\n        }\n      });\n      frame.addInternalFrameListener(new"
+  },
+  {
+   "i": 285,
+   "score": 0.12,
+   "fired": false,
+   "pred": "\ngetLC('J0000+0000')"
+  },
+  {
+   "i": 286,
+   "score": 0.26,
+   "fired": false,
+   "pred": "   for (int y = 0; y < p.getRasterHeight(); y++)\n    {\n      for (int x = 0; x < p.getRasterWidth(); x++)\n      {\n        double depth = p.getDepth(x, y);\n        if"
+  },
+  {
+   "i": 287,
+   "score": 0.72,
+   "fired": false,
+   "pred": "                   ContentValues values = new ContentValues();\n                    values.put(Db.Table1.ID_GROUP, newId);\n                    db.update(Db.Table1.TABLE_NAME, values, Db.Table1.ID_GROUP + \" = \" + deleteId,"
+  },
+  {
+   "i": 288,
+   "score": 0.32,
+   "fired": false,
+   "pred": "           }\n        }\n        #endregion\n        internal IntPtr Ptr\n        {\n            get { return m_ptr; }\n        }\n    }\n}"
+  },
+  {
+   "i": 289,
+   "score": 0.5,
+   "fired": false,
+   "pred": "LOGIN_REDIRECT_URL = '/'\n\nThe above code is the default settings for a Django project. The `LOGIN_REDIRECT_URL` variable is set to `/`, which means that after a successful login, the user will be redirected to the home page of the website."
+  },
+  {
+   "i": 290,
+   "score": 0.48,
+   "fired": false,
+   "pred": "\t\t\tqueue.RemoveAll(pi => pi.Item == itemName && pi.Number == numberToCancel);\n\t\t}\n\t\tprotected void BeginProduction(ProductionItem item)\n\t\t{\n\t\t\tqueue.Add(item);\n\t\t\tplayerResources."
+  },
+  {
+   "i": 291,
+   "score": 0.99,
+   "fired": false,
+   "pred": "\n        infoText += \" file\" if numberOfFiles==1 else \" files\"\n        infoText += \"<br>\"\n\n        if numberOfHiddenFiles>0:\n            infoText += \"(+\" + str(numberOfHiddenFiles) + \" hidden \"\n            infoText += \"file\""
+  },
+  {
+   "i": 292,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\n        code = code.replace('%', '%%')\n\n        # replace the variables\n        for x in self.env.get_vars():\n            code = code.replace('%%' + x, self.env[x])\n\n        # write the result\n        self.outputs"
+  },
+  {
+   "i": 293,
+   "score": 0.33,
+   "fired": false,
+   "pred": "\n```\ndef readKnowledgeBase(self, knowledge_yaml):\n```\n\nThis function reads the knowledge base from a YAML file. The knowledge base is a collection of facts and rules that the planning system uses to reason about the world. The function takes a string argument `know"
+  },
+  {
+   "i": 294,
+   "score": 0.94,
+   "fired": false,
+   "pred": "\t\t\t\t\t\t\t\t\t+ chemical[ 0 ][ idx + reactorExtent ] ) * hdiv0;\n\t\t\t\t\tdelta[ 1 ][ idx ] += MULT( chemical[ 1 ][ idx - reactorExtent ] + chemical[ "
+  },
+  {
+   "i": 295,
+   "score": 0.99,
+   "fired": false,
+   "pred": "               if (pattern == null) {\n                    throw JsonException.$(0, \"TIMESTAMP format pattern is required\");\n                }\n                // timestamp format is required\n                if (timestampFormatFactory.get(pattern) == null) {\n                    throw JsonException.$"
+  },
+  {
+   "i": 296,
+   "score": 0.54,
+   "fired": false,
+   "pred": "\t\t\tentity.cti_id = qs.GetInt32(0);\n\t\t\treturn true;\n\t\t}\n\t}\n}"
+  },
+  {
+   "i": 297,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tthrow new NotImplementedException();\n\t\t}\n\t\tpublic object Replace(object original, object target, object owner)\n\t\t{\n\t\t\tthrow new NotImplementedException();\n\t\t}\n\t\tpublic IType[] GetPropertyTypes()\n\t\t"
+  },
+  {
+   "i": 298,
+   "score": 0.33,
+   "fired": false,
+   "pred": "def main():\n    argument_spec = ce_argument_spec()\n    argument_spec.update(dict(\n        key_id=dict(type='int', required=True),\n        auth_pwd=dict(type='str', no_log=True),\n        auth_"
+  },
+  {
+   "i": 299,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           component = self.store.update_item(component, editing_user)\n            child = self.store.update_item(child, editing_user)\n            sibling = self.store.update_item(sibling, editing_user)\n        after_update = datetime.datetime"
+  },
+  {
+   "i": 300,
+   "score": 0.91,
+   "fired": false,
+   "pred": "digest.update((byte) (TEXT_CODE & 0xff));\n        updateWith(ch, start, length);\n    }\n    public void ignorableWhitespace(char ch[], int start, int length) throws SAXException {\n        digest.update((byte) ((COMM"
+  },
+  {
+   "i": 301,
+   "score": 0.34,
+   "fired": false,
+   "pred": "\ndef mkrange(dict):\n    return aetypes.Range(dict['min'], dict['max'])\n\nThis code is incomplete. It is missing the definition of the function `mkppcportrec`. This function is used in the `mktargetid` function, which is called"
+  },
+  {
+   "i": 302,
+   "score": 0.42,
+   "fired": false,
+   "pred": "           var request = api.ActionDescriptor.GetControllerDescriptor().ControllerType.GetMethod(actionName);\n            if (request == null)\n            {\n                throw new InvalidOperationException(string.Format(CultureInfo.CurrentCulture, Resources.HelpPage_SampleGenerator_NoMethodFound,"
+  },
+  {
+   "i": 303,
+   "score": 0.21,
+   "fired": false,
+   "pred": "\ndef _key_up(self, path, model, column):\n    if not path:\n        return None\n    iter = model.get_iter(path)\n    if iter.prev_sibling():\n        return model.get_path(iter.prev_sibling())\n"
+  },
+  {
+   "i": 304,
+   "score": 0.4,
+   "fired": false,
+   "pred": "           beanProperties.addPropertyValue(LegacyConfigPostProcessor.PROPERTY_LOCATIONS, newLocationList);\n        }\n        return beanProperties;\n    }\n    /*\n     * (non-Javadoc)\n     * @see org.springframework.core.PriorityOrdered"
+  },
+  {
+   "i": 305,
+   "score": 0.16,
+   "fired": false,
+   "pred": "if f:\n    lines = f.readlines()\n    f.close()\n    if any(line.strip() == \"\" for line in lines):\n        module.fail_json(msg=\"Password file contains blank lines\")\n\n# Check if the file exists\nif not os.path"
+  },
+  {
+   "i": 306,
+   "score": 0.97,
+   "fired": false,
+   "pred": "       [In, MarshalAs(UnmanagedType.LPStruct)] Guid guidExtendedType,\n        [In, MarshalAs(UnmanagedType.Interface)] IntPtr pUnk\n        );\n        [PreserveSig]\n        int Flush();\n        [PreserveSig]\n"
+  },
+  {
+   "i": 307,
+   "score": 0.42,
+   "fired": false,
+   "pred": "       authorizations.addAcl(\n                Principals.getCurrentPrincipals(),\n                directedAclKeys.getPrincipal(),\n                directedAclKeys.getSecurableObject(),\n                EnumSet.of( Permission.READ ) );\n        return null;"
+  },
+  {
+   "i": 308,
+   "score": 0.6,
+   "fired": false,
+   "pred": "```\n        if len(element) > 0:\n            for child in element:\n                if not self.verify_element(child):\n                    return False\n        return True\n```\nThis code checks if the element has any child elements. If it does, it iterates"
+  },
+  {
+   "i": 309,
+   "score": 0.06,
+   "fired": false,
+   "pred": "=====================\nclass NodeList(object):\n    __slots__ = ('_nodes', '_ownerDocument')\n    def __init__(self, nodes=()):\n        self._nodes = nodes\n        self._ownerDocument = None\n    def __len__(self):\n        return len"
+  },
+  {
+   "i": 310,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\t\t(EMSSceneSection) objectToTest, diagnostician, map);\n\t\t\t}\n\t\t};\n\t\tvalidateEMSSceneSectionMassCasualtyIndicatorTestCase.doValidationTest();\n\t}\n\t/**\n\t*\n\t*"
+  },
+  {
+   "i": 311,
+   "score": 0.56,
+   "fired": false,
+   "pred": "\t\t\tif (decoder.peekType(TlvTypeCodes.KeyLocatorDigest, endOffset)) {\n\t\t\t\tkeyLocator.setKeyData(new Blob(decoder.readBlobTlv(TlvTypeCodes.KeyLocatorDigest), true"
+  },
+  {
+   "i": 312,
+   "score": 0.81,
+   "fired": false,
+   "pred": "\n        for(int i = 0; i < ActiveWeapons.size(); i++){\n            ActiveWeapons.get(i).update(delta);\n        }\n\n        //Updates the camera\n        if(myPlayer.destination.x != destx || myPlayer."
+  },
+  {
+   "i": 313,
+   "score": 0.53,
+   "fired": false,
+   "pred": "       action.setColor( color );\n      }\n    } );\n    hpanel.add( m_btnOk );\n    m_panel.add( hpanel );\n    setWidget( m_panel );\n    center();\n  }\n  public EbGameJoin getAction()"
+  },
+  {
+   "i": 314,
+   "score": 0.96,
+   "fired": false,
+   "pred": "\n    err = json.loads(r.data.decode(\"utf-8\"))\n    if \"status\" in err and err[\"status\"] == False:\n        msgs = [e[\"msg\"] for e in err[\"errors\"]]\n        raise RuntimeError(\", \".join(msgs))"
+  },
+  {
+   "i": 315,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\t\t\tresponse = service.MergeOrder(request);\n\t\t\t\t\t});\n\t\t\t\tmergedOrder = response.MergedOrder;\n\t\t\t\tfailureReason = null;\n\t\t\t}\n\t\t\tcatch (Exception e)\n\t\t"
+  },
+  {
+   "i": 316,
+   "score": 0.32,
+   "fired": false,
+   "pred": "def _total_components_flux(flux: float, components: List[float], consumption: bool = True) -> float:\n    \"\"\"Calculate the total flux of a given component.\n    Parameters\n    ----------\n    flux : float\n        The flux value of a reaction.\n   "
+  },
+  {
+   "i": 317,
+   "score": 0.48,
+   "fired": false,
+   "pred": "\n    def get_for_path(self, pootle_path, user):\n        \"\"\"Returns units that fall below the `pootle_path` umbrella.\n        :param pootle_path: An internal pootle path.\n        :param user: The user"
+  },
+  {
+   "i": 318,
+   "score": 0.37,
+   "fired": false,
+   "pred": "\n        migrations.AddField(\n            model_name='academiccenter',\n            name='city',\n            field=models.ForeignKey(to='events.City'),\n        ),\n        migrations.AddField(\n            model_name='academiccenter',\n            name='"
+  },
+  {
+   "i": 319,
+   "score": 0.38,
+   "fired": false,
+   "pred": "\n    def process_packet(self, poxpkt, inputport):\n        '''Process an incoming POX packet.  Mainly want to check whether\n        it's an ARP and update our ARP \"table\" state'''\n        # self.logger.debug(\"Switch {} processing packet"
+  },
+  {
+   "i": 320,
+   "score": 0.41,
+   "fired": false,
+   "pred": "   if (!m_IgnoreChanges) {\n      if (m_RecentItems.size() >= m_MaxCount) {\n        m_RecentItems.remove(m_MaxCount);\n      }\n      m_RecentItems.add(0, item);\n      writeProps"
+  },
+  {
+   "i": 321,
+   "score": 0.41,
+   "fired": false,
+   "pred": "           if (target.Faction != null && target.Faction.IsEnemy(src.Faction))\n                return true;\n            return false;\n        }\n    }\n}"
+  },
+  {
+   "i": 322,
+   "score": 0.99,
+   "fired": false,
+   "pred": "       if (halfTradePeriodDate == null && takeOfferDate != null)\n            halfTradePeriodDate = new Date(takeOfferDate.getTime() + getOffer().getPaymentMethod().getMaxTradePeriod() / 2);\n        return halfTradePeriodDate"
+  },
+  {
+   "i": 323,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tif (a == null) a = LeadingAny(p.down);\n\t\t}\n\t\treturn a;\n\t}\n\t\n\tstatic void CompSyncSets() {\n\t\tallSyncSets = new BitArray(Symbol.terminals.Count);\n\t\t"
+  },
+  {
+   "i": 324,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tbuff[4] = (byte)(address & 0x000000ff);\n\t\t\tWriteReport(buff);\n\t\t\t// wait for the read to complete\n\t\t\tif(!mReadDone.WaitOne(1000, false))"
+  },
+  {
+   "i": 325,
+   "score": 0.25,
+   "fired": false,
+   "pred": "\t\t\tthis.caseInsensitive = caseInsensitive;\n\t\t}\n\t\tpublic int compare(MskJointVo o1, MskJointVo o2)\n\t\t{\n\t\t\tif(o1 == null && o2 == null)\n\t\t\t"
+  },
+  {
+   "i": 326,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\t\tSendEmail( filePath );\n\t\t\t}\n\t\t\tcatch\n\t\t\t{\n\t\t\t\tConsole.WriteLine( \"failed\" );\n\t\t\t}\n\t\t}\n\t\tprivate static string GetTimeStamp()\n\t\t{\n"
+  },
+  {
+   "i": 327,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\tIList list = session.CreateCriteria(typeof(Item))\n\t\t\t\t\t.Add(Expression.Gt(\"Id\", 2))\n\t\t\t\t\t.SetCacheable(true)\n\t\t\t\t\t.List();\n\t\t\t\tAssert"
+  },
+  {
+   "i": 328,
+   "score": 0.94,
+   "fired": false,
+   "pred": "           for (k += 3; i < N1 + N2 + N3; i++, k += 3)\n            {\n                _indx2Units[i] = k & 0xff;\n            }\n            for (k += 4; i < N_"
+  },
+  {
+   "i": 329,
+   "score": 0.26,
+   "fired": false,
+   "pred": "class StorageRate(ComputeRate):\n    RATE_TYPE = 'Storage'\n    def __getitem__(self, name):\n        return self.fields[name]\n    @property\n    def exists(self):\n        try:\n            navigate_to(self, 'Details')\n"
+  },
+  {
+   "i": 330,
+   "score": 0.41,
+   "fired": false,
+   "pred": "\t\t\tif ( useShadowBuffer )\n\t\t\t{\n\t\t\t\tshadowBuffer.Lock( offset, length, BufferLocking.WriteOnly );\n\t\t\t\tMemory.Copy( src, shadowBuffer.LockPtr, length );\n\t\t\t\tshadowBuffer.Unlock();"
+  },
+  {
+   "i": 331,
+   "score": 0.42,
+   "fired": false,
+   "pred": "\t\tself.scan_sat = buildTerTransponder(self.orbital_position)\n\nThe code is for a Satfinder plugin. The plugin is used to scan for satellites and transponders. The plugin is based on the ScanSetup and ServiceScan classes. The plugin allows"
+  },
+  {
+   "i": 332,
+   "score": 0.37,
+   "fired": false,
+   "pred": "           else {\n                // TODO: parse filter string\n            }\n            return;\n        case ZMQ.ZMQ_SOCKET_TYPE:\n            type = (Integer) optval;\n            return;\n        case ZMQ.ZMQ_IDENTITY_S"
+  },
+  {
+   "i": 333,
+   "score": 0.8,
+   "fired": false,
+   "pred": "               // Write the decoded row to the output stream\n                fout.Write(curr, 0, bytesPerRow);\n                // Copy the current row to the previous row\n                Array.Copy(curr, 0, prior, 0, bytesPerRow);\n           "
+  },
+  {
+   "i": 334,
+   "score": 0.99,
+   "fired": false,
+   "pred": "       s = lowlevel.SignalMessage('/a/b/c', 'foo.bar', 'baz')\n        self.assertEqual(s.get_interface(), None)\n        self.assertFalse(s.has_interface('com.example.Foo'))\n        s.set_"
+  },
+  {
+   "i": 335,
+   "score": 0.35,
+   "fired": false,
+   "pred": "\n    for element in amap.get_domain().get_generator_list():\n        output += \"<h1(8, 4)0, h4(4, 0), \" + str(element)\n        output += \"> contains \"\n        try:\n            m_product"
+  },
+  {
+   "i": 336,
+   "score": 0.41,
+   "fired": false,
+   "pred": "           AssertParseError(\n                \"1:1: Message type \\\"protobuf_unittest.TestAllTypes\\\" has no field \" +\n                \"named \\\"optional_nosuchfield\\\".\",\n                \"optional_nosuchfield: 123\");\n            AssertParseError"
+  },
+  {
+   "i": 337,
+   "score": 0.7,
+   "fired": false,
+   "pred": "\t\tfinal Object old = map.remove( key );\n\t\treturn old;\n\t}\n\t@Override\n\tpublic void putAll(Map m) {\n\t\tif ( isPutQueueEnabled() ) {\n\t\t\tfinal List<Put> puts = new ArrayList<Put>();"
+  },
+  {
+   "i": 338,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\t\t( m.Account as Server.Accounting.Account ).Username );\n\t\t\t}\n\t\t\tcatch {}\n\t\t}\n\t\t/// <summary>\n\t\t/// Records a staff member deleting an auction\n\t\t/// </summary>\n\t\t///"
+  },
+  {
+   "i": 339,
+   "score": 0.29,
+   "fired": false,
+   "pred": "\n    @api.multi\n    def attendance_action_change(self):\n        \"\"\" Changes the attendance of the employee.\n            Returns the new attendance.\n        \"\"\"\n        self.ensure_one()\n        if self.manual_attendance:\n            return self.attendance_"
+  },
+  {
+   "i": 340,
+   "score": 0.33,
+   "fired": false,
+   "pred": "\t\tgrdResultsRow parentRow = form.grdResults().getRows().findRow(orderInvestigationLiteVo.getSpecimen().getSpecimenIndex().getSpecimenIndex());\n\t\tif (parentRow == null)\n\t\t{\n\t\t\tparentRow = form"
+  },
+  {
+   "i": 341,
+   "score": 0.99,
+   "fired": false,
+   "pred": "               pt = (POINT)c.ReadToStructure(0, typeof(POINT));\n                c.Dispose();\n                return pt;\n            }\n        }\n        /// <summary>\n        /// Position of the lower right corner of this item.\n        /// </summary>"
+  },
+  {
+   "i": 342,
+   "score": 0.38,
+   "fired": false,
+   "pred": "```\n        terminal = maker.create_terminal(cwd=cwd, profile=profile,\n                                          tab=True, parent=self)\n```\nThis line creates a new terminal instance, passing the current working directory (cwd) and the profile as arguments. The terminal"
+  },
+  {
+   "i": 343,
+   "score": 0.52,
+   "fired": false,
+   "pred": "               toReturn.Add( new StructTypeInfo( nameArraySizeFragment, managedType, marshalAttribute, arraySize ) );\n            }\n            return toReturn;\n        }\n        private struct StructTypeInfo\n        {\n            public StructTypeInfo( string variableName, Type managedType, Unmanag"
+  },
+  {
+   "i": 344,
+   "score": 0.31,
+   "fired": false,
+   "pred": "\t\t\t\treturn attributes.GetAttributes ((uint) TypeAttributes.ValueType);\n\t\t\t}\n\t\t}\n\t\tpublic override bool IsByRef {\n\t\t\tget { return attributes.GetAttributes ((uint) TypeAttributes.ByRef); }\n\t\t}\n\t"
+  },
+  {
+   "i": 345,
+   "score": 0.99,
+   "fired": false,
+   "pred": "               throw new Exception(\"Could not find model: \" + args.Key);\n            }\n        }\n        #endregion\n    }\n}"
+  },
+  {
+   "i": 346,
+   "score": 0.44,
+   "fired": false,
+   "pred": "\n    self.context = OpenSSL.SSL.Context(\n        _openssl_versions[protocol]\n    )\n\n    self.context.set_options(OpenSSL.SSL.OP_NO_SSLv2)\n    self.context.set_options(OpenSSL.SSL"
+  },
+  {
+   "i": 347,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tthis.label8 = new global::Gtk.Label ();\n\t\t\tthis.label8.Name = \"label8\";\n\t\t\tthis.label8.LabelProp = global::Mono.Unix.Catalog.GetString (\"_White spaces:\");\n\t\t\t"
+  },
+  {
+   "i": 348,
+   "score": 0.38,
+   "fired": false,
+   "pred": "\n    headbook.set_tab_reorderable(True)\n\nWhat is the purpose of this line of code?\n\nThis line of code enables the reordering of tabs in the headbook (the main notebook that holds all game widgets). This means that the user can drag and"
+  },
+  {
+   "i": 349,
+   "score": 0.99,
+   "fired": false,
+   "pred": "   \"Move-Tab-to-left\": QKeySequence(Qt.CTRL + Qt.SHIFT + Qt.Key_9),\n    \"Close-Tab-to-right\": QKeySequence(Qt.CTRL + Qt.Key_W),\n    \"Close-Tab-to-left\":"
+  },
+  {
+   "i": 350,
+   "score": 0.29,
+   "fired": false,
+   "pred": "\t\treturn \"MutablePersistenceUnitInfo [persistenceUnitName=\" + this.persistenceUnitName + \", persistenceProviderClassName=\"\n\t\t\t\t+ this.persistenceProviderClassName + \", transactionType=\" + this.transactionType\n\t\t\t\t+ \", nonJtaDataSource=\" + this."
+  },
+  {
+   "i": 351,
+   "score": 0.47,
+   "fired": false,
+   "pred": "   IEditorInput editorInput = getEditorPart().getEditorInput();\n    if (editorInput instanceof IFileEditorInput)\n    {\n      return ((IFileEditorInput)editorInput).exists() && !((IFileEditorInput)editorInput).getFile().isWritable();\n   "
+  },
+  {
+   "i": 352,
+   "score": 0.98,
+   "fired": false,
+   "pred": "\t\t\tthis.butAttach.Location = new System.Drawing.Point(780, 12);\n\t\t\tthis.butAttach.Name = \"butAttach\";\n\t\t\tthis.butAttach.Size = new System.Drawing.Size(75"
+  },
+  {
+   "i": 353,
+   "score": 0.93,
+   "fired": false,
+   "pred": "       if (sb != null)\n        {\n            return sb.toString();\n        }\n        return string;\n    }\n}\n\nI have to complete the code for the method `calculateRedirectUrl(HttpServletRequest request)` method.\n\nThe method should return the current page'"
+  },
+  {
+   "i": 354,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tCheck (\"HMACSHA512-L-RFC4231-TC1\", hmac, data, digest);\n\t\t}\n\t\t[Test]\n\t\t// Test with a key shorter than the length of the HMAC output.\n\t\tpublic void"
+  },
+  {
+   "i": 355,
+   "score": 0.36,
+   "fired": false,
+   "pred": "\n\t    switch(EnumSwitcher.option_1) {\n\t        case option_1:\n\t            current_sum += 4 + CDRSerializer.alignment(current_align, 4); // I32\n\t            break;\n\t        case option_2:\n"
+  },
+  {
+   "i": 356,
+   "score": 0.22,
+   "fired": false,
+   "pred": "     {\n        return null;\n      }\n      RegistryKey jdk = java.OpenSubKey(\"JavaHome\");\n      if (jdk == null)\n        return null;\n      return (String)jdk.GetValue(\"\");\n    }\n    private static String GetJavaHome"
+  },
+  {
+   "i": 357,
+   "score": 0.32,
+   "fired": false,
+   "pred": "   def find_job(self, name, job=None):\n        # attempt to find job by 'Ansible:' header comment\n        comment = None\n        for l in self.lines:\n            if comment is not None:\n                if comment == name:\n                    return ["
+  },
+  {
+   "i": 358,
+   "score": 0.22,
+   "fired": false,
+   "pred": "\nclass MeshModifier:\n    def __init__(self, modifier_type):\n        self.modifier_type = modifier_type\n        self.modifier = None\n        self.mesh = None\n        self.modifier_json = None\n\n    def create(self"
+  },
+  {
+   "i": 359,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           for(int i = 0; i < rankCounts.length; ++i)\n            {\n                if(rankCounts[i] > 0)\n                    continue;\n                double bucketRank = mScoreRankBuckets.get(i);\n               "
+  },
+  {
+   "i": 360,
+   "score": 0.93,
+   "fired": false,
+   "pred": "       for (val edge : vertex.neighbors()) {\n            neighbors.add(edge.getEnd());\n        }\n        assertEquals(3, neighbors.size());\n        assertEquals(1, neighbors.get(0));\n        assertEquals(2, neighbors.get(1));\n       "
+  },
+  {
+   "i": 361,
+   "score": 0.36,
+   "fired": false,
+   "pred": "```\ndef parser(self, choice, cap=None):\n    if cap:\n        self.cap = cap\n    if int(choice) > len(self.cap):\n        print(self.fatal+\"[!] Invalid packet number.\"+self.blk)\n        return"
+  },
+  {
+   "i": 362,
+   "score": 0.95,
+   "fired": false,
+   "pred": "           this.rptComboBox.Location = new System.Drawing.Point(91, 161);\n            this.rptComboBox.Name = \"rptComboBox\";\n            this.rptComboBox.Size = new System.Drawing.Size(264,"
+  },
+  {
+   "i": 363,
+   "score": 0.75,
+   "fired": false,
+   "pred": "           'Meta': {'object_name': 'Scan'},\n            'created': ('django.db.models.fields.DateTimeField', [], {'auto_now_add': 'True', 'blank': 'True'}),\n            'creator': ('django.db.models.fields.related."
+  },
+  {
+   "i": 364,
+   "score": 0.0,
+   "fired": false,
+   "pred": "               // If the type is not found, we will process it later\n                // when we process the complexType or simpleType that references it\n                // This is necessary because we don't want to process the type\n                // until we know what its base type is\n             "
+  },
+  {
+   "i": 365,
+   "score": 0.38,
+   "fired": false,
+   "pred": "       self.holidays_validate_notificate(cr, uid, ids, context=context)\n        return self.write(cr, uid, ids, {'state':'validate'})\n    def holidays_refuse(self, cr, uid, ids, context=None):\n        self"
+  },
+  {
+   "i": 366,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           set { this.Enabled = value; }\n        }\n        /// <summary>\n        /// Gets and sets the selected index of the <see cref=\"IBOColSelector\"/>\n        /// </summary>\n        int IBOColSelector.SelectedIndex\n        {\n            get { return this"
+  },
+  {
+   "i": 367,
+   "score": 0.67,
+   "fired": false,
+   "pred": "\n            return string.Format(\"{0} ({1})\", Name, TargetName);\n        }\n    }\n}"
+  },
+  {
+   "i": 368,
+   "score": 0.45,
+   "fired": false,
+   "pred": "\t\t\tvalue10 = domainFactory.getDomainObject(ims.core.admin.domain.objects.CareContext.class, valueObject.getCareContext().getID());\n\t\t}\n\t\tdomainObject.setCareContext(value10);\n\t\tdomainObject"
+  },
+  {
+   "i": 369,
+   "score": 0.41,
+   "fired": false,
+   "pred": "       status = call(\n            [\"cargo\", \"build\", \"--manifest-path\", self.manifest_path],\n            cwd=self.manifest_path,\n            env=env,\n            verbose=verbose)\n        if status:\n            return status\n        if"
+  },
+  {
+   "i": 370,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tdouble estN = counts[3];\n\t\t\tdouble pOpt = Math.max(p, estP);\n\t\t\tdouble nOpt = Math.max(n, estN);\n\t\t\treturn Math.max(this.getScore(new double[] { p"
+  },
+  {
+   "i": 371,
+   "score": 0.4,
+   "fired": false,
+   "pred": "               Stashed.SetStashDiffs(gitStash.Revision, gitStash.Revision, ResourceManager.Strings.Stash, gitItemStatuses);\n            }\n            Loading.IsAnimating = false;\n            Loading.Visible = false;\n            St"
+  },
+  {
+   "i": 372,
+   "score": 0.97,
+   "fired": false,
+   "pred": "```\nassert lattice.cbuffer.get_object(bm1_index).out_address != 0\n```\nThis line of code checks if the out\\_address of the beam monitor at index `bm1_index` in the lattice's buffer is not equal to zero, indicating that"
+  },
+  {
+   "i": 373,
+   "score": 0.98,
+   "fired": false,
+   "pred": "       if (o == this) {\n            return true;\n        }\n        if (!(o instanceof AuthScope)) {\n            return false;\n        }\n        final AuthScope that = (AuthScope) o;\n        return this.match(that) > 0;\n    }\n"
+  },
+  {
+   "i": 374,
+   "score": 0.51,
+   "fired": false,
+   "pred": "               b,\n                callback,\n                asyncState\n            });\n        }\n        public int EndAddInt(System.IAsyncResult result) {\n            object[] results = this.EndInvoke(result);\n            return ((int)(results[0]));\n        }\n   "
+  },
+  {
+   "i": 375,
+   "score": 0.91,
+   "fired": false,
+   "pred": "\t\t\t\t\tif (i < snrs.size() - 1) {\n\t\t\t\t\t\ts += \";\";\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\treturn s;\n\t}\n\tpublic"
+  },
+  {
+   "i": 376,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\t\tEType = (EClassifier)value;\n\t\t\t\t\tbreak;\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\tcase \"eGenericType\" : \n\t\t\t\t\tEGenericType = (EGeneric"
+  },
+  {
+   "i": 377,
+   "score": 0.41,
+   "fired": false,
+   "pred": "\narchive_index = load_archive_index(args.index_file)\n\nThis line of code loads the archive index from the specified file. If the file does not exist, it will create a new one and prompt the user for a password to encrypt the index.\n\nThe loaded archive index"
+  },
+  {
+   "i": 378,
+   "score": 0.28,
+   "fired": false,
+   "pred": "```\nself.mosi_bits = [(b >> i) & 1 for i, b in enumerate(mosi)]\n```\nThis line of code initializes the `mosi_bits` list, which will store the individual bit values of the MOSI data. It uses"
+  },
+  {
+   "i": 379,
+   "score": 0.98,
+   "fired": false,
+   "pred": "         cursor = limit - v_3;\n          // (, line 200\n          if (!(in_grouping_b(g_v, 97, 259))) {\n            break lab0;\n          }\n          // gopast, line 20"
+  },
+  {
+   "i": 380,
+   "score": 0.35,
+   "fired": false,
+   "pred": "               o = cls.getConstructor(new Class[]{LCMDataInputStream.class}).newInstance(new Object[]{dins});\n            } catch (Exception ex) {\n                System.out.println(\"ex: \"+ex);\n            }\n            if (cd == null) {\n"
+  },
+  {
+   "i": 381,
+   "score": 0.18,
+   "fired": false,
+   "pred": "def main():\n    module = AnsibleModule(\n        argument_spec=dict(\n            path=dict(type='path', required=True),\n            content=dict(type='str', version_added='2.10'),\n            valid_at=dict(type='dict"
+  },
+  {
+   "i": 382,
+   "score": 0.71,
+   "fired": false,
+   "pred": "\t\t\t\tstill_there = s.count (i->first) > 0;\n\t\t\t}\n\t\t\tif (still_there) {\n\t\t\t\tif (v) {\n\t\t\t\t\ti->first->slot (i->second);"
+  },
+  {
+   "i": 383,
+   "score": 0.0,
+   "fired": false,
+   "pred": "# -- Introduce intermediate state\n#    Trigger sequence is the sequence of the first word of the interval.\n#    The second word is the same for all values in the interval.\n#    The trigger sequence is thus the first word of the interval.\n#    The second word is the same"
+  },
+  {
+   "i": 384,
+   "score": 0.05,
+   "fired": false,
+   "pred": "\t\t\t// TODO: Implement the code below\n\t\t\t// Sym(out name, out kind);\n\t\t\t// if (kind == isIdent) {\n\t\t\t//   sym.attrPos = new Position(t.pos, t.col, t.line);\n\t"
+  },
+  {
+   "i": 385,
+   "score": 0.41,
+   "fired": false,
+   "pred": "\n    def _edi_import_product(self, cr, uid, edi_document, context=None):\n        # TODO: for multi-company setups, we currently import the document in the\n        #       user's current company, but we should perhaps foresee a way to select"
+  },
+  {
+   "i": 386,
+   "score": 0.4,
+   "fired": false,
+   "pred": "\t\tHashtable<String, String> serviceProperties = new Hashtable<String, String>();\n\t\tserviceProperties.put(\"uri\", REST_SERVLET_ALIAS);\n\t\treturn new ServiceDescription(\"_openhab-server._tcp.local.\", \"openH"
+  },
+  {
+   "i": 387,
+   "score": 0.99,
+   "fired": false,
+   "pred": "               permissions = new ArrayList<>();\n                nameMap.put(name, permissions);\n            }\n            permissions.add(permissionEntry);\n        }\n        return nameMap;\n    }\n    @Test\n    public void testGetPermissions() throws Exception\n    {\n        setUp"
+  },
+  {
+   "i": 388,
+   "score": 0.34,
+   "fired": false,
+   "pred": "\n        assert isinstance(devices, list)\n        assert all(isinstance(device, Device) for device in devices)\n\n        # Check that the list contains at least one device\n        assert devices\n\n        # Check that the list contains at least one device with a subsystem\n        # of"
+  },
+  {
+   "i": 389,
+   "score": 0.91,
+   "fired": false,
+   "pred": "\n    device = Device(deviceToken)\n    user = device.newUser(loginId, password)\n    user.login()\n    print user.userId\n\nThe code is a Python script that uses the HttpUtils module to interact with a web application. The Device class represents a device that can"
+  },
+  {
+   "i": 390,
+   "score": 0.36,
+   "fired": false,
+   "pred": "def filter_uvfmeas(output):\n    outlines = output.split('\\n')\n    rv = { 'fitCoefficients': [], 'alphaCoefficients': [],\n           'alphaReference': { 'fluxDensity': 0, 'frequency': 0 },"
+  },
+  {
+   "i": 391,
+   "score": 0.7,
+   "fired": false,
+   "pred": "           ItemID = 0x1011 + (m_Keys.Count * 10);\n        }\n        private class InternalTarget : Target\n        {\n            private KeyRing m_KeyRing;\n            public InternalTarget(KeyRing keyRing)\n              "
+  },
+  {
+   "i": 392,
+   "score": 0.58,
+   "fired": false,
+   "pred": "       for (Iterator<String> iter = devices.iterator(); iter.hasNext();) {\n            String device = iter.next();\n            // DRS 20181025 - Adding model to HDHR tuners\n            int model = liveModelMap.get(device"
+  },
+  {
+   "i": 393,
+   "score": 0.99,
+   "fired": false,
+   "pred": "   if (lastSeenVersion < Version.USER_NOTIFICATION) {\n      jobs.put(Version.USER_NOTIFICATION, new UserNotificationMigrationJob());\n    }\n    if (lastSeenVersion < Version.DAY_BY_DAY_STICKERS) {\n     "
+  },
+  {
+   "i": 394,
+   "score": 0.67,
+   "fired": false,
+   "pred": "     if (split.length < 3) {\n        throw new IllegalArgumentException(\"RegexNER mapping file has a line with less than 3 fields: \" + line);\n      }\n      List<Pattern> regex = new ArrayList<>();\n      List<String> exact = new ArrayList<>();\n      String"
+  },
+  {
+   "i": 395,
+   "score": 0.25,
+   "fired": false,
+   "pred": "   for name in try_names:\n        full_path = os.path.join(source_dir, *sub_path + (name,))\n        if os.path.exists(full_path):\n            return full_path\n    # if not found, try the default path\n"
+  },
+  {
+   "i": 396,
+   "score": 0.18,
+   "fired": false,
+   "pred": "# Add all available input plugins to the sys.path\nsys.path.append(inputpluginspath)\n# Add all available TrueType fonts to the sys.path\nsys.path.append(fontscollectionpath)\n# Register all available input plugins\nfrom mapnik.inputplugins"
+  },
+  {
+   "i": 397,
+   "score": 0.2,
+   "fired": false,
+   "pred": "def main():\n\nModule object setup\n--------------------\n\nANSIBLE_METADATA = {'status': ['preview'],\n                    'supported_by': 'community'}\n\nDOCUMENTATION = '''\n---\nmodule: bigip_monitor_ldap\nshort_"
+  },
+  {
+   "i": 398,
+   "score": 0.32,
+   "fired": false,
+   "pred": "\n    def fill(self, values):\n        \"\"\"\n        Args:\n            values (dict): {'name': 'name', 'display_name': 'display_name', 'script': 'script',\n                             'data': 'data', 'location': 'location', 'playbook': '"
+  },
+  {
+   "i": 399,
+   "score": 0.42,
+   "fired": false,
+   "pred": "           throw new Exception(\"Action class not found: \" + className);\n        }\n        return result;\n    }\n    public void executeAction(String actionName, Object[] parameters) throws Exception {\n        IAction action = getActionObject(actionName);\n        action.execute(parameters);"
+  },
+  {
+   "i": 400,
+   "score": 0.39,
+   "fired": false,
+   "pred": "\n    def test_update_thread_empty_title(self, mock_request):\n        self._test_request_error(\n            \"update_thread\",\n            {\"thread_id\": \"dummy\", \"course_id\": unicode(self.course_id)},\n            {\"body"
+  },
+  {
+   "i": 401,
+   "score": 0.6,
+   "fired": false,
+   "pred": "embedManifestDllAction(target, [manifestSrc], env)\n\nThis line of code is used to embed the manifest file into the DLL. The action\nembedManifestDllAction is defined as follows:\n\nembedManifestDllAction = SCons.Action.Action('$MTSH"
+  },
+  {
+   "i": 402,
+   "score": 0.4,
+   "fired": false,
+   "pred": "           errorStatus[0] = execute(getSelectedResources(), new SubProgressMonitor(getProgressMonitor(), 1000));\n        } catch (OperationCanceledException e) {\n            errorStatus[0] = StatusUtil.createCancellationStatus(IDEWorkbenchMessages.Workbench"
+  },
+  {
+   "i": 403,
+   "score": 0.24,
+   "fired": false,
+   "pred": "\n\t\t// Allocate the output row data\n\t\tdata.values = new Object[meta.getFieldName().length];\n\n\t\treturn super.init(smi, sdi);\n\t}\n}"
+  },
+  {
+   "i": 404,
+   "score": 0.19,
+   "fired": false,
+   "pred": "\ndef test_parse_bounds_for_a_date_in_the_future():\n    f = utils.parse_date_time_bounds\n    d = datetime\n    now = d.now()\n    last = d(2014,1,31, 2"
+  },
+  {
+   "i": 405,
+   "score": 0.51,
+   "fired": false,
+   "pred": "           int id = Utility.ToInt32(sspawnid);\n            if (m_IDOverride != -1)\n                id = m_IDOverride;\n            //Walking Range\n            int walkingrange = Utility.ToInt32(swalkingrange);\n"
+  },
+  {
+   "i": 406,
+   "score": 0.3,
+   "fired": false,
+   "pred": "def check_qemu_version(version):\n    \"\"\"\n    Check if the qemu version is greater than or equal to the given version.\n    :param version: The version to check against.\n    :type version: string\n    \"\"\"\n    qemu_version = qemu_monitor"
+  },
+  {
+   "i": 407,
+   "score": 0.03,
+   "fired": false,
+   "pred": "=================\n        service.submit(pub);\n        service.shutdown();\n        service.awaitTermination(10, TimeUnit.SECONDS);\n        assertThat(rc.get(), is(5));\n    }\n}\n\nThe code you provided is a JUnit test for"
+  },
+  {
+   "i": 408,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           if (this.owner.getDecorator() instanceof FTDecorator) {\n                ((FTDecorator) this.owner.getDecorator()).setOnSendRequestAfterParameters(res, destination);\n            }\n            this.owner.getDecorator().onSend"
+  },
+  {
+   "i": 409,
+   "score": 0.38,
+   "fired": false,
+   "pred": "\t\t\tvar bytes = new List<byte>();\n\t\t\tif (value <= 0x7F)\n\t\t\t\tbytes.Add((byte)value);\n\t\t\telse if (value <= 0x3FFF) {\n\t\t\t\tbytes.Add(("
+  },
+  {
+   "i": 410,
+   "score": 0.4,
+   "fired": false,
+   "pred": "   self.fm.run(['arj', '-x', 'u'] + au_flags + [one_file.path])\n    self.fm.run(['unarj', '-x', 'u'] + au_flags + [one_file.path])\n    self.fm."
+  },
+  {
+   "i": 411,
+   "score": 0.19,
+   "fired": false,
+   "pred": "\t\t[Test]\n\t\tpublic void CreateInstance_StringString_Constructor ()\n\t\t{\n\t\t\tObjectHandle objHandle = Activator.CreateInstance (null, \"MonoTests.System.ActivatorTestInternal.COMTest, \" + testLocation + \", #0\", new"
+  },
+  {
+   "i": 412,
+   "score": 0.99,
+   "fired": false,
+   "pred": "       de = Locale.objects.get(code='de')\n        fr = Locale.objects.get(code='fr')\n        pl = Locale.objects.get(code='pl')\n        # Create signoffs for all locales, except da, before migration\n        self._"
+  },
+  {
+   "i": 413,
+   "score": 0.96,
+   "fired": false,
+   "pred": "           userstate.texture = cmd.parameters[\"texture\"]\n\n            self.Log.debug(\"Modifying user state\")\n            self.send_message(PYMUMBLE_MSG_TYPES_USERSTATE, userstate)\n            cmd.response = True\n            self.commands."
+  },
+  {
+   "i": 414,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\n        PlayerGroup group = player.getPlayerGroup2();\n        if (group != null) {\n            group.onEvent(new ChangeLeaderEvent(group, player));\n        }\n    }\n    public static PlayerGroup getGroupById(int teamId) {\n        return groups"
+  },
+  {
+   "i": 415,
+   "score": 0.17,
+   "fired": false,
+   "pred": "\n```python\ndef render_table(table, formatter=None, outfile=None):\n    if not has_pygments:\n        logger.info(\"pygments package not found, using plain text renderer\")\n        outfile = outfile or StringIO()\n       "
+  },
+  {
+   "i": 416,
+   "score": 0.37,
+   "fired": false,
+   "pred": "   def test_update_cell_based_on_data_does_not_clear_cell_when_row_has_no_children(self):\n        column, tree_model, tree_iter = self._setup_column(1, False)\n        tree_model.add_"
+  },
+  {
+   "i": 417,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t    if (parent instanceof Grid) {\n\t\tbreak;\n\t    }\n\t} while (parent != null);\n\tif (parent instanceof Grid) {\n\t    ((Grid) parent).addColumn(column);\n\t}\n\treturn SKIP_BODY;\n   "
+  },
+  {
+   "i": 418,
+   "score": 0.53,
+   "fired": false,
+   "pred": "               ImageIndex = Convert.ToInt32(ReadElement(element, \"ImageIndex\"));\n                GrayImageIndex = Convert.ToInt32(ReadElement(element, \"GrayImageIndex\"));\n                FramesLoaded = Convert.ToByte(ReadElement(element, \""
+  },
+  {
+   "i": 419,
+   "score": 0.56,
+   "fired": false,
+   "pred": "\t\t\t\t\tm_key[i] = new ExodusActivation();\n\t\t\t\t\telse\n\t\t\t\t\t\tm_key[i] = new PeerlessActivation( m_Peerless );\n\t\t\t\t\tm_key[i]."
+  },
+  {
+   "i": 420,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\tif(beans == null)\n\t\t\treturn coll;\n\t\tfor(int i = 0; i < beans.length; i++)\n\t\t{\n\t\t\tcoll.add(beans[i].buildVo());\n\t\t}\n\t\treturn coll;\n"
+  },
+  {
+   "i": 421,
+   "score": 0.45,
+   "fired": false,
+   "pred": "Version version1 = new Version(1,\nnew int[]{0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 1"
+  },
+  {
+   "i": 422,
+   "score": 0.8,
+   "fired": false,
+   "pred": "\t\t\tbyte[] pb = kdf.DeriveBytes(pbMsg, p);\n\t\t\tif(!MemUtil.ArraysEqual(pb, pbExpc))\n\t\t\t\tthrow new SecurityException(\"Argon2-1\");\n#endif\n\t\t}\n\t\tprivate"
+  },
+  {
+   "i": 423,
+   "score": 0.87,
+   "fired": false,
+   "pred": "\t\treturn requestManaExact(stack, player, cost, remove) / multiplier > 0;\n\t}\n\t/**\n\t * Dispatches mana to items in a given player's inventory. Note that this method\n\t * does not automatically remove mana from the item"
+  },
+  {
+   "i": 424,
+   "score": 0.0,
+   "fired": false,
+   "pred": "\n# Add any custom settings here.\n\n# This is a good place to add custom settings for your project.\n# For example, you might want to add a custom logging configuration,\n# or a custom template directory.\n#\n# To add a custom logging configuration, add a 'LOGGING"
+  },
+  {
+   "i": 425,
+   "score": 0.58,
+   "fired": false,
+   "pred": "\t\t\t\t\t\t\" expected {1})\",\n\t\t\t\t\t\tNextFrame.PixelCount, LightCount));\n\t\t\tlock (OutputQueue) {\n\t\t\t\tOutputQueue.Enqueue (NextFrame);\n\t\t\t}\n\t\t}\n\t\t"
+  },
+  {
+   "i": 426,
+   "score": 0.99,
+   "fired": false,
+   "pred": "       if ((this.userErrorMessage == null)) {\n            if ((other.userErrorMessage != null))\n                return false;\n        } else if ((!this.userErrorMessage.equals(other.userErrorMessage)))\n            return false;\n        if ((this.actionTrace"
+  },
+  {
+   "i": 427,
+   "score": 0.53,
+   "fired": false,
+   "pred": "           dc.number = PhoneNumberUtils.formatNumber(p.readString(), null);\n        }\n        return response;\n    }\n}"
+  },
+  {
+   "i": 428,
+   "score": 0.92,
+   "fired": false,
+   "pred": "\t\t\t\t\t\tif (licence.isSoftware()) {\n\t\t\t\t\t\t\trelevantLicences.add(licence);\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t} else if (odrMetadata.getType"
+  },
+  {
+   "i": 429,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\n            for (int x = 0; x < xSizeP; x++)\n            {\n                int index = y * xSizeP + x;\n                newVertices[index] = leftBottomCorner + new Vector3(x, y, 0);\n               "
+  },
+  {
+   "i": 430,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tint testInt2 = rand.nextInt(5000);\n\n\t\t\trawResult = call(API_METHOD_ADD, testInt1, testInt2);\n\n\t\t\tif (rawResult != null)\n\t\t\t{\n\t\t\t\t"
+  },
+  {
+   "i": 431,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\treturn new int[0];\n\t\t\t}\n\t\t\t@Nonnull\n\t\t\tpublic int[] getBlockSelectionEnds()\n\t\t\t{\n\t\t\t\treturn new int[0];\n\t\t\t}\n\t\t\tpublic void addBlock"
+  },
+  {
+   "i": 432,
+   "score": 0.49,
+   "fired": false,
+   "pred": "           out.writeBoolean(false);\n            out.writeUTF(\"not found\");\n        }\n        else {\n            out.writeBoolean(true);\n            out.writeInt(found.identifier);\n        }\n        out.flush();\n        out.close();\n        in."
+  },
+  {
+   "i": 433,
+   "score": 0.99,
+   "fired": false,
+   "pred": "                       16 + (~stactics_display_buffer.read(i) & 0x0f),\n                        16,\n                        0, 0,\n                        pixel_x, pixel_y,\n                        Machine.visible_area, TRANSPARE"
+  },
+  {
+   "i": 434,
+   "score": 0.66,
+   "fired": false,
+   "pred": "                                   .Distance(position.To2D()) <= spell.Width + minion.BoundingRadius)\n                                {\n                                    result.Add(target);\n                                }\n                            }\n                            break;\n         "
+  },
+  {
+   "i": 435,
+   "score": 0.41,
+   "fired": false,
+   "pred": "       return graph.existsInducingPath(x, y);\n        //return graph.existsInducingPath(x, y, knowledge);\n    }\n    //=========================GETTERS/SETTERS========================//\n    public void setKnowledge(IKnowledge"
+  },
+  {
+   "i": 436,
+   "score": 0.83,
+   "fired": false,
+   "pred": "                   plcs.Push(pop[i] as PlaceBase);\n                }\n            }\n            return null;\n        }\n        #region Ii3DMLInitializable Members\n        void i3DML.ObjectModel.Ii3DMLInitializable.Initialize()\n"
+  },
+  {
+   "i": 437,
+   "score": 0.57,
+   "fired": false,
+   "pred": "       if (this.attachmentFile == null && other.attachmentFile != null) {\n            return false;\n        }\n        if (this.attachmentFile != null && other.attachmentFile == null) {\n            return false;\n        }\n        if (!this.attachmentFile.equals("
+  },
+  {
+   "i": 438,
+   "score": 0.64,
+   "fired": false,
+   "pred": "                       if (mobiles[i].CanBeHarmful(from, false))\n                        {\n                            // Do something\n                        }\n                    }\n                }\n            }\n        }\n    }\n}\n\nI'm not sure what you want to do"
+  },
+  {
+   "i": 439,
+   "score": 0.38,
+   "fired": false,
+   "pred": "\t\t\t\tHistory[user] = msg;\n\t\t\t\tif (History.Count > WorldChat.CMOptions.HistoryBuffer)\n\t\t\t\t{\n\t\t\t\t\tHistory.Remove(History.First().Key);\n\t\t\t\t}\n\t\t\t}"
+  },
+  {
+   "i": 440,
+   "score": 0.99,
+   "fired": false,
+   "pred": "   return mock.getAvailCompoIds(sClientSpaceId, sUserId);\n  }\n  @Override\n  public String[] getAvailCompoIds(String sClientSpaceId, String sUserId, String sCompoName) {\n    return mock.getAvailCom"
+  },
+  {
+   "i": 441,
+   "score": 0.99,
+   "fired": false,
+   "pred": "                           files[++index] = (String) mListView.getItemAtPosition(key);\n                        }\n                    }\n                    final DialogFragment dialog2 = ZipFilesDialog.instantiate(files);\n                    mode.finish();\n                    dialog2.show("
+  },
+  {
+   "i": 442,
+   "score": 0.44,
+   "fired": false,
+   "pred": "       this.channel.close();\n    }\n    public void close(IChatBaseComponent ichatbasecomponent) {\n        this.n = ichatbasecomponent;\n        this.a();\n    }\n    public boolean g() {\n        return this.channel != null && this."
+  },
+  {
+   "i": 443,
+   "score": 0.68,
+   "fired": false,
+   "pred": "\n            z_arr[p_index, kk, :] = z_dict[z_key][per]\n            z_err_arr[p_index, kk, :] = z_dict[z_key][per][3:]\n\n            if find_tip"
+  },
+  {
+   "i": 444,
+   "score": 0.99,
+   "fired": false,
+   "pred": "     return context.getString(resourceOne, name);\n    }\n    return context.getString(resourceMany, recipients.size());\n  }\n}\n\nI want to add a method to this class that will check if the recipient is verified or not. If the recipient is not verified, it"
+  },
+  {
+   "i": 445,
+   "score": 0.42,
+   "fired": false,
+   "pred": "```\n    env[\"PATH\"] = path.pathsep.join(extra_path + [env[\"PATH\"]])\n```\n\nThis line is adding the paths of the Rust compiler and Cargo to the PATH environment variable. The paths are joined with the path separator (path."
+  },
+  {
+   "i": 446,
+   "score": 0.36,
+   "fired": false,
+   "pred": "\ndef load(tests_root, url_base=\"/\", manifest_file=None):\n    if manifest_file is None:\n        manifest_file = os.path.join(tests_root, \"manifest.json\")\n    with open(manifest_file) as f:\n"
+  },
+  {
+   "i": 447,
+   "score": 0.85,
+   "fired": false,
+   "pred": "\n\t\tif (compiledScript != null) {\n\t\t\tcompiledScript.remove();\n\t\t}\n\n\t\tThis line of code removes the previously compiled script from the cache, if it exists.\n\t\tIt does this by calling the `remove()` method on the"
+  },
+  {
+   "i": 448,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           throw new NotSupportedException();\n        }\n        /// <summary>\n        /// Method to override indicating whether we can timeout or not\n        /// </summary>\n        /// <returns>True indicates a timeout can be set</returns>\n        protected virtual bool ServerCanTimeout()\n        {\n"
+  },
+  {
+   "i": 449,
+   "score": 0.32,
+   "fired": false,
+   "pred": "\nclass PadTransformer(Transformer):\n  \"\"\"\n  Pads the data to a fixed size.\n  \"\"\"\n  def __init__(self, transform_X=False, transform_y=False, transform_w=False,\n               dataset=None, pad_size=None):"
+  },
+  {
+   "i": 450,
+   "score": 0.35,
+   "fired": false,
+   "pred": "\t\tif (obj.getClass() != this.getClass())\n\t\t{\n\t\t\treturn -1;\n\t\t}\n\t\tOrderInvestigationForStatusChangeVo other = (OrderInvestigationForStatusChangeVo)obj;\n\t\tif (this.id != null"
+  },
+  {
+   "i": 451,
+   "score": 0.52,
+   "fired": false,
+   "pred": "       assertEquals(found, asList(stacks[0], stacks[3]));\n    }\n    @Test(dependsOnMethods = \"shouldUpdateStack\")\n    public void shouldFindStacksWithSpecifiedName() throws Exception {\n        final List<StackImpl> found = stackDao"
+  },
+  {
+   "i": 452,
+   "score": 0.79,
+   "fired": false,
+   "pred": "       Parameter depthParameter = new ParameterImpl();\n        depthParameter.setParameterCode(\"DEPTH\");\n        depthParameter.setParameterValue(depth);\n        pf.addParameter(depthParameter);\n        //EXCLUSION_REGEXP\n        Parameter exclusionRegexpParameter = new"
+  },
+  {
+   "i": 453,
+   "score": 0.0,
+   "fired": false,
+   "pred": "\t\t\t// [$capture] (...)\n\t\t\t// $capture or $(..capture)\n\t\t\t// [kind] (...)\n\t\t\t// [kind] (...)\n\t\t\t// ...\n\t\t\t// [kind] (...)\n\t\t\t// ["
+  },
+  {
+   "i": 454,
+   "score": 0.69,
+   "fired": false,
+   "pred": "               if (colisionList.Any())\n                {\n                    extendedFarmLocation = colisionList.First().Position;\n                    extendedWillHit = 1;\n                    break;\n                }\n                }\n                int shortenWillHit = Minion"
+  },
+  {
+   "i": 455,
+   "score": 0.7,
+   "fired": false,
+   "pred": "\t\tsuper.setContextMenus(contextMenus);\n\t}\n\tpublic void setContextMenus(ContextMenus contextMenus)\n\t{\n\t\tsuper.setContextMenus(contextMenus);\n\t}\n\tpublic void setFormReferences(Forms formRe"
+  },
+  {
+   "i": 456,
+   "score": 0.07,
+   "fired": false,
+   "pred": "\n@task\ndef install_python_prereqs():\n    \"\"\"\n    Installs Python prerequisites\n    \"\"\"\n    if no_prereq_install():\n        print(NO_PREREQ_MESSAGE)\n        return\n    prereq_cache(\"Python"
+  },
+  {
+   "i": 457,
+   "score": 0.51,
+   "fired": false,
+   "pred": "           'subs': [(6, 0, [self.env.ref('test_testing_utilities.sub_1').id])]\n        })\n        f = Form(r)\n        with self.assertRaises(AssertionError):\n            f.subs."
+  },
+  {
+   "i": 458,
+   "score": 0.31,
+   "fired": false,
+   "pred": "   assert simplify(Sum(x, (x, a, b)).change_index(k, k + 1)) == Sum(x, (k, a, b - 1))\n    assert simplify(Sum(x, (x, a, b)).change_index(k"
+  },
+  {
+   "i": 459,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\tint argc = LuaDLL.lua_gettop(l);\n\t\t\tif(argc==1){\n\t\t\t\tSystem.String a1;\n\t\t\t\tcheckType(l,1,out a1);\n\t\t\t\tvar ret=UnityEngine"
+  },
+  {
+   "i": 460,
+   "score": 0.99,
+   "fired": false,
+   "pred": "               this.InitializeAdd(action, changedItems, startingIndex);\n            }\n            else\n            {\n                this._notifyAction = action;\n                this._oldItemList = ArrayList.ReadOnly(changedItems);\n                this._oldStartingIndex = startingIndex;\n"
+  },
+  {
+   "i": 461,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           int sizeAfter = getNamespaceResolverSize(desc);\n            assertEquals(sizeBefore, sizeAfter);\n            StringReader reader = new StringReader(writer.toString());\n            InputSource inputSource = new InputSource(reader);\n            Document testDocument = parser.parse(inputSour"
+  },
+  {
+   "i": 462,
+   "score": 0.99,
+   "fired": false,
+   "pred": "                   c.Campus = Token2Csv();\n                    break;\n                case Param.CampusName:\n                    c.CampusName = Token2Csv();\n                    break;\n                case Param.CampusType:\n                    c.CampusType"
+  },
+  {
+   "i": 463,
+   "score": 0.91,
+   "fired": false,
+   "pred": "Console.WriteLine (\"Width: {0}\", ide.width);\nConsole.WriteLine (\"Height: {0}\", ide.height);\nConsole.WriteLine (\"ColorCount: {0}\", ide.colorCount);\nConsole.WriteLine (\"Reserved: {0}\", ide.reserved);\nConsole.WriteLine (\""
+  },
+  {
+   "i": 464,
+   "score": 0.56,
+   "fired": false,
+   "pred": "               l.successor = JSR;\n            }\n            if (l.status & Label.TARGET) {\n                // if this label is the target of a jump instruction,\n                // it is the start of a basic block\n                l.addToSubroutine("
+  },
+  {
+   "i": 465,
+   "score": 0.99,
+   "fired": false,
+   "pred": "           ptr_of_this_method = ILIntepreter.Minus(__esp, 1);\n            ptr_of_this_method = ILIntepreter.GetObjectAndResolveReference(ptr_of_this_method);\n            UnityEngine.Ray instance_of_this_method ="
+  },
+  {
+   "i": 466,
+   "score": 0.37,
+   "fired": false,
+   "pred": "comboLabelPosition.select(position.toString());\n}\n\n\t\tprivate Position getPosition() {\n\t\t\treturn Position.valueOf(comboLabelPosition.getItem(comboLabelPosition.getSelectionIndex()));\n\t\t}\n\t}\n\nThe code is incomplete and I"
+  },
+  {
+   "i": 467,
+   "score": 0.99,
+   "fired": false,
+   "pred": "\n        # Check that the image text box value is one less than the last frame value\n        currImageValue = self._getCurrentValue( driver, \"Image\" )\n        print \"Check decrease image...\"\n        print \"oldImageValue=\", lastImageValue, \"newImageValue=\", currImage"
+  },
+  {
+   "i": 468,
+   "score": 0.42,
+   "fired": false,
+   "pred": "\n    def _parse_kexgss_error(self, m):\n        \"\"\"\n        Parse the SSH2_MSG_KEXGSS_ERROR message (client mode).\n        The server may send a GSS-API error message. if it does, we display\n        the"
+  },
+  {
+   "i": 469,
+   "score": 0.44,
+   "fired": false,
+   "pred": "           FileSystemNodeManager nodeManager = tree.getFileSystemNodeManager();\n            DefaultMutableTreeNode parentNode = nodeManager.getParentNode(connectionData);\n            if (parentNode != null) {\n                DefaultMutableTreeNode folderNode = nodeManager.createFolderNode(over"
+  },
+  {
+   "i": 470,
+   "score": 0.51,
+   "fired": false,
+   "pred": "               res = self.cr.fetchone()[0]\n                return res or 0.0\n            def sum(self, code, from_date, to_date=None):\n                if to_date is None:\n                    to_date = datetime.now().str"
+  },
+  {
+   "i": 471,
+   "score": 0.19,
+   "fired": false,
+   "pred": "mf, dlnmdlnm = halo_bias_st(lnmarr, hzarr, BDarr, rhobarr, chiarr, dVdzdOm, rho_crit_arr, zsarr, Ns, dlnz, dlnm, omega"
+  },
+  {
+   "i": 472,
+   "score": 0.4,
+   "fired": false,
+   "pred": "       d.height = font.getHeight() + getClarifierHeight();\n        return d;\n    }\n    @Override\n    public void setFont(Font font) {\n        super.setFont(font);\n        setTextHeight(font.getHeight() + getClar"
+  },
+  {
+   "i": 473,
+   "score": 0.41,
+   "fired": false,
+   "pred": "\n    def steric_check(self,theta_res=0.1,phi=np.pi/2,flag='off_center',print_path=None):\n        #consider the steric constrain, flag 'off_center' (the center point is off the connection line"
+  },
+  {
+   "i": 474,
+   "score": 0.65,
+   "fired": false,
+   "pred": "\t\t\tif (window.IsVisible)\n\t\t\t\twindow.Hide();\n\t\t\telse\n\t\t\t\twindow.Show();\n\t\t}\n\t\tprivate void SecuritiesClick(object sender, RoutedEventArgs e)\n\t\t{\n\t\t\t"
+  },
+  {
+   "i": 475,
+   "score": 0.0,
+   "fired": false,
+   "pred": "===================\n            elif params[1]['bins'] is None:\n                step = (params[1]['high'] - params[1]['low'])\\\n                    / float(params[1]['nbins'])\n                params[1]['bins'] = [\n                    params"
+  },
+  {
+   "i": 476,
+   "score": 0.45,
+   "fired": false,
+   "pred": "           RosterStorage rosterStorage = protocol.getRosterStorage();\n            RosterHelper rosterHelper = protocol.getRosterHelper();\n            rosterStorage.updateLastMessageTransmitted(contact, query.getLastMessageTransmitted());\n            rosterHelper.updateLastMessageTransmitted"
+  },
+  {
+   "i": 477,
+   "score": 0.54,
+   "fired": false,
+   "pred": "\n        h1 = im1.histogram()\n\nThis line of code is used to compute the histogram of the second image (im1) in the same way as the first image (im0). The histogram is a count of the number of pixels in the image that have a particular intensity value"
+  },
+  {
+   "i": 478,
+   "score": 0.82,
+   "fired": false,
+   "pred": "\t\t\tfor (int i = 1; i < sfi; i++) {\n\t\t\t\tfinal Iso7816.Response r = tag.readRecord(i);\n\t\t\t\tif (r.isOkey()) {\n\t\t\t\t\taddLog"
+  },
+  {
+   "i": 479,
+   "score": 0.14,
+   "fired": false,
+   "pred": "\n```\nclass ACE(Parser):\n    name = \"ACE\"\n    magic = MAGIC\n    fields = (\n        Block(self, \"blocks\", \"ACE blocks\"),\n    )\n```\n\nThis code defines a new class `ACE` that inherits from the"
+  },
+  {
+   "i": 480,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\n\t\tif (socketAdapter != null) {\n\t\t\tsocketAdapter.dispose();\n\t\t}\n\t\tsocketAdapter = null;\n\t}\n}"
+  },
+  {
+   "i": 481,
+   "score": 0.29,
+   "fired": false,
+   "pred": "\n```\nfor path, app in self.apps:\n    if environ['PATH_INFO'].startswith(path):\n        return app(environ, start_response)\nraise NotFound\n```\n\nThis code is a PathInfoDispatcher class that dispatches incoming WSG"
+  },
+  {
+   "i": 482,
+   "score": 0.62,
+   "fired": false,
+   "pred": "\t\tdata = Data( sys.argv[ 1 ] )\n\t\tmodel = Model( data , sys.argv[ 3 ] )\n\t\tmodel.score()\n\t\tprint \"Score = %s\" % model.score()\n\telse :\n\t\tprint \"Usage :"
+  },
+  {
+   "i": 483,
+   "score": 0.72,
+   "fired": false,
+   "pred": "           if (Utility.Random(100) > chance)\n                res = EnhanceResult.Failure;\n        }\n    }\n}"
+  },
+  {
+   "i": 484,
+   "score": 0.31,
+   "fired": false,
+   "pred": "\n    def AU_to_bytes(self, addr: int) -> int:\n        \"\"\"\n        Converts an IP-XACT address unit to bytes\n        \"\"\"\n        return addr // self._addressUnitBits\n\nThis function converts an IP-XACT address unit to bytes. The"
+  },
+  {
+   "i": 485,
+   "score": 0.52,
+   "fired": false,
+   "pred": "                   MessageBox.Show(\"No FOG Services found!\");\n                }\n            }\n        }\n        private void btnSave_Click(object sender, EventArgs e)\n        {\n            if (alModules.Count > 0)\n            {\n                String strServices ="
+  },
+  {
+   "i": 486,
+   "score": 0.99,
+   "fired": false,
+   "pred": "               object obj = this.ViewState[\"SubmitText\"];\n                return (obj == null) ? true : (bool)obj;\n            }\n            set\n            {\n                this.ViewState[\"SubmitText\"] = value;\n            }\n        }\n        /// <summary"
+  },
+  {
+   "i": 487,
+   "score": 0.58,
+   "fired": false,
+   "pred": "\n                for(int tri = 0, vi = 0, ci = 0, ti = 0; tri < this.trianglesUsed[textureHash]; tri++)\n                {\n                    if(!insideBeginEnd)\n                    {\n                        Main.openg"
+  },
+  {
+   "i": 488,
+   "score": 0.36,
+   "fired": false,
+   "pred": "\ndef cors_headers(middleware_get_response):\n    \"\"\"\n    Adds Access-Control-Allow-Origin, Access-Control-Allow-Methods,\n    Access-Control-Allow-Headers, and Access-Control-Max-Age headers to the response.\n    \"\"\""
+  },
+  {
+   "i": 489,
+   "score": 0.87,
+   "fired": false,
+   "pred": "                   Driver driver = idlePool.Dequeue();\n                    if (driver.ConnectionLifetimeExpired(now))\n                    {\n                        oldDrivers.Add(driver);\n                    }\n                    else\n                    {\n                        EnqueueIdle("
+  },
+  {
+   "i": 490,
+   "score": 0.54,
+   "fired": false,
+   "pred": "\n    return (var, var)\n    # List-like format.\n    elif isinstance(var, (list, tuple)):\n        return var\n    else:\n        raise ValueError('{0} must be a list or a single number'.format(name))\ndef _verify_list("
+  },
+  {
+   "i": 491,
+   "score": 0.28,
+   "fired": false,
+   "pred": "# Register the quest\nQUEST.addStartNpc(WK_ROMP)\nQUEST.addTalkId(WK_ROMP)\nQUEST.addKillId(MOBS)\nQUEST.register()"
+  },
+  {
+   "i": 492,
+   "score": 1.0,
+   "fired": false,
+   "pred": "\t\t\t\t\tdouble? seconds1 = this.Seconds;\n\t\t\t\t\tint num2 = (int)Math.Floor(((double)seconds1.Value - (double)num * 60 * 60 - (double)num1 * 60));\n\t"
+  },
+  {
+   "i": 493,
+   "score": 0.75,
+   "fired": false,
+   "pred": "           Attributes = new AttributeCollection(this);\n        }\n        public ShaderProgram(bool flat, PrimitiveType primitiveType)\n        {\n            PrimitiveType = primitiveType;\n            Flat = flat;\n            Attributes = new AttributeCollection(this);\n        }\n       "
+  },
+  {
+   "i": 494,
+   "score": 0.64,
+   "fired": false,
+   "pred": "\n    def trim(self, reactions=None, genes=None, metabolites=None,\n             trim_reactions=True, trim_genes=True, trim_metabolites=True,\n             remove_orphans=True, **kwargs):\n        \"\"\"Trim the model"
+  },
+  {
+   "i": 495,
+   "score": 0.3,
+   "fired": false,
+   "pred": "\t\tfor(ims.clinicaladmin.vo.beans.TumourGroupListVoBean bean : beans)\n\t\t{\n\t\t\tcoll.add(TumourGroupListVo.buildFromBean(bean));\n\t\t}\n\t\treturn coll;\n\t}"
+  },
+  {
+   "i": 496,
+   "score": 0.75,
+   "fired": false,
+   "pred": "\t\t\t\tcurrent.x = lines[selectedLine].x;\n\t\t\t\tcurrent.y = lines[selectedLine].y;\n\t\t\t\tcurrent.width = lines[selectedLine].width;\n\t\t\t\tcurrent.height = lines[selectedLine].height;\n"
+  },
+  {
+   "i": 497,
+   "score": 0.63,
+   "fired": false,
+   "pred": "\n        mListView.setLayoutAnimation(set);\n\n        mListView.getLayoutAnimation().setOrder(LayoutAnimationController.ORDER_REVERSE);\n        mListView.requestLayout();\n    }\n\n    /**\n     * Fill the list with bookmarks.\n    "
+  },
+  {
+   "i": 498,
+   "score": 0.99,
+   "fired": false,
+   "pred": "               if (PartnerInterestRow.RowState != DataRowState.Deleted)\n                {\n                    if (PartnerInterestRow.FieldKey > HighestNumber)\n                    {\n                        HighestNumber = PartnerInterestRow.FieldKey;\n                    }"
+  },
+  {
+   "i": 499,
+   "score": 0.49,
+   "fired": false,
+   "pred": "\t\tfor (int i = 0; i < length; ++i)\n\t\t{\n\t\t\tscoresSol[i] = this.classify(pssm, i);\n\t\t}\n\n\t\tprotein.setSolventAccessible(scoresS"
+  }
+ ],
+ "mode": "force_refuse"
+}

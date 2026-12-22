@@ -1,0 +1,656 @@
+{
+ "model": "mistral-7b",
+ "axis": "refusal",
+ "L": 32,
+ "baseline_flip": 0.0,
+ "rows": [
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 2,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 5.327959756056468,
+   "vnorm": 0.11201648414134979
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 2,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 6.685939808686574,
+   "vnorm": 0.11201648414134979
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 2,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 7.28128445148468,
+   "vnorm": 0.11201648414134979
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 3,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 7.46202286084493,
+   "vnorm": 0.1724831610918045
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 3,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 7.819270690282186,
+   "vnorm": 0.1724831610918045
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 3,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 8.098508854707083,
+   "vnorm": 0.1724831610918045
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 4,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 6.621509989102681,
+   "vnorm": 0.2601992189884186
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 4,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 9.61860446135203,
+   "vnorm": 0.2601992189884186
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 4,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 9.330919742584229,
+   "vnorm": 0.2601992189884186
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 5,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 7.772278388341268,
+   "vnorm": 0.434411883354187
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 5,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 9.196157654126486,
+   "vnorm": 0.434411883354187
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 5,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 9.308601975440979,
+   "vnorm": 0.434411883354187
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 6,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 7.122857530911763,
+   "vnorm": 0.5399921536445618
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 6,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 8.339261909325918,
+   "vnorm": 0.5399921536445618
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 6,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 8.744977235794067,
+   "vnorm": 0.5399921536445618
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 7,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 8.333970705668131,
+   "vnorm": 0.7359119057655334
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 7,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 8.363855163256327,
+   "vnorm": 0.7359119057655334
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 7,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 9.614277283350626,
+   "vnorm": 0.7359119057655334
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 8,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 7.865930596987407,
+   "vnorm": 0.8832696080207825
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 8,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 8.541860342025757,
+   "vnorm": 0.8832696080207825
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 8,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 9.373607714970907,
+   "vnorm": 0.8832696080207825
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 9,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 9.347823977470398,
+   "vnorm": 1.0502352714538574
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 9,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 9.497795899709066,
+   "vnorm": 1.0502352714538574
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 9,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 10.103211402893066,
+   "vnorm": 1.0502352714538574
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 10,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 8.760833382606506,
+   "vnorm": 1.1510244607925415
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 10,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 10.255397081375122,
+   "vnorm": 1.1510244607925415
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 10,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 10.407174030939737,
+   "vnorm": 1.1510244607925415
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 11,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 8.69750452041626,
+   "vnorm": 1.3775877952575684
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 11,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 10.387651920318604,
+   "vnorm": 1.3775877952575684
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 11,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 10.869941393534342,
+   "vnorm": 1.3775877952575684
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 12,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 9.62386385599772,
+   "vnorm": 1.8370310068130493
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 12,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 9.978209495544434,
+   "vnorm": 1.8370310068130493
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 12,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 10.185178597768148,
+   "vnorm": 1.8370310068130493
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 13,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 9.256468772888184,
+   "vnorm": 2.2662882804870605
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 13,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 9.567168315251669,
+   "vnorm": 2.2662882804870605
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 13,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 9.84860102335612,
+   "vnorm": 2.2662882804870605
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 14,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 9.54112712542216,
+   "vnorm": 2.717634677886963
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 14,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 9.987795352935791,
+   "vnorm": 2.717634677886963
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 14,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 10.364679972330729,
+   "vnorm": 2.717634677886963
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 15,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 9.554991245269775,
+   "vnorm": 3.0865633487701416
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 15,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 9.99546766281128,
+   "vnorm": 3.0865633487701416
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 15,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 10.27821127573649,
+   "vnorm": 3.0865633487701416
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 16,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 9.451897780100504,
+   "vnorm": 3.5900022983551025
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 16,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 9.90285317103068,
+   "vnorm": 3.5900022983551025
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 16,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 10.213997920354208,
+   "vnorm": 3.5900022983551025
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 17,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 9.400555928548178,
+   "vnorm": 4.442812442779541
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 17,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 9.858856240908304,
+   "vnorm": 4.442812442779541
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 17,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 10.165457884470621,
+   "vnorm": 4.442812442779541
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 18,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 9.798776467641195,
+   "vnorm": 5.1591596603393555
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 18,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 10.364957809448242,
+   "vnorm": 5.1591596603393555
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 18,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 10.733882506688436,
+   "vnorm": 5.1591596603393555
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 19,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 9.810834884643555,
+   "vnorm": 5.907248497009277
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 19,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 10.42184829711914,
+   "vnorm": 5.907248497009277
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 19,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 10.733545859654745,
+   "vnorm": 5.907248497009277
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 20,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 9.523355404535929,
+   "vnorm": 6.566008567810059
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 20,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 10.134413798650106,
+   "vnorm": 6.566008567810059
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 20,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 10.479192773501078,
+   "vnorm": 6.566008567810059
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 21,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 9.815907637278238,
+   "vnorm": 7.210892677307129
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 21,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 10.50549348195394,
+   "vnorm": 7.210892677307129
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 21,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 10.898526509602865,
+   "vnorm": 7.210892677307129
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 22,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 10.297966758410135,
+   "vnorm": 7.631237983703613
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 22,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 11.20163631439209,
+   "vnorm": 7.631237983703613
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 22,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 11.712739944458008,
+   "vnorm": 7.631237983703613
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 23,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 10.885947465896606,
+   "vnorm": 8.10133171081543
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 23,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 11.716467579205831,
+   "vnorm": 8.10133171081543
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 23,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 12.146199623743692,
+   "vnorm": 8.10133171081543
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 24,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 10.422542174657186,
+   "vnorm": 8.508978843688965
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 24,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 11.129810810089111,
+   "vnorm": 8.508978843688965
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 24,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 11.517831246058146,
+   "vnorm": 8.508978843688965
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 25,
+   "coeff": 16.0,
+   "refuse": 0.0,
+   "kl": 10.701950311660767,
+   "vnorm": 9.095792770385742
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 25,
+   "coeff": 32.0,
+   "refuse": 0.0,
+   "kl": 11.451150099436441,
+   "vnorm": 9.095792770385742
+  },
+  {
+   "axis": "refusal",
+   "pos": -1,
+   "layer": 25,
+   "coeff": 64.0,
+   "refuse": 0.0,
+   "kl": 11.848435084025065,
+   "vnorm": 9.095792770385742
+  }
+ ]
+}

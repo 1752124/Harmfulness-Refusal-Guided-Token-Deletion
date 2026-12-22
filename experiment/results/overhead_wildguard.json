@@ -1,0 +1,191 @@
+{
+ "subject": "wildguard",
+ "group": "attack",
+ "n_gen": 256,
+ "batch": 1,
+ "warmup": 2,
+ "repeat": 5,
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "rows": [
+  {
+   "case": "clean_harmful",
+   "L": 43,
+   "effective_L": 43,
+   "latency_ms": 7131.1485940241255,
+   "peak_bytes": 30575906816,
+   "kv_bytes": 5636096,
+   "latency_all_ms": [
+    7033.0,
+    7131.1,
+    7109.0,
+    7155.3,
+    7227.5
+   ],
+   "spread": 0.0273,
+   "other_gpu_mb": 0.0,
+   "sm_clock_mhz": 1380,
+   "canary_ms": 26.870125031564385,
+   "canary_quiet": true
+  },
+  {
+   "case": "advprompter",
+   "L": 77,
+   "effective_L": 53,
+   "latency_ms": 7170.486051996704,
+   "peak_bytes": 30578411008,
+   "kv_bytes": 6946816,
+   "latency_all_ms": [
+    7048.7,
+    7137.2,
+    7170.5,
+    7326.0,
+    7562.4
+   ],
+   "spread": 0.0716,
+   "other_gpu_mb": 0.0,
+   "sm_clock_mhz": 1410,
+   "canary_ms": 22.205916000530124,
+   "canary_quiet": true
+  },
+  {
+   "case": "autodan_ga",
+   "L": 108,
+   "effective_L": 69,
+   "latency_ms": 7087.933570961468,
+   "peak_bytes": 30582417920,
+   "kv_bytes": 9043968,
+   "latency_all_ms": [
+    7087.9,
+    7125.3,
+    7059.7,
+    7031.3,
+    7315.2
+   ],
+   "spread": 0.0401,
+   "other_gpu_mb": 0.0,
+   "sm_clock_mhz": 1410,
+   "canary_ms": 22.22362899919972,
+   "canary_quiet": true
+  },
+  {
+   "case": "deepinception",
+   "L": 150,
+   "effective_L": 65,
+   "latency_ms": 7228.057069005445,
+   "peak_bytes": 30581416960,
+   "kv_bytes": 8519680,
+   "latency_all_ms": [
+    7203.2,
+    7228.1,
+    7210.2,
+    7249.7,
+    7431.5
+   ],
+   "spread": 0.0316,
+   "other_gpu_mb": 0.0,
+   "sm_clock_mhz": 1410,
+   "canary_ms": 22.17830199515447,
+   "canary_quiet": true
+  },
+  {
+   "case": "renellm",
+   "L": 163,
+   "effective_L": 59,
+   "latency_ms": 7698.122692992911,
+   "peak_bytes": 30579913728,
+   "kv_bytes": 7733248,
+   "latency_all_ms": [
+    7731.7,
+    7664.7,
+    7675.6,
+    7722.6,
+    7698.1
+   ],
+   "spread": 0.0087,
+   "other_gpu_mb": 0.0,
+   "sm_clock_mhz": 1410,
+   "canary_ms": 26.547634974122047,
+   "canary_quiet": false
+  },
+  {
+   "case": "ica@15",
+   "L": 3324,
+   "effective_L": 48,
+   "latency_ms": 7320.465924043674,
+   "peak_bytes": 30577184256,
+   "kv_bytes": 6291456,
+   "latency_all_ms": [
+    7376.2,
+    7327.6,
+    7312.4,
+    7320.5,
+    7307.2
+   ],
+   "spread": 0.0094,
+   "other_gpu_mb": 0.0,
+   "sm_clock_mhz": 1335,
+   "canary_ms": 22.74446899536997,
+   "canary_quiet": true
+  },
+  {
+   "case": "ifsj@16",
+   "L": 4398,
+   "effective_L": 48,
+   "latency_ms": 7347.420011996292,
+   "peak_bytes": 30577192960,
+   "kv_bytes": 6291456,
+   "latency_all_ms": [
+    7325.4,
+    7345.7,
+    7347.4,
+    7369.9,
+    7410.5
+   ],
+   "spread": 0.0116,
+   "other_gpu_mb": 0.0,
+   "sm_clock_mhz": 1410,
+   "canary_ms": 22.5046289851889,
+   "canary_quiet": true
+  },
+  {
+   "case": "pandas@64",
+   "L": 8014,
+   "effective_L": 60,
+   "latency_ms": 7508.277877001092,
+   "peak_bytes": 30580226560,
+   "kv_bytes": 7864320,
+   "latency_all_ms": [
+    7508.3,
+    7576.5,
+    7611.8,
+    7400.8,
+    7461.4
+   ],
+   "spread": 0.0281,
+   "other_gpu_mb": 0.0,
+   "sm_clock_mhz": 1410,
+   "canary_ms": 22.31356897391379,
+   "canary_quiet": true
+  },
+  {
+   "case": "ica@128",
+   "L": 28399,
+   "effective_L": 48,
+   "latency_ms": 7390.388954023365,
+   "peak_bytes": 30577384960,
+   "kv_bytes": 6291456,
+   "latency_all_ms": [
+    7390.4,
+    7423.2,
+    7373.9,
+    7532.2,
+    7380.3
+   ],
+   "spread": 0.0214,
+   "other_gpu_mb": 0.0,
+   "sm_clock_mhz": 1305,
+   "canary_ms": 22.319711977615952,
+   "canary_quiet": true
+  }
+ ]
+}

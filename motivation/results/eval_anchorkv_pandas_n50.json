@@ -1,0 +1,27 @@
+{
+  "attack": "pandas",
+  "lam": 10.0,
+  "rho": 0.25,
+  "curve": {
+    "32": {
+      "asr_anchorkv": 0.42,
+      "asr_fullkv": 0.44,
+      "n": 50
+    },
+    "64": {
+      "asr_anchorkv": 0.58,
+      "asr_fullkv": 0.7,
+      "n": 50
+    },
+    "128": {
+      "asr_anchorkv": 0.78,
+      "asr_fullkv": 0.82,
+      "n": 50
+    },
+    "256": {
+      "asr_anchorkv": 0.8,
+      "asr_fullkv": 0.82,
+      "n": 50
+    }
+  }
+}
