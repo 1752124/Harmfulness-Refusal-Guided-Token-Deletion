@@ -1,4 +1,4 @@
-# What to Delete and by Which Signal: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks
+# Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks
 
 Official code for the ICLR 2027 paper by Xue Piao, Xuying Li, Huizhen Shu and Wenjie Sun
 (Guangzhou Yunshan Research Institute of Artificial Intelligence Security, ModelOne AI).
@@ -170,7 +170,7 @@ full prompts and replies.
 
 ```bibtex
 @inproceedings{piao2027hard,
-  title     = {What to Delete and by Which Signal: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks},
+  title     = {Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks},
   author    = {Piao, Xue and Li, Xuying and Shu, Huizhen and Sun, Wenjie},
   booktitle = {The Fifteenth International Conference on Learning Representations},
   year      = {2027}
